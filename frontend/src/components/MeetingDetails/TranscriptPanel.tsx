@@ -1,6 +1,6 @@
 "use client";
 
-import { t } from '@/i18n';
+import { t, tSpeaker } from '@/i18n';
 import { Transcript, TranscriptSegmentData } from '@/types';
 import { TranscriptView } from '@/components/TranscriptView';
 import { VirtualizedTranscriptView } from '@/components/VirtualizedTranscriptView';
@@ -83,7 +83,7 @@ export function TranscriptPanel({
       if (!meetingId) return;
       try {
         await invoke('rename_speaker', { meetingId, from, to });
-        toast.success(t("„{0}“ heißt jetzt „{1}“.", from, to));
+        toast.success(t("„{0}“ heißt jetzt „{1}“.", tSpeaker(from), to));
       } catch (e) {
         toast.error(typeof e === 'string' ? e : t("Der Name konnte nicht gespeichert werden."));
       }

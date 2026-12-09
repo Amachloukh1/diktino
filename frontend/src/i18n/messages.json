@@ -1439,6 +1439,10 @@
   "en": "Now press the keys you want … (Esc cancels)",
   "fr": "Appuyez maintenant sur les touches souhaitées … (Échap pour annuler)"
  },
+ "Dunkel": {
+  "en": "Dark",
+  "fr": "Sombre"
+ },
  "Dänisch": {
   "en": "Danish",
   "fr": "Danois"
@@ -1622,6 +1626,10 @@
  "Erneuter Versuch fehlgeschlagen": {
   "en": "Retry failed",
   "fr": "Nouvelle tentative échouée"
+ },
+ "Erscheinungsbild": {
+  "en": "Appearance",
+  "fr": "Apparence"
  },
  "Erst nach der Einrichtung können Sie eine Aufnahme starten.": {
   "en": "You can start a recording once the setup is finished.",
@@ -1819,6 +1827,10 @@
   "en": "Hebrew",
   "fr": "Hébreu"
  },
+ "Hell": {
+  "en": "Light",
+  "fr": "Clair"
+ },
  "Herunterladen": {
   "en": "Download",
   "fr": "Télécharger"
@@ -1894,6 +1906,10 @@
  "Ist das Mikrofon angeschlossen und eingeschaltet?": {
   "en": "Is the microphone connected and switched on?",
   "fr": "Le microphone est-il branché et allumé ?"
+ },
+ "Ist der Mikrofonzugriff in den Systemeinstellungen erlaubt?": {
+  "en": "Is microphone access allowed in the system settings?",
+  "fr": "L'accès au micro est-il autorisé dans les paramètres du système ?"
  },
  "Ja, übernehmen": {
   "en": "Yes, import",
@@ -2330,6 +2346,10 @@
  "Neue Transkription fertig: {0} Abschnitte erstellt.": {
   "en": "New transcription done: {0} segments created.",
   "fr": "Nouvelle transcription terminée : {0} segments créés."
+ },
+ "Neuen Abschnitt hinzufügen": {
+  "en": "Add new section",
+  "fr": "Ajouter une section"
  },
  "Neuer Abschnitt": {
   "en": "New section",
@@ -3155,6 +3175,10 @@
   "en": "Whisper (alternative)",
   "fr": "Whisper (alternative)"
  },
+ "Wie das System": {
+  "en": "Same as system",
+  "fr": "Comme le système"
+ },
  "Wie soll die KI verbessern?": {
   "en": "How should the AI improve it?",
   "fr": "Comment l'IA doit-elle améliorer ?"
@@ -3162,6 +3186,10 @@
  "Wiederherstellen": {
   "en": "Restore",
   "fr": "Restaurer"
+ },
+ "Wiederholen": {
+  "en": "Redo",
+  "fr": "Rétablir"
  },
  "Willkommen bei Diktino": {
   "en": "Welcome to Diktino",
@@ -3399,6 +3427,10 @@
   "en": "Create summary with these hints",
   "fr": "Créer le résumé avec ces indications"
  },
+ "Zusammenfassung neu erstellen": {
+  "en": "Recreate summary",
+  "fr": "Recréer le résumé"
+ },
  "Zusammenfassung und Protokoll": {
   "en": "Summary and minutes",
   "fr": "Résumé et compte rendu"
@@ -3551,6 +3583,10 @@
   "en": "Set {0} as default",
   "fr": "Définir {0} par défaut"
  },
+ "{0} erstellen": {
+  "en": "Create {0}",
+  "fr": "Créer : {0}"
+ },
  "{0} gelöscht": {
   "en": "{0} deleted",
   "fr": "{0} supprimé"
@@ -3566,6 +3602,10 @@
  "{0} mit Ihrer KI erstellen": {
   "en": "Create {0} with your AI",
   "fr": "Créer {0} avec votre IA"
+ },
+ "{0} neu erstellen": {
+  "en": "Recreate {0}",
+  "fr": "Recréer : {0}"
  },
  "{0} neu erstellen?": {
   "en": "Create {0} again?",

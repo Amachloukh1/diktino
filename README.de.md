@@ -16,6 +16,8 @@ Für die optionalen KI-Funktionen (Diktat verbessern, Zusammenfassung, Protokoll
 - **KI nach Wahl**: Google Gemini (kostenloser Tarif), OpenAI, DeepSeek, Mistral, Groq, OpenRouter,
   Ollama oder LM Studio (100 % lokal) oder jede OpenAI-kompatible Schnittstelle.
 - **Oberfläche auf Deutsch, Englisch und Französisch** (Einstellungen → Allgemein).
+- **Dunkelmodus**: Mond/Sonne-Knopf unten links oder Einstellungen → Allgemein → Erscheinungsbild (Hell, Dunkel, Wie das System).
+- **Sprecher benennen**: unter dem Transkript z. B. „Sprecher 1 heißt Ahmed“ oder „Sprecher 2 Frau Müller“ eingeben. Anderer Text wird eine Anmerkung (einklappbare Liste), die die KI berücksichtigt.
 - **Privat**: kein Konto, keine Telemetrie. API-Schlüssel liegen im Schlüsselbund des Systems.
 - Windows, Ubuntu/Linux und macOS (Apple Silicon).
 
@@ -24,6 +26,8 @@ Für die optionalen KI-Funktionen (Diktat verbessern, Zusammenfassung, Protokoll
 | ![Diktieren](docs/images/dictation-de.png) | ![KI-Einstellungen](docs/images/ai-settings-de.png) |
 
 ![Startseite](docs/images/home-de.png)
+
+![Besprechung im Dunkelmodus](docs/images/meeting-dark-de.png)
 
 ## Download
 
@@ -45,15 +49,15 @@ Die neueste Version finden Sie unter [Releases](../../releases).
 
 ### Ubuntu / Debian
 ```bash
-sudo apt install ./Diktino-0.1.0-ubuntu-amd64.deb
+sudo apt install ./Diktino-0.2.0-ubuntu-amd64.deb
 ```
 Danach **Diktino** im Anwendungsmenü starten.
 
 AppImage (alle Distributionen):
 ```bash
 sudo apt install libfuse2        # Ubuntu 22.04+, für AppImages nötig
-chmod +x Diktino-0.1.0-linux-x86_64.AppImage
-./Diktino-0.1.0-linux-x86_64.AppImage
+chmod +x Diktino-0.2.0-linux-x86_64.AppImage
+./Diktino-0.2.0-linux-x86_64.AppImage
 ```
 Hinweise für Linux:
 - Das globale Diktier-Tastenkürzel und das automatische Einfügen funktionieren am besten in einer **X11-Sitzung**

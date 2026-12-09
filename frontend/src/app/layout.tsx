@@ -1,6 +1,7 @@
 'use client'
 
 import './globals.css'
+import './dark.css'
 import { Source_Sans_3 } from 'next/font/google'
 import Sidebar from '@/components/Sidebar'
 import { SidebarProvider } from '@/components/Sidebar/SidebarProvider'
@@ -26,6 +27,7 @@ import { RecordingConsentProvider } from '@/contexts/RecordingConsentContext'
 import { isAudioExtension, getAudioFormatsDisplayList } from '@/constants/audioFormats'
 import { DictationEvents } from '@/components/Dictation/DictationEvents'
 import { getLang, syncNativeLanguage, t } from '@/i18n';
+import { applyTheme, isDark, onThemeChange } from '@/lib/theme';
 
 
 const sourceSans3 = Source_Sans_3({
@@ -74,6 +76,7 @@ export default function RootLayout({
   const [mounted, setMounted] = useState(false)
   useEffect(() => {
     document.documentElement.lang = getLang()
+    applyTheme()
     syncNativeLanguage()
     setMounted(true)
   }, [])
@@ -290,9 +293,16 @@ export default function RootLayout({
             </TranscriptProvider>
           </RecordingStateProvider>
 
-        <Toaster position="bottom-center" richColors closeButton />
+        <ThemedToaster />
         <DictationEvents />
       </body>
     </html>
   )
+}
+
+/** Toasts follow the light/dark choice. */
+function ThemedToaster() {
+  const [dark, setDark] = useState(isDark())
+  useEffect(() => onThemeChange(setDark), [])
+  return <Toaster position="bottom-center" richColors closeButton theme={dark ? 'dark' : 'light'} />
 }

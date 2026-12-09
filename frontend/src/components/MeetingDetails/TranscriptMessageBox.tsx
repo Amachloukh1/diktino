@@ -1,16 +1,16 @@
 "use client";
 
-import { t, getLocale } from '@/i18n';
+import { t, tSpeaker, getLang, getLocale } from '@/i18n';
 /**
  * Diktino: message box under the transcript.
  * "Sprecher 1 ist Frau Müller" renames a speaker for this meeting; any other
  * text is stored as the user's own note (Anmerkung). Nothing goes to the
  * server here, and the spoken text is never changed.
  */
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { invoke } from '@tauri-apps/api/core';
 import { toast } from 'sonner';
-import { Loader2, Pencil, Send, StickyNote, Trash2 } from 'lucide-react';
+import { ChevronDown, ChevronRight, Loader2, Pencil, Send, StickyNote, Trash2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import {
@@ -42,6 +42,9 @@ export function TranscriptMessageBox({ meetingId, knownSpeakers }: TranscriptMes
   const [notes, setNotes] = useState<TranscriptNote[]>([]);
   const [message, setMessage] = useState('');
   const [sending, setSending] = useState(false);
+  // Notes stay folded away so they do not take room from the transcript.
+  const [showNotes, setShowNotes] = useState(false);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     let active = true;
@@ -74,7 +77,7 @@ export function TranscriptMessageBox({ meetingId, knownSpeakers }: TranscriptMes
       if (note) await saveNotes([...notes, { at: new Date().toISOString(), text: note }]);
       setMessage('');
       const parts = [
-        ...renames.map((r) => t("„{0}“ heißt jetzt „{1}“", r.from, r.to)),
+        ...renames.map((r) => t("„{0}“ heißt jetzt „{1}“", tSpeaker(r.from), r.to)),
         ...(note ? [t("Anmerkung gespeichert")] : []),
       ];
       toast.success(parts.join('. ') + '.');
@@ -82,6 +85,8 @@ export function TranscriptMessageBox({ meetingId, knownSpeakers }: TranscriptMes
       toast.error(typeof e === 'string' ? e : t("Die Nachricht konnte nicht gespeichert werden."));
     } finally {
       setSending(false);
+      // The box is disabled while sending, which drops the focus: give it back.
+      setTimeout(() => inputRef.current?.focus(), 0);
     }
   };
 
@@ -101,22 +106,36 @@ export function TranscriptMessageBox({ meetingId, knownSpeakers }: TranscriptMes
   return (
     <div className="border-t border-gray-200 p-2 space-y-2">
       {notes.length > 0 && (
-        <ul className="max-h-40 overflow-y-auto space-y-1" aria-label={t("Eigene Anmerkungen")}>
-          {notes.map((n, i) => (
-            <li key={`${n.at}-${i}`} className="flex items-start gap-2 rounded-md border border-amber-200 bg-amber-50 px-2 py-1 text-sm text-amber-900">
-              <StickyNote className="mt-0.5 h-4 w-4 flex-shrink-0" aria-hidden />
-              <span className="flex-1">
-                <span className="font-medium">{t("Anmerkung")}{formatAt(n.at) ? ` (${formatAt(n.at)})` : ''}:</span> {n.text}
-              </span>
-              <button type="button" className="p-1 hover:text-amber-700" title={t("Bearbeiten")} onClick={() => void edit(i)}>
-                <Pencil className="h-3.5 w-3.5" />
-              </button>
-              <button type="button" className="p-1 hover:text-red-700" title={t("Löschen")} onClick={() => void remove(i)}>
-                <Trash2 className="h-3.5 w-3.5" />
-              </button>
-            </li>
-          ))}
-        </ul>
+        <div>
+          <button
+            type="button"
+            className="flex items-center gap-1 text-sm font-medium text-gray-700 hover:text-gray-900"
+            aria-expanded={showNotes}
+            onClick={() => setShowNotes((v) => !v)}
+          >
+            {showNotes ? <ChevronDown className="h-4 w-4" aria-hidden /> : <ChevronRight className="h-4 w-4" aria-hidden />}
+            <StickyNote className="h-4 w-4 text-amber-600" aria-hidden />
+            {t("Eigene Anmerkungen")} ({notes.length})
+          </button>
+          {showNotes && (
+            <ul className="mt-1 max-h-32 overflow-y-auto space-y-1" aria-label={t("Eigene Anmerkungen")}>
+              {notes.map((n, i) => (
+                <li key={`${n.at}-${i}`} className="flex items-start gap-2 rounded-md border border-amber-200 bg-amber-50 px-2 py-1 text-sm text-amber-900">
+                  <span className="flex-1">
+                    {formatAt(n.at) && <span className="text-xs text-amber-700">{formatAt(n.at)} · </span>}
+                    {n.text}
+                  </span>
+                  <button type="button" className="p-1 hover:text-amber-700" title={t("Bearbeiten")} onClick={() => void edit(i)}>
+                    <Pencil className="h-3.5 w-3.5" />
+                  </button>
+                  <button type="button" className="p-1 hover:text-red-700" title={t("Löschen")} onClick={() => void remove(i)}>
+                    <Trash2 className="h-3.5 w-3.5" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
       )}
       <label htmlFor="transcript-message" className="block text-sm font-medium text-gray-900">
         {t("Sprecher benennen oder eigene Anmerkung")}
@@ -124,6 +143,7 @@ export function TranscriptMessageBox({ meetingId, knownSpeakers }: TranscriptMes
       <div className="flex items-end gap-2">
         <Textarea
           id="transcript-message"
+          ref={inputRef}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           onKeyDown={(e) => {
@@ -136,7 +156,7 @@ export function TranscriptMessageBox({ meetingId, knownSpeakers }: TranscriptMes
           className="min-h-[56px] text-sm"
           disabled={sending}
           spellCheck
-          lang="de"
+          lang={getLang()}
         />
         <Button size="sm" onClick={() => void send()} disabled={sending || !message.trim()}>
           {sending ? <Loader2 className="animate-spin" /> : <Send />}

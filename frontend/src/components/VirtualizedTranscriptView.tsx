@@ -10,6 +10,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "./ui/tooltip";
 import { RecordingStatusBar } from "./RecordingStatusBar";
 import { motion, AnimatePresence } from "framer-motion";
 import { TranscriptSegmentData } from "@/types";
+import { Pencil } from 'lucide-react';
 
 export interface VirtualizedTranscriptViewProps {
     /** Transcript segments to display */
@@ -79,7 +80,8 @@ function SpeakerLabel({
     onRename?: (from: string, to: string) => Promise<void>;
 }) {
     const [editing, setEditing] = useState(false);
-    const [value, setValue] = useState(speaker);
+    const initial = /^Sprecher \d+$/.test(speaker) ? '' : speaker;
+    const [value, setValue] = useState(initial);
     const [saving, setSaving] = useState(false);
 
     if (!onRename) {
@@ -89,7 +91,7 @@ function SpeakerLabel({
         const next = value.trim();
         if (!next || next === speaker) {
             setEditing(false);
-            setValue(speaker);
+            setValue(initial);
             return;
         }
         setSaving(true);
@@ -104,7 +106,8 @@ function SpeakerLabel({
         return (
             <input
                 autoFocus
-                aria-label={t("Neuer Name für {0}", speaker)}
+                aria-label={t("Neuer Name für {0}", tSpeaker(speaker))}
+                placeholder={tSpeaker(speaker)}
                 className="text-xs font-semibold text-blue-900 mb-0.5 px-1 py-0.5 border border-blue-400 rounded w-48"
                 value={value}
                 maxLength={60}
@@ -115,7 +118,7 @@ function SpeakerLabel({
                 onKeyDown={(e) => {
                     if (e.key === 'Enter') void save();
                     if (e.key === 'Escape') {
-                        setValue(speaker);
+                        setValue(initial);
                         setEditing(false);
                     }
                 }}
@@ -125,14 +128,15 @@ function SpeakerLabel({
     return (
         <button
             type="button"
-            className="text-xs font-semibold text-blue-800 mb-0.5 hover:underline"
+            className="group inline-flex items-center gap-1 text-xs font-semibold text-blue-800 mb-0.5 hover:underline"
             title={t("Klicken, um diesem Sprecher einen Namen zu geben")}
             onClick={() => {
-                setValue(speaker);
+                setValue(initial);
                 setEditing(true);
             }}
         >
             {tSpeaker(speaker)}
+            <Pencil className="h-3 w-3 opacity-40 group-hover:opacity-100" aria-hidden />
         </button>
     );
 }

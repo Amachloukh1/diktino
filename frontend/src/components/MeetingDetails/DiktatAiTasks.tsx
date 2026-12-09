@@ -498,7 +498,7 @@ export function DiktatAiResultsPanel({
               ) : (
                 <FileText />
               )}
-              <span>{results[task] ? `${TASK_TITLES[task]} neu erstellen` : `${TASK_TITLES[task]} erstellen`}</span>
+              <span>{results[task] ? t("{0} neu erstellen", TASK_TITLES[task]) : t("{0} erstellen", TASK_TITLES[task])}</span>
             </Button>
           ))}
           <div className="flex items-center gap-1 rounded-md border border-gray-200 pl-2">

@@ -1,6 +1,6 @@
 [package]
 name = "diktino"
-version = "0.1.0"
+version = "0.2.0"
 description = "Diktino – private dictation and meeting transcription with your own AI (based on Meetily)"
 authors = ["Diktino contributors", "Zackriya Solutions (Meetily, MIT)"]
 license = "MIT"

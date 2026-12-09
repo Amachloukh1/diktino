@@ -16,6 +16,8 @@ Pour les fonctions IA facultatives (améliorer une dictée, résumé, procès-ve
 - **L'IA de votre choix** : Google Gemini (gratuit), OpenAI, DeepSeek, Mistral, Groq, OpenRouter,
   Ollama ou LM Studio (100 % local), ou toute API compatible OpenAI.
 - **Interface en français, anglais et allemand** (Paramètres → Général).
+- **Mode sombre** : bouton lune/soleil en bas à gauche, ou Paramètres → Général → Apparence (Clair, Sombre, Comme le système).
+- **Nommer les intervenants** : sous la transcription, écrivez par ex. « Intervenant 1 s'appelle Ahmed » ou « Intervenant 2 Mme Martin ». Tout autre texte devient une note (liste repliable), prise en compte par l'IA.
 - **Privé** : pas de compte, pas de télémétrie. Les clés API sont gardées dans le trousseau sécurisé du système.
 - Windows, Ubuntu/Linux et macOS (Apple Silicon).
 
@@ -24,6 +26,8 @@ Pour les fonctions IA facultatives (améliorer une dictée, résumé, procès-ve
 | ![Dictée](docs/images/dictation-fr.png) | ![Paramètres IA](docs/images/ai-settings-fr.png) |
 
 ![Accueil](docs/images/home-fr.png)
+
+![Réunion en mode sombre](docs/images/meeting-dark-fr.png)
 
 ## Téléchargement
 
@@ -45,15 +49,15 @@ Dernière version sur la [page Releases](../../releases).
 
 ### Ubuntu / Debian
 ```bash
-sudo apt install ./Diktino-0.1.0-ubuntu-amd64.deb
+sudo apt install ./Diktino-0.2.0-ubuntu-amd64.deb
 ```
 Puis lancez **Diktino** depuis le menu des applications.
 
 AppImage (toutes distributions) :
 ```bash
 sudo apt install libfuse2        # Ubuntu 22.04+, nécessaire pour les AppImage
-chmod +x Diktino-0.1.0-linux-x86_64.AppImage
-./Diktino-0.1.0-linux-x86_64.AppImage
+chmod +x Diktino-0.2.0-linux-x86_64.AppImage
+./Diktino-0.2.0-linux-x86_64.AppImage
 ```
 Remarques Linux :
 - Le raccourci de dictée global et la saisie automatique fonctionnent le mieux dans une **session X11**

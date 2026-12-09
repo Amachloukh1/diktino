@@ -8,6 +8,7 @@ import Analytics from "@/lib/analytics"
 import { useConfig, NotificationSettings } from "@/contexts/ConfigContext"
 import { DictationLanguageSettings } from "./DictationLanguageSettings"
 import { LANGUAGES as UI_LANGUAGES, getLang, setLang, t, type Lang } from "@/i18n"
+import { getThemeChoice, setThemeChoice, type ThemeChoice } from "@/lib/theme"
 
 export function PreferenceSettings() {
   const {
@@ -19,6 +20,7 @@ export function PreferenceSettings() {
   } = useConfig();
 
   const [notificationsEnabled, setNotificationsEnabled] = useState<boolean | null>(null);
+  const [theme, setTheme] = useState<ThemeChoice>(() => getThemeChoice());
   const [isInitialLoad, setIsInitialLoad] = useState(true);
   const [previousNotificationsEnabled, setPreviousNotificationsEnabled] = useState<boolean | null>(null);
   const hasTrackedViewRef = useRef(false);
@@ -165,6 +167,33 @@ export function PreferenceSettings() {
               }`}
             >
               {l.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="bg-white rounded-lg border border-gray-200 p-6 shadow-sm">
+        <h3 className="text-lg font-semibold text-gray-900 mb-2">{t('Erscheinungsbild')}</h3>
+        <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={t('Erscheinungsbild')}>
+          {([
+            ['light', t('Hell')],
+            ['dark', t('Dunkel')],
+            ['system', t('Wie das System')],
+          ] as Array<[ThemeChoice, string]>).map(([value, label]) => (
+            <button
+              key={value}
+              type="button"
+              role="radio"
+              aria-checked={theme === value}
+              onClick={() => {
+                setThemeChoice(value);
+                setTheme(value);
+              }}
+              className={`rounded-md border px-4 py-2 text-sm ${
+                theme === value ? 'border-blue-500 bg-blue-50 font-medium' : 'border-gray-300 hover:bg-gray-50'
+              }`}
+            >
+              {label}
             </button>
           ))}
         </div>

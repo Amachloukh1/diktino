@@ -105,7 +105,7 @@ export function PermissionWarning({
                   <p className="font-medium">{t("Bitte prüfen Sie:")}</p>
                   <ul className="list-disc list-inside ml-2 space-y-1">
                     <li>{t("Ist das Mikrofon angeschlossen und eingeschaltet?")}</li>
-                    <li>Ist der Mikrofonzugriff in den Systemeinstellungen erlaubt?</li>
+                    <li>{t("Ist der Mikrofonzugriff in den Systemeinstellungen erlaubt?")}</li>
                     <li>{t("Wird das Mikrofon gerade von einer anderen App verwendet?")}</li>
                   </ul>
                 </div>

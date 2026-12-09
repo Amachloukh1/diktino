@@ -2,7 +2,8 @@
 
 import { t } from '@/i18n';
 import React, { useState, useMemo, useEffect, useCallback } from 'react';
-import { ChevronDown, ChevronRight, File, Settings, ChevronLeftCircle, ChevronRightCircle, Calendar, StickyNote, Home, Trash2, Mic, Square, Plus, Search, Pencil, NotebookPen, SearchIcon, X, Upload, Users } from 'lucide-react';
+import { ChevronDown, ChevronRight, File, Settings, ChevronLeftCircle, ChevronRightCircle, Calendar, StickyNote, Home, Trash2, Mic, Square, Plus, Search, Pencil, NotebookPen, SearchIcon, X, Upload, Users, Moon, Sun } from 'lucide-react';
+import { setThemeChoice, useIsDark } from '@/lib/theme';
 import { getVersion } from '@tauri-apps/api/app';
 import { useRouter, usePathname } from 'next/navigation';
 import { useSidebar } from './SidebarProvider';
@@ -67,6 +68,9 @@ const Sidebar: React.FC = () => {
   const [expandedFolders, setExpandedFolders] = useState<Set<string>>(new Set(['meetings']));
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [showModelSettings, setShowModelSettings] = useState(false);
+  const dark = useIsDark();
+  const toggleTheme = () => setThemeChoice(dark ? 'light' : 'dark');
+  const themeLabel = dark ? t('Hell') : t('Dunkel');
   const [modelConfig, setModelConfig] = useState<ModelConfig>({
     provider: 'ollama',
     model: '',
@@ -561,6 +565,17 @@ const Sidebar: React.FC = () => {
             </TooltipContent>
           </Tooltip>
 
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <button onClick={toggleTheme} aria-label={themeLabel} className="p-2 rounded-lg transition-colors duration-150 hover:bg-gray-100">
+                {dark ? <Sun className="w-5 h-5 text-gray-600" /> : <Moon className="w-5 h-5 text-gray-600" />}
+              </button>
+            </TooltipTrigger>
+            <TooltipContent side="right">
+              <p>{themeLabel}</p>
+            </TooltipContent>
+          </Tooltip>
+
         </div>
       </TooltipProvider>
     );
@@ -830,13 +845,23 @@ const Sidebar: React.FC = () => {
               </button>
             )}
 
-            <button
-              onClick={() => pathname === '/feedback' ? router.replace('/settings') : router.push('/settings')}
-              className="w-full flex items-center justify-center px-3 py-1.5 mt-1 mb-1 text-sm font-medium text-gray-700 bg-gray-200 hover:bg-gray-300 rounded-lg transition-colors shadow-sm"
-            >
-              <Settings className="w-4 h-4 mr-2" />
-              <span>{t("Einstellungen")}</span>
-            </button>
+            <div className="flex gap-1 mt-1 mb-1">
+              <button
+                onClick={() => pathname === '/feedback' ? router.replace('/settings') : router.push('/settings')}
+                className="flex-1 flex items-center justify-center px-3 py-1.5 text-sm font-medium text-gray-700 bg-gray-200 hover:bg-gray-300 rounded-lg transition-colors shadow-sm"
+              >
+                <Settings className="w-4 h-4 mr-2" />
+                <span>{t("Einstellungen")}</span>
+              </button>
+              <button
+                onClick={toggleTheme}
+                title={themeLabel}
+                aria-label={themeLabel}
+                className="flex items-center justify-center px-2.5 py-1.5 text-gray-700 bg-gray-200 hover:bg-gray-300 rounded-lg transition-colors shadow-sm"
+              >
+                {dark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+              </button>
+            </div>
             <div className="w-full flex items-center justify-center px-3 py-1 text-xs text-gray-400">
               {appVersion ? t("Version {0}", appVersion) : ''}
             </div>

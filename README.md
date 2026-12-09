@@ -16,6 +16,8 @@ For the optional AI features (polish a dictation, summary, minutes, "ask the tra
 - **AI of your choice**: Google Gemini (free tier), OpenAI, DeepSeek, Mistral, Groq, OpenRouter,
   Ollama or LM Studio (100 % local), or any OpenAI-compatible API.
 - **Interface in English, French and German** (Settings → General).
+- **Dark mode**: moon/sun button at the bottom left, or Settings → General → Appearance (Light, Dark, Same as system).
+- **Name the speakers**: below the transcript, type e.g. “Speaker 1 is called Ahmed” or “Speaker 2 Mrs Miller”. Any other text becomes a note (folding list) that the AI takes into account.
 - **Private**: no account, no telemetry. API keys are stored in your system keychain.
 - Windows, Ubuntu/Linux and macOS (Apple Silicon).
 
@@ -24,6 +26,8 @@ For the optional AI features (polish a dictation, summary, minutes, "ask the tra
 | ![Dictation](docs/images/dictation-en.png) | ![AI settings](docs/images/ai-settings-en.png) |
 
 ![Home](docs/images/home-en.png)
+
+![Meeting in dark mode](docs/images/meeting-dark-en.png)
 
 ## Download
 
@@ -45,15 +49,15 @@ Get the latest version on the [Releases page](../../releases).
 
 ### Ubuntu / Debian
 ```bash
-sudo apt install ./Diktino-0.1.0-ubuntu-amd64.deb
+sudo apt install ./Diktino-0.2.0-ubuntu-amd64.deb
 ```
 Then start **Diktino** from the applications menu.
 
 AppImage (any distribution):
 ```bash
 sudo apt install libfuse2        # Ubuntu 22.04+, needed by AppImages
-chmod +x Diktino-0.1.0-linux-x86_64.AppImage
-./Diktino-0.1.0-linux-x86_64.AppImage
+chmod +x Diktino-0.2.0-linux-x86_64.AppImage
+./Diktino-0.2.0-linux-x86_64.AppImage
 ```
 Notes for Linux:
 - The global dictation hotkey and automatic typing work best in an **X11 session** ("Ubuntu on Xorg" on the login screen).

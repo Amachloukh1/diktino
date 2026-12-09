@@ -27,7 +27,7 @@ Pour les fonctions IA facultatives (améliorer une dictée, résumé, procès-ve
 
 ## Téléchargement
 
-Dernière version sur la [page Releases](../../releases/latest).
+Dernière version sur la [page Releases](../../releases).
 
 | Système | Fichier |
 | --- | --- |

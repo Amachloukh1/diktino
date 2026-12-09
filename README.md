@@ -27,7 +27,7 @@ For the optional AI features (polish a dictation, summary, minutes, "ask the tra
 
 ## Download
 
-Get the latest version on the [Releases page](../../releases/latest).
+Get the latest version on the [Releases page](../../releases).
 
 | System | File |
 | --- | --- |

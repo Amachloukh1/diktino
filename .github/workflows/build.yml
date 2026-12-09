@@ -148,7 +148,7 @@ jobs:
           v=$(node -p "require('./frontend/src-tauri/tauri.conf.json').version")
           tag="v$v"
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
-            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --prerelease --target "$GITHUB_SHA" --title "Diktino $v" \
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --latest --target "$GITHUB_SHA" --title "Diktino $v" \
               --notes "Windows: setup.exe · Ubuntu: .deb or .AppImage · macOS (Apple Silicon): .dmg. Installation: see README." || true
           gh release upload "$tag" dist/* --repo "$GITHUB_REPOSITORY" --clobber
           echo "Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"
@@ -227,7 +227,7 @@ jobs:
           v=$(node -p "require('./frontend/src-tauri/tauri.conf.json').version")
           tag="v$v"
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
-            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --prerelease --target "$GITHUB_SHA" --title "Diktino $v" \
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --latest --target "$GITHUB_SHA" --title "Diktino $v" \
               --notes "Windows: setup.exe · Ubuntu: .deb or .AppImage · macOS (Apple Silicon): .dmg. Installation: see README." || true
           gh release upload "$tag" dist/* --repo "$GITHUB_REPOSITORY" --clobber
           echo "Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"
@@ -293,7 +293,7 @@ jobs:
           v=$(node -p "require('./frontend/src-tauri/tauri.conf.json').version")
           tag="v$v"
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
-            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --prerelease --target "$GITHUB_SHA" --title "Diktino $v" \
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --latest --target "$GITHUB_SHA" --title "Diktino $v" \
               --notes "Windows: setup.exe · Ubuntu: .deb or .AppImage · macOS (Apple Silicon): .dmg. Installation: see README." || true
           gh release upload "$tag" dist/* --repo "$GITHUB_REPOSITORY" --clobber
           echo "Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"

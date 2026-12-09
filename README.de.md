@@ -27,7 +27,7 @@ Für die optionalen KI-Funktionen (Diktat verbessern, Zusammenfassung, Protokoll
 
 ## Download
 
-Die neueste Version finden Sie unter [Releases](../../releases/latest).
+Die neueste Version finden Sie unter [Releases](../../releases).
 
 | System | Datei |
 | --- | --- |

@@ -1,0 +1,20 @@
+{
+  "bundle": {
+    "targets": [
+      "nsis"
+    ],
+    "createUpdaterArtifacts": false,
+    "windows": {
+      "signCommand": null,
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "English",
+          "French",
+          "German"
+        ],
+        "displayLanguageSelector": true
+      }
+    }
+  }
+}

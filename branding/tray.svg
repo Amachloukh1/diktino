@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Diktino tray</title>
+  <path fill="none" stroke="#FFFFFF" stroke-width="80" stroke-linejoin="round" d="M224 136 H800 A96 96 0 0 1 896 232 V640 A96 96 0 0 1 800 736 H456 L232 904 L264 736 H224 A96 96 0 0 1 128 640 V232 A96 96 0 0 1 224 136 Z"/>
+  <g fill="#FFFFFF">
+    <rect x="312" y="368" width="96" height="136" rx="48"/>
+    <rect x="464" y="256" width="96" height="360" rx="48"/>
+    <rect x="616" y="368" width="96" height="136" rx="48"/>
+  </g>
+</svg>

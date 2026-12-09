@@ -1,0 +1,3754 @@
+{
+ " (auf diesem Gerät gespeichert)": {
+  "en": " (saved on this device)",
+  "fr": " (enregistré sur cet appareil)"
+ },
+ " Der Rest des Textes bleibt, wie er ist.": {
+  "en": " The rest of the text stays as it is.",
+  "fr": " Le reste du texte reste tel quel."
+ },
+ " Die Hinweise werden auch beim Erstellen über die Schaltflächen oben berücksichtigt.": {
+  "en": " The hints are also used when creating with the buttons above.",
+  "fr": " Les indications sont aussi prises en compte lors de la création avec les boutons ci-dessus."
+ },
+ " von ": {
+  "en": " of ",
+  "fr": " du "
+ },
+ " · in Zwischenablage": {
+  "en": " · in clipboard",
+  "fr": " · dans le presse-papiers"
+ },
+ " · mit KI verbessert": {
+  "en": " · improved with AI",
+  "fr": " · amélioré par l'IA"
+ },
+ "# KI-Zusammenfassung: {0}\n\n": {
+  "en": "# AI summary: {0}\n\n",
+  "fr": "# Résumé IA : {0}\n\n"
+ },
+ "# Transkript: {0}\n\n": {
+  "en": "# Transcript: {0}\n\n",
+  "fr": "# Transcription : {0}\n\n"
+ },
+ "# Zusammenfassung: {0}\n\n": {
+  "en": "# Summary: {0}\n\n",
+  "fr": "# Résumé : {0}\n\n"
+ },
+ "+ Neue Besprechung": {
+  "en": "+ New meeting",
+  "fr": "+ Nouvelle réunion"
+ },
+ ", optimiert": {
+  "en": ", optimized",
+  "fr": ", optimisé"
+ },
+ ", sehr schnell": {
+  "en": ", very fast",
+  "fr": ", très rapide"
+ },
+ ", sprechen Sie, und drücken Sie die Tasten noch einmal. Der Text wird dort eingefügt, wo der Cursor steht – in jedem Programm.": {
+  "en": ", speak, and press the keys again. The text is inserted where the cursor is – in any program.",
+  "fr": ", parlez, puis appuyez à nouveau sur les touches. Le texte est inséré là où se trouve le curseur – dans n'importe quel programme."
+ },
+ "API-Schlüssel": {
+  "en": "API key",
+  "fr": "Clé API"
+ },
+ "Abbrechen": {
+  "en": "Cancel",
+  "fr": "Annuler"
+ },
+ "Abgebrochen": {
+  "en": "Cancelled",
+  "fr": "Annulé"
+ },
+ "Abgebrochen.": {
+  "en": "Cancelled.",
+  "fr": "Annulé."
+ },
+ "Abschnitt": {
+  "en": "segment",
+  "fr": "segment"
+ },
+ "Abschnitt löschen": {
+  "en": "Delete section",
+  "fr": "Supprimer la section"
+ },
+ "Abschnitte": {
+  "en": "segments",
+  "fr": "segments"
+ },
+ "Abschnitten": {
+  "en": "segments",
+  "fr": "segments"
+ },
+ "Abschnittstitel bearbeiten": {
+  "en": "Edit section title",
+  "fr": "Modifier le titre de la section"
+ },
+ "Adresse (Base URL)": {
+  "en": "Address (base URL)",
+  "fr": "Adresse (URL de base)"
+ },
+ "Adresse oder Modell nicht gefunden. Bitte unter Einstellungen → KI prüfen.": {
+  "en": "Address or model not found. Please check under Settings → AI.",
+  "fr": "Adresse ou modèle introuvable. Veuillez vérifier dans Paramètres → IA."
+ },
+ "Adresse:": {
+  "en": "Address:",
+  "fr": "Adresse :"
+ },
+ "Aktiv": {
+  "en": "Active",
+  "fr": "Actif"
+ },
+ "Alle Sprachen": {
+  "en": "All languages",
+  "fr": "Toutes les langues"
+ },
+ "Alle sind informiert": {
+  "en": "Everyone has been told",
+  "fr": "Tout le monde est informé"
+ },
+ "Alle zugehörigen Daten wurden entfernt.": {
+  "en": "All related data was removed.",
+  "fr": "Toutes les données associées ont été supprimées."
+ },
+ "Alles bereit. Die App wird gestartet …": {
+  "en": "All set. Starting the app …",
+  "fr": "Tout est prêt. Démarrage de l'application …"
+ },
+ "Allgemein": {
+  "en": "General",
+  "fr": "Général"
+ },
+ "Als Text speichern": {
+  "en": "Save as text",
+  "fr": "Enregistrer en texte"
+ },
+ "Als Word speichern (.docx)": {
+  "en": "Save as Word (.docx)",
+  "fr": "Enregistrer en Word (.docx)"
+ },
+ "Am genauesten": {
+  "en": "Most accurate",
+  "fr": "Le plus précis"
+ },
+ "Am gewählten Ort wurden keine Daten gefunden. Bitte wählen Sie den Meetily-Ordner, den Backend-Ordner oder direkt die Datenbank-Datei.": {
+  "en": "No data was found at the chosen location. Please choose the Meetily folder, the backend folder or the database file directly.",
+  "fr": "Aucune donnée trouvée à l'emplacement choisi. Veuillez choisir le dossier Meetily, le dossier backend ou directement le fichier de base de données."
+ },
+ "Am schnellsten": {
+  "en": "Fastest",
+  "fr": "Le plus rapide"
+ },
+ "Anbieter wählen": {
+  "en": "Choose provider",
+  "fr": "Choisir le fournisseur"
+ },
+ "Andere (OpenAI-kompatibel)": {
+  "en": "Other (OpenAI-compatible)",
+  "fr": "Autre (compatible OpenAI)"
+ },
+ "Andere Datei wählen": {
+  "en": "Choose another file",
+  "fr": "Choisir un autre fichier"
+ },
+ "Anmerkung": {
+  "en": "Note",
+  "fr": "Note"
+ },
+ "Anmerkung gespeichert": {
+  "en": "Note saved",
+  "fr": "Note enregistrée"
+ },
+ "Anzeigen": {
+  "en": "Show",
+  "fr": "Afficher"
+ },
+ "App nicht bereit": {
+  "en": "App not ready",
+  "fr": "Application pas prête"
+ },
+ "Art der Verbesserung": {
+  "en": "Type of improvement",
+  "fr": "Type d'amélioration"
+ },
+ "Auch der Systemton ist nicht verfügbar.": {
+  "en": "System audio is not available either.",
+  "fr": "Le son système n'est pas disponible non plus."
+ },
+ "Audio vorhanden": {
+  "en": "Audio available",
+  "fr": "Audio disponible"
+ },
+ "Audio wird verarbeitet …": {
+  "en": "Processing audio …",
+  "fr": "Traitement de l'audio …"
+ },
+ "Audio während der Aufnahme speichern": {
+  "en": "Save audio during recording",
+  "fr": "Enregistrer l'audio pendant l'enregistrement"
+ },
+ "Audio-Import ist deaktiviert.": {
+  "en": "Audio import is turned off.",
+  "fr": "L'import audio est désactivé."
+ },
+ "Audioaufnahmen bleiben nach der Transkription gespeichert.": {
+  "en": "Audio recordings are kept after transcription.",
+  "fr": "Les enregistrements audio sont conservés après la transcription."
+ },
+ "Audioaufnahmen werden nach der Transkription automatisch gelöscht.": {
+  "en": "Audio recordings are deleted automatically after transcription.",
+  "fr": "Les enregistrements audio sont supprimés automatiquement après la transcription."
+ },
+ "Audiodatei auswählen": {
+  "en": "Choose audio file",
+  "fr": "Choisir un fichier audio"
+ },
+ "Audiodatei hier ablegen": {
+  "en": "Drop audio file here",
+  "fr": "Déposez le fichier audio ici"
+ },
+ "Audiodatei importieren und neu transkribieren": {
+  "en": "Import audio file and transcribe again",
+  "fr": "Importer un fichier audio et transcrire à nouveau"
+ },
+ "Audiodatei transkribieren": {
+  "en": "Transcribe audio file",
+  "fr": "Transcrire un fichier audio"
+ },
+ "Audiodatei wird transkribiert …": {
+  "en": "Transcribing audio file …",
+  "fr": "Transcription du fichier audio …"
+ },
+ "Audiodateien transkribieren oder Besprechungen mit anderer Sprache neu transkribieren.": {
+  "en": "Transcribe audio files or transcribe meetings again with another language.",
+  "fr": "Transcrire des fichiers audio ou retranscrire des réunions dans une autre langue."
+ },
+ "Audiogerät auswählen": {
+  "en": "Choose audio device",
+  "fr": "Choisir le périphérique audio"
+ },
+ "Audiogeräte": {
+  "en": "Audio devices",
+  "fr": "Périphériques audio"
+ },
+ "Audiogeräte gespeichert": {
+  "en": "Audio devices saved",
+  "fr": "Périphériques audio enregistrés"
+ },
+ "Auf das Mikrofon kann nicht zugegriffen werden. Bitte prüfen Sie:\n• Ist das Mikrofon angeschlossen?\n• Hat die App Zugriff auf das Mikrofon?\n• Wird das Mikrofon von einer anderen App verwendet?": {
+  "en": "The microphone cannot be accessed. Please check:\n• Is the microphone connected?\n• Does the app have access to the microphone?\n• Is the microphone being used by another app?",
+  "fr": "Impossible d'accéder au microphone. Veuillez vérifier :\n• Le microphone est-il branché ?\n• L'application a-t-elle accès au microphone ?\n• Le microphone est-il utilisé par une autre application ?"
+ },
+ "Auf diesem Gerät gespeichert (Besprechung ohne Ordner)": {
+  "en": "Saved on this device (meeting without folder)",
+  "fr": "Enregistré sur cet appareil (réunion sans dossier)"
+ },
+ "Auf diesem Gerät gibt es Daten aus einer früheren Meetily-Installation (Python-Version).": {
+  "en": "This device has data from a previous Meetily installation (Python version).",
+  "fr": "Cet appareil contient des données d'une ancienne installation de Meetily (version Python)."
+ },
+ "Aufnahme": {
+  "en": "Recording",
+  "fr": "Enregistrement"
+ },
+ "Aufnahme beenden": {
+  "en": "Stop recording",
+  "fr": "Arrêter l'enregistrement"
+ },
+ "Aufnahme erneut transkribieren": {
+  "en": "Transcribe recording again",
+  "fr": "Transcrire à nouveau l'enregistrement"
+ },
+ "Aufnahme fehlgeschlagen": {
+  "en": "Recording failed",
+  "fr": "Échec de l'enregistrement"
+ },
+ "Aufnahme fortsetzen": {
+  "en": "Resume recording",
+  "fr": "Reprendre l'enregistrement"
+ },
+ "Aufnahme gestartet: {0}": {
+  "en": "Recording started: {0}",
+  "fr": "Enregistrement démarré : {0}"
+ },
+ "Aufnahme konnte nicht gestartet werden: {0}": {
+  "en": "Recording could not be started: {0}",
+  "fr": "L'enregistrement n'a pas pu démarrer : {0}"
+ },
+ "Aufnahme läuft …": {
+  "en": "Recording …",
+  "fr": "Enregistrement …"
+ },
+ "Aufnahme pausieren": {
+  "en": "Pause recording",
+  "fr": "Mettre l'enregistrement en pause"
+ },
+ "Aufnahme pausiert": {
+  "en": "Recording paused",
+  "fr": "Enregistrement en pause"
+ },
+ "Aufnahme starten": {
+  "en": "Start recording",
+  "fr": "Démarrer l'enregistrement"
+ },
+ "Aufnahme wird gestartet …": {
+  "en": "Starting recording …",
+  "fr": "Démarrage de l'enregistrement …"
+ },
+ "Aufnahme, solange die Tasten gedrückt sind": {
+  "en": "Records while the keys are held down",
+  "fr": "Enregistre tant que les touches sont maintenues"
+ },
+ "Aufnahmen sind möglich, sobald die Spracherkennung bereit ist.": {
+  "en": "Recordings are possible as soon as speech recognition is ready.",
+  "fr": "Les enregistrements sont possibles dès que la reconnaissance vocale est prête."
+ },
+ "Aufnahme…": {
+  "en": "Recording…",
+  "fr": "Enregistrement…"
+ },
+ "Aufzählung": {
+  "en": "Bullet list",
+  "fr": "Liste à puces"
+ },
+ "Ausgeschaltete Testfunktionen werden ausgeblendet. Ihre Besprechungen bleiben erhalten.": {
+  "en": "Disabled test features are hidden. Your meetings are kept.",
+  "fr": "Les fonctions de test désactivées sont masquées. Vos réunions sont conservées."
+ },
+ "Ausgewogen": {
+  "en": "Balanced",
+  "fr": "Équilibré"
+ },
+ "Ausgewogen+": {
+  "en": "Balanced+",
+  "fr": "Équilibré+"
+ },
+ "Ausgewogene Qualität": {
+  "en": "Balanced quality",
+  "fr": "Qualité équilibrée"
+ },
+ "Ausprobieren": {
+  "en": "Try it",
+  "fr": "Essayer"
+ },
+ "Auswahl läuft …": {
+  "en": "Selecting …",
+  "fr": "Sélection en cours …"
+ },
+ "Automatisch (schnell, Parakeet)": {
+  "en": "Automatic (fast, Parakeet)",
+  "fr": "Automatique (rapide, Parakeet)"
+ },
+ "Automatisch erkennen": {
+  "en": "Detect automatically",
+  "fr": "Détection automatique"
+ },
+ "Basiert auf Meetily von Zackriya Solutions, MIT-Lizenz.": {
+  "en": "Based on Meetily by Zackriya Solutions, MIT licence.",
+  "fr": "Basé sur Meetily de Zackriya Solutions, licence MIT."
+ },
+ "Basis-Adresse der OpenAI-kompatiblen Schnittstelle": {
+  "en": "Base address of the OpenAI-compatible API",
+  "fr": "Adresse de base de l'API compatible OpenAI"
+ },
+ "Bearbeiten": {
+  "en": "Edit",
+  "fr": "Modifier"
+ },
+ "Bedienung": {
+  "en": "Operation",
+  "fr": "Utilisation"
+ },
+ "Beenden": {
+  "en": "Quit",
+  "fr": "Quitter"
+ },
+ "Begonnen am": {
+  "en": "Started on",
+  "fr": "Commencé le"
+ },
+ "Bei Cloud-Anbietern wird der Text (Diktat oder Transkript) an den gewählten Anbieter gesendet. Audio wird nie gesendet.": {
+  "en": "With cloud providers, the text (dictation or transcript) is sent to the chosen provider. Audio is never sent.",
+  "fr": "Avec les fournisseurs cloud, le texte (dictée ou transcription) est envoyé au fournisseur choisi. L'audio n'est jamais envoyé."
+ },
+ "Bei Parakeet kann keine Sprache gewählt werden. Die Sprache wird immer automatisch erkannt.": {
+  "en": "With Parakeet no language can be chosen. The language is always detected automatically.",
+  "fr": "Avec Parakeet, aucune langue ne peut être choisie. La langue est toujours détectée automatiquement."
+ },
+ "Bei der Transkription ist ein Fehler aufgetreten.": {
+  "en": "An error occurred during transcription.",
+  "fr": "Une erreur s'est produite pendant la transcription."
+ },
+ "Bei der neuen Transkription ist ein Fehler aufgetreten.": {
+  "en": "An error occurred during the new transcription.",
+  "fr": "Une erreur s'est produite pendant la nouvelle transcription."
+ },
+ "Benachrichtigungen": {
+  "en": "Notifications",
+  "fr": "Notifications"
+ },
+ "Berechtigung erforderlich": {
+  "en": "Permission required",
+  "fr": "Autorisation requise"
+ },
+ "Berechtigungen erforderlich": {
+  "en": "Permissions required",
+  "fr": "Autorisations requises"
+ },
+ "Berechtigungen erteilen": {
+  "en": "Grant permissions",
+  "fr": "Accorder les autorisations"
+ },
+ "Bereit": {
+  "en": "Ready",
+  "fr": "Prêt"
+ },
+ "Besprechung": {
+  "en": "Meeting",
+  "fr": "Réunion"
+ },
+ "Besprechung aufnehmen": {
+  "en": "Record a meeting",
+  "fr": "Enregistrer une réunion"
+ },
+ "Besprechung beginnt in {0} Minuten": {
+  "en": "Meeting starts in {0} minutes",
+  "fr": "La réunion commence dans {0} minutes"
+ },
+ "Besprechung gelöscht": {
+  "en": "Meeting deleted",
+  "fr": "Réunion supprimée"
+ },
+ "Besprechung gespeichert.": {
+  "en": "Meeting saved.",
+  "fr": "Réunion enregistrée."
+ },
+ "Besprechung löschen": {
+  "en": "Delete meeting",
+  "fr": "Supprimer la réunion"
+ },
+ "Besprechung neu transkribieren": {
+  "en": "Transcribe meeting again",
+  "fr": "Transcrire à nouveau la réunion"
+ },
+ "Besprechung ohne Titel": {
+  "en": "Untitled meeting",
+  "fr": "Réunion sans titre"
+ },
+ "Besprechung wiederhergestellt.": {
+  "en": "Meeting restored.",
+  "fr": "Réunion restaurée."
+ },
+ "Besprechung wird gespeichert …": {
+  "en": "Saving meeting …",
+  "fr": "Enregistrement de la réunion …"
+ },
+ "Besprechung {0}": {
+  "en": "Meeting {0}",
+  "fr": "Réunion {0}"
+ },
+ "Besprechung {0}.{1}.{2} {3}:{4}:{5}": {
+  "en": "Meeting {2}-{1}-{0} {3}:{4}:{5}",
+  "fr": "Réunion {0}/{1}/{2} {3}:{4}:{5}"
+ },
+ "Besprechung öffnen": {
+  "en": "Open meeting",
+  "fr": "Ouvrir la réunion"
+ },
+ "Besprechung „{0}“ beginnt in {1} Minuten": {
+  "en": "Meeting “{0}” starts in {1} minutes",
+  "fr": "La réunion « {0} » commence dans {1} minutes"
+ },
+ "Besprechungen": {
+  "en": "Meetings",
+  "fr": "Réunions"
+ },
+ "Besprechungen durchsuchen …": {
+  "en": "Search meetings …",
+  "fr": "Rechercher des réunions …"
+ },
+ "Bewegt sich kein Balken? Prüfen Sie, ob das Mikrofon stummgeschaltet ist, und in Windows unter Einstellungen → Datenschutz → Mikrofon, ob Desktop-Apps darauf zugreifen dürfen.": {
+  "en": "No bar moving? Check whether the microphone is muted and, on Windows, under Settings → Privacy → Microphone, whether desktop apps may use it.",
+  "fr": "Aucune barre ne bouge ? Vérifiez si le microphone est coupé et, sous Windows, dans Paramètres → Confidentialité → Microphone, si les applications de bureau y ont accès."
+ },
+ "Bild ab": {
+  "en": "Page Down",
+  "fr": "Page suiv."
+ },
+ "Bild auf": {
+  "en": "Page Up",
+  "fr": "Page préc."
+ },
+ "Bis dahin wird die Sprache automatisch erkannt.": {
+  "en": "Until then the language is detected automatically.",
+  "fr": "D'ici là, la langue est détectée automatiquement."
+ },
+ "Bitte ein Modell angeben.": {
+  "en": "Please enter a model.",
+  "fr": "Veuillez indiquer un modèle."
+ },
+ "Bitte einen Moment warten …": {
+  "en": "Please wait a moment …",
+  "fr": "Veuillez patienter un instant …"
+ },
+ "Bitte einen Namen mit höchstens 60 Zeichen eingeben.": {
+  "en": "Please enter a name with at most 60 characters.",
+  "fr": "Veuillez saisir un nom de 60 caractères maximum."
+ },
+ "Bitte ergänzen Sie eine Haupttaste (z. B. Leertaste oder einen Buchstaben).": {
+  "en": "Please add a main key (e.g. Space or a letter).",
+  "fr": "Veuillez ajouter une touche principale (par ex. Espace ou une lettre)."
+ },
+ "Bitte erlauben Sie den Zugriff auf das Mikrofon unter Systemeinstellungen > Datenschutz & Sicherheit > Mikrofon.": {
+  "en": "Please allow microphone access under System Settings > Privacy & Security > Microphone.",
+  "fr": "Veuillez autoriser l'accès au microphone dans Réglages Système > Confidentialité et sécurité > Microphone."
+ },
+ "Bitte erlauben Sie die Audioaufnahme unter Systemeinstellungen → Datenschutz & Sicherheit → Audioaufnahme.": {
+  "en": "Please allow audio recording under System Settings → Privacy & Security → Audio Recording.",
+  "fr": "Veuillez autoriser l'enregistrement audio dans Réglages Système → Confidentialité et sécurité → Enregistrement audio."
+ },
+ "Bitte erstellen Sie eine neue Zusammenfassung.": {
+  "en": "Please create a new summary.",
+  "fr": "Veuillez créer un nouveau résumé."
+ },
+ "Bitte exportieren oder kopieren Sie den Text.": {
+  "en": "Please export or copy the text.",
+  "fr": "Veuillez exporter ou copier le texte."
+ },
+ "Bitte geben Sie zuerst die Server-Adresse und den Modellnamen ein": {
+  "en": "Please enter the server address and the model name first",
+  "fr": "Veuillez d'abord saisir l'adresse du serveur et le nom du modèle"
+ },
+ "Bitte höchstens 50 Teilnehmende eintragen.": {
+  "en": "Please enter at most 50 participants.",
+  "fr": "Veuillez saisir 50 participants maximum."
+ },
+ "Bitte informieren Sie alle Teilnehmenden, dass die Besprechung aufgenommen wird.": {
+  "en": "Please tell all participants that the meeting is being recorded.",
+  "fr": "Veuillez informer tous les participants que la réunion est enregistrée."
+ },
+ "Bitte informieren Sie alle Teilnehmenden, dass die Besprechung aufgezeichnet und transkribiert wird.": {
+  "en": "Please tell all participants that the meeting is being recorded and transcribed.",
+  "fr": "Veuillez informer tous les participants que la réunion est enregistrée et transcrite."
+ },
+ "Bitte installieren Sie Ollama, bevor Sie Modelle herunterladen.": {
+  "en": "Please install Ollama before downloading models.",
+  "fr": "Veuillez installer Ollama avant de télécharger des modèles."
+ },
+ "Bitte kombinieren Sie die Taste mit Strg, Alt oder Umschalt.": {
+  "en": "Please combine the key with Ctrl, Alt or Shift.",
+  "fr": "Veuillez combiner la touche avec Ctrl, Alt ou Maj."
+ },
+ "Bitte laden Sie zuerst das Spracherkennungsmodell herunter (Einstellungen).": {
+  "en": "Please download the speech recognition model first (Settings).",
+  "fr": "Veuillez d'abord télécharger le modèle de reconnaissance vocale (Paramètres)."
+ },
+ "Bitte legen Sie eine Tastenkombination fest.": {
+  "en": "Please set a keyboard shortcut.",
+  "fr": "Veuillez définir un raccourci clavier."
+ },
+ "Bitte nur eine Haupttaste verwenden.": {
+  "en": "Please use only one main key.",
+  "fr": "Veuillez n'utiliser qu'une seule touche principale."
+ },
+ "Bitte prüfen Sie das Mikrofon unter „Diktieren“ → „Mikrofon“.": {
+  "en": "Please check the microphone under “Dictate” → “Microphone”.",
+  "fr": "Veuillez vérifier le microphone dans « Dicter » → « Microphone »."
+ },
+ "Bitte prüfen Sie das Mikrofon: Unter „Diktieren“ → „Mikrofon“ können Sie alle Mikrofone testen und das richtige wählen.": {
+  "en": "Please check the microphone: under “Dictate” → “Microphone” you can test all microphones and choose the right one.",
+  "fr": "Veuillez vérifier le microphone : dans « Dicter » → « Microphone », vous pouvez tester tous les microphones et choisir le bon."
+ },
+ "Bitte prüfen Sie die Netzwerkverbindung und versuchen Sie es erneut.": {
+  "en": "Please check the network connection and try again.",
+  "fr": "Veuillez vérifier la connexion réseau et réessayer."
+ },
+ "Bitte prüfen Sie:": {
+  "en": "Please check:",
+  "fr": "Veuillez vérifier :"
+ },
+ "Bitte schließen Sie zuerst die Einrichtung ab.": {
+  "en": "Please finish the setup first.",
+  "fr": "Veuillez d'abord terminer la configuration."
+ },
+ "Bitte sprechen Sie jetzt …": {
+  "en": "Please speak now …",
+  "fr": "Veuillez parler maintenant …"
+ },
+ "Bitte starten Sie den Download erneut.": {
+  "en": "Please start the download again.",
+  "fr": "Veuillez relancer le téléchargement."
+ },
+ "Bitte versuchen Sie es erneut.": {
+  "en": "Please try again.",
+  "fr": "Veuillez réessayer."
+ },
+ "Bitte versuchen Sie es erneut. Wenn der Fehler bleibt, prüfen Sie Einstellungen → KI.": {
+  "en": "Please try again. If the error persists, check Settings → AI.",
+  "fr": "Veuillez réessayer. Si l'erreur persiste, vérifiez Paramètres → IA."
+ },
+ "Bitte warten Sie, bis der Download abgeschlossen ist.": {
+  "en": "Please wait until the download is complete.",
+  "fr": "Veuillez attendre la fin du téléchargement."
+ },
+ "Bitte warten …": {
+  "en": "Please wait …",
+  "fr": "Veuillez patienter …"
+ },
+ "Bitte wählen": {
+  "en": "Please choose",
+  "fr": "Veuillez choisir"
+ },
+ "Bitte ziehen Sie eine Audiodatei hierher.": {
+  "en": "Please drop an audio file here.",
+  "fr": "Veuillez déposer un fichier audio ici."
+ },
+ "Bluetooth-Wiedergabe erkannt": {
+  "en": "Bluetooth playback detected",
+  "fr": "Lecture Bluetooth détectée"
+ },
+ "Breite von Transkript und Zusammenfassung ändern": {
+  "en": "Change the width of transcript and summary",
+  "fr": "Modifier la largeur de la transcription et du résumé"
+ },
+ "Computerton bei Besprechungen mitschreiben": {
+  "en": "Transcribe computer sound in meetings",
+  "fr": "Transcrire le son de l'ordinateur pendant les réunions"
+ },
+ "Computerton wird mitgeschrieben.": {
+  "en": "Computer sound is transcribed too.",
+  "fr": "Le son de l'ordinateur est aussi transcrit."
+ },
+ "Das Limit des KI-Anbieters ist erreicht. Bitte später erneut versuchen.": {
+  "en": "The AI provider's limit has been reached. Please try again later.",
+  "fr": "La limite du fournisseur d'IA est atteinte. Veuillez réessayer plus tard."
+ },
+ "Das Mikrofon kann nicht gestartet werden.": {
+  "en": "The microphone cannot be started.",
+  "fr": "Le microphone ne peut pas démarrer."
+ },
+ "Das Mikrofon kann nicht geöffnet werden.": {
+  "en": "The microphone cannot be opened.",
+  "fr": "Le microphone ne peut pas être ouvert."
+ },
+ "Das Mikrofon konnte nicht gespeichert werden.": {
+  "en": "The microphone could not be saved.",
+  "fr": "Le microphone n'a pas pu être enregistré."
+ },
+ "Das Mikrofon reagiert nicht.": {
+  "en": "The microphone does not respond.",
+  "fr": "Le microphone ne répond pas."
+ },
+ "Das Mikrofonformat wird nicht unterstützt.": {
+  "en": "The microphone format is not supported.",
+  "fr": "Le format du microphone n'est pas pris en charge."
+ },
+ "Das Modell für Zusammenfassungen konnte nicht geprüft werden. Bitte prüfen Sie die Einstellungen.": {
+  "en": "The summary model could not be checked. Please check the settings.",
+  "fr": "Le modèle de résumé n'a pas pu être vérifié. Veuillez vérifier les paramètres."
+ },
+ "Das Modell ist bereit. Das Fenster wird geschlossen …": {
+  "en": "The model is ready. Closing the window …",
+  "fr": "Le modèle est prêt. Fermeture de la fenêtre …"
+ },
+ "Das Modell wird einmalig aus dem Internet geladen. Danach funktioniert die Spracherkennung auch ohne Internet.": {
+  "en": "The model is downloaded from the internet once. After that, speech recognition also works offline.",
+  "fr": "Le modèle est téléchargé une seule fois depuis Internet. Ensuite, la reconnaissance vocale fonctionne aussi hors ligne."
+ },
+ "Das Modell wurde entfernt. Der Speicherplatz ist wieder frei.": {
+  "en": "The model was removed. The disk space is free again.",
+  "fr": "Le modèle a été supprimé. L'espace disque est libéré."
+ },
+ "Das Modell wurde heruntergeladen und kann verwendet werden.": {
+  "en": "The model was downloaded and can be used.",
+  "fr": "Le modèle a été téléchargé et peut être utilisé."
+ },
+ "Das Spracherkennungsmodell wird noch geladen.": {
+  "en": "The speech recognition model is still loading.",
+  "fr": "Le modèle de reconnaissance vocale est encore en cours de chargement."
+ },
+ "Das Transkript konnte für die Zusammenfassung nicht geladen werden": {
+  "en": "The transcript could not be loaded for the summary",
+  "fr": "La transcription n'a pas pu être chargée pour le résumé"
+ },
+ "Das Transkript konnte nicht geladen werden": {
+  "en": "The transcript could not be loaded",
+  "fr": "La transcription n'a pas pu être chargée"
+ },
+ "Das Transkript konnte nicht zum Kopieren geladen werden": {
+  "en": "The transcript could not be loaded for copying",
+  "fr": "La transcription n'a pas pu être chargée pour la copie"
+ },
+ "Das Transkript wird ausgewertet …": {
+  "en": "Analysing the transcript …",
+  "fr": "Analyse de la transcription …"
+ },
+ "Das Transkript wird in Teilen zusammengefasst. Das dauert etwas länger.": {
+  "en": "The transcript is summarised in parts. This takes a little longer.",
+  "fr": "La transcription est résumée par parties. Cela prend un peu plus de temps."
+ },
+ "Das Transkript wurde wiederhergestellt (ohne Audio).": {
+  "en": "The transcript was restored (without audio).",
+  "fr": "La transcription a été restaurée (sans audio)."
+ },
+ "Das gewählte Mikrofon empfängt nichts, ein anderes schon. Bitte wählen Sie das Mikrofon mit dem grünen Balken.": {
+  "en": "The selected microphone receives nothing, another one does. Please choose the microphone with the green bar.",
+  "fr": "Le microphone choisi ne capte rien, un autre oui. Veuillez choisir le microphone avec la barre verte."
+ },
+ "Das integrierte KI-Modell ist nicht bereit. Bitte prüfen Sie die Modell-Einstellungen.": {
+  "en": "The built-in AI model is not ready. Please check the model settings.",
+  "fr": "Le modèle d'IA intégré n'est pas prêt. Veuillez vérifier les paramètres du modèle."
+ },
+ "Das kann einige Minuten dauern.": {
+  "en": "This can take a few minutes.",
+  "fr": "Cela peut prendre quelques minutes."
+ },
+ "Das kann je nach Länge einige Minuten dauern.": {
+  "en": "Depending on its length, this can take a few minutes.",
+  "fr": "Selon sa durée, cela peut prendre quelques minutes."
+ },
+ "Datei konnte nicht gespeichert werden": {
+  "en": "File could not be saved",
+  "fr": "Le fichier n'a pas pu être enregistré"
+ },
+ "Datei wird geprüft …": {
+  "en": "Checking file …",
+  "fr": "Vérification du fichier …"
+ },
+ "Dateiformat:": {
+  "en": "File format:",
+  "fr": "Format de fichier :"
+ },
+ "Dateiname mit Zeitstempel: recording_JJJJMMTT_HHMMSS.": {
+  "en": "File name with timestamp: recording_YYYYMMDD_HHMMSS.",
+  "fr": "Nom de fichier avec horodatage : recording_AAAAMMJJ_HHMMSS."
+ },
+ "Daten gefunden": {
+  "en": "Data found",
+  "fr": "Données trouvées"
+ },
+ "Daten werden gesucht …": {
+  "en": "Searching for data …",
+  "fr": "Recherche des données …"
+ },
+ "Daten wurden übernommen. Die App wird neu geladen …": {
+  "en": "Data imported. The app is reloading …",
+  "fr": "Données importées. L'application se recharge …"
+ },
+ "Daten übernehmen": {
+  "en": "Import data",
+  "fr": "Importer les données"
+ },
+ "Datenbank auswählen": {
+  "en": "Choose database",
+  "fr": "Choisir la base de données"
+ },
+ "Datenbank und Spracherkennungsmodelle liegen im Anwendungsdatenordner. Audioaufnahmen und Transkripte werden gemäß den Vorgaben Ihrer Organisation automatisch gelöscht.": {
+  "en": "The database and speech recognition models are in the application data folder. Audio recordings and transcripts are deleted automatically according to your settings.",
+  "fr": "La base de données et les modèles de reconnaissance vocale se trouvent dans le dossier de données de l'application. Les enregistrements audio et les transcriptions sont supprimés automatiquement selon vos paramètres."
+ },
+ "Datenschutz": {
+  "en": "Privacy",
+  "fr": "Confidentialité"
+ },
+ "Datum": {
+  "en": "Date",
+  "fr": "Date"
+ },
+ "Dauert nur wenige Minuten": {
+  "en": "Takes only a few minutes",
+  "fr": "Ne prend que quelques minutes"
+ },
+ "Der API-Schlüssel konnte nicht gespeichert werden.": {
+  "en": "The API key could not be saved.",
+  "fr": "La clé API n'a pas pu être enregistrée."
+ },
+ "Der API-Schlüssel wurde abgelehnt. Bitte unter Einstellungen → KI prüfen.": {
+  "en": "The API key was rejected. Please check under Settings → AI.",
+  "fr": "La clé API a été refusée. Veuillez vérifier dans Paramètres → IA."
+ },
+ "Der API-Schlüssel wurde gelöscht.": {
+  "en": "The API key was deleted.",
+  "fr": "La clé API a été supprimée."
+ },
+ "Der Aufnahme-Ordner konnte nicht geöffnet werden": {
+  "en": "The recording folder could not be opened",
+  "fr": "Le dossier d'enregistrement n'a pas pu être ouvert"
+ },
+ "Der Download ist fehlgeschlagen.": {
+  "en": "The download failed.",
+  "fr": "Le téléchargement a échoué."
+ },
+ "Der Download läuft im Hintergrund weiter.": {
+  "en": "The download continues in the background.",
+  "fr": "Le téléchargement continue en arrière-plan."
+ },
+ "Der Download wird noch beendet. Danach können Sie es erneut versuchen.": {
+  "en": "The download is still finishing. You can try again afterwards.",
+  "fr": "Le téléchargement se termine encore. Vous pourrez réessayer ensuite."
+ },
+ "Der KI-Anbieter hat gerade eine Störung. Bitte später erneut versuchen.": {
+  "en": "The AI provider has a problem right now. Please try again later.",
+  "fr": "Le fournisseur d'IA rencontre un problème. Veuillez réessayer plus tard."
+ },
+ "Der Link konnte nicht geöffnet werden. Bitte prüfen Sie Ihren Standard-Browser und versuchen Sie es erneut.": {
+  "en": "The link could not be opened. Please check your default browser and try again.",
+  "fr": "Le lien n'a pas pu être ouvert. Veuillez vérifier votre navigateur par défaut et réessayer."
+ },
+ "Der Mikrofontest konnte nicht gestartet werden.": {
+  "en": "The microphone test could not be started.",
+  "fr": "Le test du microphone n'a pas pu démarrer."
+ },
+ "Der Name konnte nicht gespeichert werden.": {
+  "en": "The name could not be saved.",
+  "fr": "Le nom n'a pas pu être enregistré."
+ },
+ "Der Ordner der Besprechung wurde nicht gefunden.": {
+  "en": "The meeting folder was not found.",
+  "fr": "Le dossier de la réunion est introuvable."
+ },
+ "Der Speichern-Dialog konnte nicht geöffnet werden.": {
+  "en": "The save dialog could not be opened.",
+  "fr": "La boîte de dialogue d'enregistrement n'a pas pu s'ouvrir."
+ },
+ "Der Status der Parakeet-Modelle kann nicht verfolgt werden": {
+  "en": "The status of the Parakeet models cannot be tracked",
+  "fr": "L'état des modèles Parakeet ne peut pas être suivi"
+ },
+ "Der Systemton ist nicht verfügbar. Sie können trotzdem mit dem Mikrofon aufnehmen, der Ton des Computers wird dann aber nicht aufgezeichnet.": {
+  "en": "System audio is not available. You can still record with the microphone, but the computer's sound will not be recorded.",
+  "fr": "Le son système n'est pas disponible. Vous pouvez quand même enregistrer avec le microphone, mais le son de l'ordinateur ne sera pas enregistré."
+ },
+ "Der Systemton kann nicht aufgenommen werden. Bitte prüfen Sie die Audio-Einstellungen.": {
+  "en": "System audio cannot be recorded. Please check the audio settings.",
+  "fr": "Le son système ne peut pas être enregistré. Veuillez vérifier les paramètres audio."
+ },
+ "Der Text ist zu lang für die KI-Funktion.": {
+  "en": "The text is too long for the AI feature.",
+  "fr": "Le texte est trop long pour la fonction IA."
+ },
+ "Der Text ist zu lang zum Speichern.": {
+  "en": "The text is too long to save.",
+  "fr": "Le texte est trop long pour être enregistré."
+ },
+ "Der Text konnte nicht eingefügt werden.": {
+  "en": "The text could not be inserted.",
+  "fr": "Le texte n'a pas pu être inséré."
+ },
+ "Der Text konnte nicht eingefügt werden. Er liegt in der Zwischenablage (Strg+V).": {
+  "en": "The text could not be inserted. It is in the clipboard (Ctrl+V).",
+  "fr": "Le texte n'a pas pu être inséré. Il se trouve dans le presse-papiers (Ctrl+V)."
+ },
+ "Der Text konnte nicht gespeichert werden.": {
+  "en": "The text could not be saved.",
+  "fr": "Le texte n'a pas pu être enregistré."
+ },
+ "Der Text konnte nicht in die Zwischenablage kopiert werden.": {
+  "en": "The text could not be copied to the clipboard.",
+  "fr": "Le texte n'a pas pu être copié dans le presse-papiers."
+ },
+ "Der Text wird nicht automatisch eingefügt. Sie fügen ihn selbst mit Strg+V ein.": {
+  "en": "The text is not inserted automatically. Paste it yourself with Ctrl+V.",
+  "fr": "Le texte n'est pas inséré automatiquement. Collez-le vous-même avec Ctrl+V."
+ },
+ "Der Text wird vor dem Einfügen von Ihrer KI (Einstellungen → KI) sprachlich geglättet. Ist die KI nicht erreichbar, wird der unbearbeitete Text eingefügt.": {
+  "en": "Before inserting, your AI (Settings → AI) polishes the wording. If the AI cannot be reached, the unedited text is inserted.",
+  "fr": "Avant l'insertion, votre IA (Paramètres → IA) améliore la formulation. Si l'IA n'est pas joignable, le texte brut est inséré."
+ },
+ "Der Text wurde ohne KI-Verbesserung übernommen.": {
+  "en": "The text was inserted without AI improvement.",
+  "fr": "Le texte a été inséré sans amélioration par l'IA."
+ },
+ "Der Titel darf nicht leer sein.": {
+  "en": "The title must not be empty.",
+  "fr": "Le titre ne doit pas être vide."
+ },
+ "Der Titel konnte nicht gespeichert werden.": {
+  "en": "The title could not be saved.",
+  "fr": "Le titre n'a pas pu être enregistré."
+ },
+ "Der bisherige Text wird ersetzt. Eigene Änderungen daran gehen verloren.": {
+  "en": "The current text will be replaced. Your own changes to it will be lost.",
+  "fr": "Le texte actuel sera remplacé. Vos propres modifications seront perdues."
+ },
+ "Der gewählte Speicherort wird nicht unterstützt.": {
+  "en": "The chosen location is not supported.",
+  "fr": "L'emplacement choisi n'est pas pris en charge."
+ },
+ "Die Adresse muss mit http:// oder https:// beginnen.": {
+  "en": "The address must start with http:// or https://.",
+  "fr": "L'adresse doit commencer par http:// ou https://."
+ },
+ "Die Adresse wurde geändert. Bitte klicken Sie vor dem Speichern auf „Modelle laden“.": {
+  "en": "The address was changed. Please click “Load models” before saving.",
+  "fr": "L'adresse a été modifiée. Veuillez cliquer sur « Charger les modèles » avant d'enregistrer."
+ },
+ "Die Adresse wurde geändert. Klicken Sie auf „Modelle laden“.": {
+  "en": "The address was changed. Click “Load models”.",
+  "fr": "L'adresse a été modifiée. Cliquez sur « Charger les modèles »."
+ },
+ "Die Anmerkung konnte nicht gelöscht werden.": {
+  "en": "The note could not be deleted.",
+  "fr": "La note n'a pas pu être supprimée."
+ },
+ "Die Antwort der KI war ungültig. Bitte Adresse und Modell prüfen.": {
+  "en": "The AI's answer was invalid. Please check the address and model.",
+  "fr": "La réponse de l'IA n'était pas valide. Veuillez vérifier l'adresse et le modèle."
+ },
+ "Die Audiodatei konnte nicht abgespielt werden": {
+  "en": "The audio file could not be played",
+  "fr": "Le fichier audio n'a pas pu être lu"
+ },
+ "Die Audiodatei konnte nicht geladen werden": {
+  "en": "The audio file could not be loaded",
+  "fr": "Le fichier audio n'a pas pu être chargé"
+ },
+ "Die Audiodatei wird gespeichert und – je nach Vorgabe Ihrer Organisation – nach der Transkription automatisch gelöscht.": {
+  "en": "The audio file is saved and – depending on your settings – deleted automatically after transcription.",
+  "fr": "Le fichier audio est enregistré et – selon vos paramètres – supprimé automatiquement après la transcription."
+ },
+ "Die Audiogeräte konnten nicht geladen werden. Bitte prüfen Sie die Toneinstellungen Ihres Computers.": {
+  "en": "The audio devices could not be loaded. Please check your computer's sound settings.",
+  "fr": "Les périphériques audio n'ont pas pu être chargés. Veuillez vérifier les paramètres son de votre ordinateur."
+ },
+ "Die Audiogeräte konnten nicht gespeichert werden": {
+  "en": "The audio devices could not be saved",
+  "fr": "Les périphériques audio n'ont pas pu être enregistrés"
+ },
+ "Die Aufnahme ist pausiert.": {
+  "en": "Recording is paused.",
+  "fr": "L'enregistrement est en pause."
+ },
+ "Die Aufnahme konnte nicht erkannt werden.": {
+  "en": "The recording could not be recognised.",
+  "fr": "L'enregistrement n'a pas pu être reconnu."
+ },
+ "Die Aufnahme konnte nicht fortgesetzt werden.": {
+  "en": "Recording could not be resumed.",
+  "fr": "L'enregistrement n'a pas pu reprendre."
+ },
+ "Die Aufnahme konnte nicht gestartet werden.": {
+  "en": "Recording could not be started.",
+  "fr": "L'enregistrement n'a pas pu démarrer."
+ },
+ "Die Aufnahme konnte nicht gestartet werden.\n\n{0}": {
+  "en": "Recording could not be started.\n\n{0}",
+  "fr": "L'enregistrement n'a pas pu démarrer.\n\n{0}"
+ },
+ "Die Aufnahme konnte nicht gestartet werden. Bitte prüfen Sie die Audio-Einstellungen und versuchen Sie es erneut.": {
+  "en": "Recording could not be started. Please check the audio settings and try again.",
+  "fr": "L'enregistrement n'a pas pu démarrer. Veuillez vérifier les paramètres audio et réessayer."
+ },
+ "Die Aufnahme konnte nicht pausiert werden.": {
+  "en": "Recording could not be paused.",
+  "fr": "L'enregistrement n'a pas pu être mis en pause."
+ },
+ "Die Aufnahme konnte nicht rechtzeitig gestartet werden. Bitte erneut versuchen.": {
+  "en": "Recording could not be started in time. Please try again.",
+  "fr": "L'enregistrement n'a pas pu démarrer à temps. Veuillez réessayer."
+ },
+ "Die Aufnahme konnte nicht verarbeitet werden.": {
+  "en": "The recording could not be processed.",
+  "fr": "L'enregistrement n'a pas pu être traité."
+ },
+ "Die Aufnahme läuft. Bitte informieren Sie alle Teilnehmenden, dass aufgezeichnet wird.": {
+  "en": "Recording is running. Please tell all participants that they are being recorded.",
+  "fr": "L'enregistrement est en cours. Veuillez informer tous les participants qu'ils sont enregistrés."
+ },
+ "Die Aufnahme wird fortgesetzt.": {
+  "en": "Recording resumes.",
+  "fr": "L'enregistrement reprend."
+ },
+ "Die Aufnahme wird jetzt nachträglich erkannt …": {
+  "en": "The recording is now being recognised afterwards …",
+  "fr": "L'enregistrement est maintenant reconnu après coup …"
+ },
+ "Die Aufnahme wird mit anderen Spracheinstellungen erneut verarbeitet.": {
+  "en": "The recording is processed again with different language settings.",
+  "fr": "L'enregistrement est retraité avec d'autres paramètres de langue."
+ },
+ "Die Aufnahme wurde beendet und gespeichert.": {
+  "en": "Recording stopped and saved.",
+  "fr": "L'enregistrement est arrêté et enregistré."
+ },
+ "Die Aufnahme wurde beendet.": {
+  "en": "Recording stopped.",
+  "fr": "L'enregistrement est arrêté."
+ },
+ "Die Aufnahme-Einstellungen konnten nicht geladen werden": {
+  "en": "The recording settings could not be loaded",
+  "fr": "Les paramètres d'enregistrement n'ont pas pu être chargés"
+ },
+ "Die Berechtigungen konnten nicht geprüft werden": {
+  "en": "The permissions could not be checked",
+  "fr": "Les autorisations n'ont pas pu être vérifiées"
+ },
+ "Die Besprechung konnte nicht geladen werden": {
+  "en": "The meeting could not be loaded",
+  "fr": "La réunion n'a pas pu être chargée"
+ },
+ "Die Besprechung konnte nicht gelöscht werden.": {
+  "en": "The meeting could not be deleted.",
+  "fr": "La réunion n'a pas pu être supprimée."
+ },
+ "Die Besprechung konnte nicht gelöscht werden. Bitte versuchen Sie es erneut.": {
+  "en": "The meeting could not be deleted. Please try again.",
+  "fr": "La réunion n'a pas pu être supprimée. Veuillez réessayer."
+ },
+ "Die Besprechung konnte nicht gespeichert werden (keine ID erhalten)": {
+  "en": "The meeting could not be saved (no ID received)",
+  "fr": "La réunion n'a pas pu être enregistrée (aucun identifiant reçu)"
+ },
+ "Die Besprechung konnte nicht gespeichert werden.": {
+  "en": "The meeting could not be saved.",
+  "fr": "La réunion n'a pas pu être enregistrée."
+ },
+ "Die Besprechung konnte nicht wiederhergestellt werden.": {
+  "en": "The meeting could not be restored.",
+  "fr": "La réunion n'a pas pu être restaurée."
+ },
+ "Die Besprechung konnte nicht wiederhergestellt werden. Bitte versuchen Sie es erneut.": {
+  "en": "The meeting could not be restored. Please try again.",
+  "fr": "La réunion n'a pas pu être restaurée. Veuillez réessayer."
+ },
+ "Die Besprechung wurde gespeichert, aber ohne die Standard-Sprache für Zusammenfassungen.": {
+  "en": "The meeting was saved, but without the default summary language.",
+  "fr": "La réunion a été enregistrée, mais sans la langue de résumé par défaut."
+ },
+ "Die Besprechung wurde nicht gefunden.": {
+  "en": "The meeting was not found.",
+  "fr": "La réunion est introuvable."
+ },
+ "Die Besprechung wurde trotzdem gespeichert.": {
+  "en": "The meeting was saved anyway.",
+  "fr": "La réunion a quand même été enregistrée."
+ },
+ "Die Besprechung wurde wiederhergestellt, aber ohne die Standard-Sprache für Zusammenfassungen.": {
+  "en": "The meeting was restored, but without the default summary language.",
+  "fr": "La réunion a été restaurée, mais sans la langue de résumé par défaut."
+ },
+ "Die Datei ist fehlerhaft. Bitte laden Sie sie erneut herunter.": {
+  "en": "The file is damaged. Please download it again.",
+  "fr": "Le fichier est endommagé. Veuillez le télécharger à nouveau."
+ },
+ "Die Datei ist zu groß.": {
+  "en": "The file is too large.",
+  "fr": "Le fichier est trop volumineux."
+ },
+ "Die Datei konnte nicht geprüft werden": {
+  "en": "The file could not be checked",
+  "fr": "Le fichier n'a pas pu être vérifié"
+ },
+ "Die Datei konnte nicht gespeichert werden. Bitte wählen Sie einen anderen Ort.": {
+  "en": "The file could not be saved. Please choose another location.",
+  "fr": "Le fichier n'a pas pu être enregistré. Veuillez choisir un autre emplacement."
+ },
+ "Die Daten der Besprechung wurden nicht gefunden": {
+  "en": "The meeting data was not found",
+  "fr": "Les données de la réunion sont introuvables"
+ },
+ "Die Einrichtung konnte nicht abgeschlossen werden.": {
+  "en": "The setup could not be completed.",
+  "fr": "La configuration n'a pas pu être terminée."
+ },
+ "Die Einstellung konnte nicht gespeichert werden": {
+  "en": "The setting could not be saved",
+  "fr": "Le paramètre n'a pas pu être enregistré"
+ },
+ "Die Einstellung konnte nicht gespeichert werden.": {
+  "en": "The setting could not be saved.",
+  "fr": "Le paramètre n'a pas pu être enregistré."
+ },
+ "Die Einstellung konnte nicht geändert werden. Bitte versuchen Sie es erneut.": {
+  "en": "The setting could not be changed. Please try again.",
+  "fr": "Le paramètre n'a pas pu être modifié. Veuillez réessayer."
+ },
+ "Die Einstellungen konnten nicht gespeichert werden.": {
+  "en": "The settings could not be saved.",
+  "fr": "Les paramètres n'ont pas pu être enregistrés."
+ },
+ "Die Fn-Taste kann nicht verwendet werden.": {
+  "en": "The Fn key cannot be used.",
+  "fr": "La touche Fn ne peut pas être utilisée."
+ },
+ "Die KI hat die Anfrage abgelehnt. Bitte Modellname prüfen.": {
+  "en": "The AI rejected the request. Please check the model name.",
+  "fr": "L'IA a refusé la requête. Veuillez vérifier le nom du modèle."
+ },
+ "Die KI hat diesen Text aus Sicherheitsgründen nicht bearbeitet.": {
+  "en": "The AI did not process this text for safety reasons.",
+  "fr": "L'IA n'a pas traité ce texte pour des raisons de sécurité."
+ },
+ "Die KI hat keine Antwort geliefert.": {
+  "en": "The AI returned no answer.",
+  "fr": "L'IA n'a renvoyé aucune réponse."
+ },
+ "Die KI hat keinen Text geliefert.": {
+  "en": "The AI returned no text.",
+  "fr": "L'IA n'a renvoyé aucun texte."
+ },
+ "Die KI hat zu lange nicht geantwortet. Bitte erneut versuchen.": {
+  "en": "The AI took too long to answer. Please try again.",
+  "fr": "L'IA a mis trop de temps à répondre. Veuillez réessayer."
+ },
+ "Die KI ist nicht erreichbar. Bitte Internetverbindung bzw. den lokalen KI-Server prüfen. Diktat und Transkription funktionieren weiter.": {
+  "en": "The AI cannot be reached. Please check your internet connection or the local AI server. Dictation and transcription keep working.",
+  "fr": "L'IA n'est pas joignable. Veuillez vérifier votre connexion Internet ou le serveur IA local. La dictée et la transcription continuent de fonctionner."
+ },
+ "Die KI wird für „Mit KI verbessern“, Zusammenfassungen und Protokolle genutzt. Die Spracherkennung läuft immer auf diesem Gerät.": {
+  "en": "The AI is used for “Improve with AI”, summaries and minutes. Speech recognition always runs on this device.",
+  "fr": "L'IA est utilisée pour « Améliorer avec l'IA », les résumés et les comptes rendus. La reconnaissance vocale fonctionne toujours sur cet appareil."
+ },
+ "Die Live-Transkription konnte nicht gestartet werden. Bitte starten Sie die App neu.": {
+  "en": "Live transcription could not be started. Please restart the app.",
+  "fr": "La transcription en direct n'a pas pu démarrer. Veuillez redémarrer l'application."
+ },
+ "Die Mikrofonaufnahme ist unerwartet beendet worden.": {
+  "en": "The microphone recording stopped unexpectedly.",
+  "fr": "L'enregistrement du microphone s'est arrêté de manière inattendue."
+ },
+ "Die Mikrofone konnten nicht geladen werden.": {
+  "en": "The microphones could not be loaded.",
+  "fr": "Les microphones n'ont pas pu être chargés."
+ },
+ "Die Modell-Einstellungen konnten nicht gespeichert werden (unbekannter Fehler).": {
+  "en": "The model settings could not be saved (unknown error).",
+  "fr": "Les paramètres du modèle n'ont pas pu être enregistrés (erreur inconnue)."
+ },
+ "Die Modellliste konnte nicht gelesen werden.": {
+  "en": "The model list could not be read.",
+  "fr": "La liste des modèles n'a pas pu être lue."
+ },
+ "Die Nachbearbeitung ist fehlgeschlagen. Die ursprüngliche Zusammenfassung wurde übernommen.": {
+  "en": "Post-processing failed. The original summary was kept.",
+  "fr": "Le post-traitement a échoué. Le résumé d'origine a été conservé."
+ },
+ "Die Nachricht konnte nicht gespeichert werden.": {
+  "en": "The message could not be saved.",
+  "fr": "Le message n'a pas pu être enregistré."
+ },
+ "Die Optionen für den Systemton konnten nicht geladen werden": {
+  "en": "The system audio options could not be loaded",
+  "fr": "Les options du son système n'ont pas pu être chargées"
+ },
+ "Die Pegelanzeige konnte nicht gestartet werden": {
+  "en": "The level meter could not be started",
+  "fr": "L'indicateur de niveau n'a pas pu démarrer"
+ },
+ "Die Server-Einstellungen konnten nicht gespeichert werden": {
+  "en": "The server settings could not be saved",
+  "fr": "Les paramètres du serveur n'ont pas pu être enregistrés"
+ },
+ "Die Sprache konnte nicht erkannt werden.": {
+  "en": "The language could not be detected.",
+  "fr": "La langue n'a pas pu être détectée."
+ },
+ "Die Sprache wird diesmal automatisch erkannt.": {
+  "en": "This time the language is detected automatically.",
+  "fr": "Cette fois, la langue est détectée automatiquement."
+ },
+ "Die Sprache wird nur auf diesem Gerät erkannt. Die Aufnahme wird nicht gespeichert.": {
+  "en": "Speech is only recognised on this device. The recording is not saved.",
+  "fr": "La parole est reconnue uniquement sur cet appareil. L'enregistrement n'est pas conservé."
+ },
+ "Die Spracherkennung dauert auf diesem Computer zu lange. Bitte unter Einstellungen → Diktiersprache „Automatisch“ wählen.": {
+  "en": "Speech recognition takes too long on this computer. Please choose “Automatic” under Settings → Dictation language.",
+  "fr": "La reconnaissance vocale est trop lente sur cet ordinateur. Veuillez choisir « Automatique » dans Paramètres → Langue de dictée."
+ },
+ "Die Spracherkennung ist fehlgeschlagen. Bitte erneut versuchen.": {
+  "en": "Speech recognition failed. Please try again.",
+  "fr": "La reconnaissance vocale a échoué. Veuillez réessayer."
+ },
+ "Die Spracherkennung ist nicht bereit.": {
+  "en": "Speech recognition is not ready.",
+  "fr": "La reconnaissance vocale n'est pas prête."
+ },
+ "Die Spracherkennung ist noch nicht bereit.": {
+  "en": "Speech recognition is not ready yet.",
+  "fr": "La reconnaissance vocale n'est pas encore prête."
+ },
+ "Die Spracherkennung konnte nicht gestartet werden. Bitte starten Sie Diktino neu.": {
+  "en": "Speech recognition could not be started. Please restart Diktino.",
+  "fr": "La reconnaissance vocale n'a pas pu démarrer. Veuillez redémarrer Diktino."
+ },
+ "Die Spracherkennung läuft direkt auf diesem Gerät": {
+  "en": "Speech recognition runs directly on this device",
+  "fr": "La reconnaissance vocale fonctionne directement sur cet appareil"
+ },
+ "Die Spracherkennung läuft direkt auf diesem Gerät.": {
+  "en": "Speech recognition runs directly on this device.",
+  "fr": "La reconnaissance vocale fonctionne directement sur cet appareil."
+ },
+ "Die Spracherkennung läuft vollständig auf diesem Gerät.": {
+  "en": "Speech recognition runs entirely on this device.",
+  "fr": "La reconnaissance vocale fonctionne entièrement sur cet appareil."
+ },
+ "Die Spracherkennung schreibt jetzt immer in dieser Sprache.": {
+  "en": "Speech recognition now always writes in this language.",
+  "fr": "La reconnaissance vocale écrit désormais toujours dans cette langue."
+ },
+ "Die Spracherkennung wird benötigt.": {
+  "en": "Speech recognition is required.",
+  "fr": "La reconnaissance vocale est nécessaire."
+ },
+ "Die Standardsprache für Zusammenfassungen wurde nicht übernommen.": {
+  "en": "The default summary language was not applied.",
+  "fr": "La langue de résumé par défaut n'a pas été appliquée."
+ },
+ "Die Taste „{0}“ wird nicht unterstützt.": {
+  "en": "The key “{0}” is not supported.",
+  "fr": "La touche « {0} » n'est pas prise en charge."
+ },
+ "Die Tastenkombination ist bereits von einem anderen Programm belegt. Bitte wählen Sie eine andere.": {
+  "en": "The keyboard shortcut is already used by another program. Please choose another one.",
+  "fr": "Le raccourci clavier est déjà utilisé par un autre programme. Veuillez en choisir un autre."
+ },
+ "Die Tastenkombination ist derzeit nicht aktiv.": {
+  "en": "The keyboard shortcut is not active at the moment.",
+  "fr": "Le raccourci clavier n'est pas actif pour le moment."
+ },
+ "Die Tastenkombination ist unvollständig.": {
+  "en": "The keyboard shortcut is incomplete.",
+  "fr": "Le raccourci clavier est incomplet."
+ },
+ "Die Tastenkombination konnte nicht aktiviert werden.": {
+  "en": "The keyboard shortcut could not be activated.",
+  "fr": "Le raccourci clavier n'a pas pu être activé."
+ },
+ "Die Teilnehmenden konnten nicht geladen werden.": {
+  "en": "The participants could not be loaded.",
+  "fr": "Les participants n'ont pas pu être chargés."
+ },
+ "Die Teilnehmenden konnten nicht gespeichert werden.": {
+  "en": "The participants could not be saved.",
+  "fr": "Les participants n'ont pas pu être enregistrés."
+ },
+ "Die Transkription ist fehlgeschlagen.": {
+  "en": "Transcription failed.",
+  "fr": "La transcription a échoué."
+ },
+ "Die Transkription ist fertig und gespeichert: {0}": {
+  "en": "The transcription is finished and saved: {0}",
+  "fr": "La transcription est terminée et enregistrée : {0}"
+ },
+ "Die Transkription ist fertig.": {
+  "en": "The transcription is finished.",
+  "fr": "La transcription est terminée."
+ },
+ "Die Transkription konnte nicht gestartet werden": {
+  "en": "The transcription could not be started",
+  "fr": "La transcription n'a pas pu démarrer"
+ },
+ "Die Wiedergabe konnte nicht vorbereitet werden": {
+  "en": "Playback could not be prepared",
+  "fr": "La lecture n'a pas pu être préparée"
+ },
+ "Die Word-Datei konnte nicht gespeichert werden": {
+  "en": "The Word file could not be saved",
+  "fr": "Le fichier Word n'a pas pu être enregistré"
+ },
+ "Die Zusammenfassung der Besprechung wird erstellt …": {
+  "en": "Creating the meeting summary …",
+  "fr": "Création du résumé de la réunion …"
+ },
+ "Die Zusammenfassung hat länger als 15 Minuten gedauert und wurde abgebrochen. Bitte versuchen Sie es erneut.": {
+  "en": "The summary took longer than 15 minutes and was cancelled. Please try again.",
+  "fr": "Le résumé a pris plus de 15 minutes et a été annulé. Veuillez réessayer."
+ },
+ "Die Zusammenfassung ist fehlgeschlagen.": {
+  "en": "The summary failed.",
+  "fr": "Le résumé a échoué."
+ },
+ "Die Zusammenfassung ist fehlgeschlagen. Bitte erneut versuchen.": {
+  "en": "The summary failed. Please try again.",
+  "fr": "Le résumé a échoué. Veuillez réessayer."
+ },
+ "Die Zusammenfassung ist fertig.": {
+  "en": "The summary is ready.",
+  "fr": "Le résumé est prêt."
+ },
+ "Die Zusammenfassung ist gleich fertig": {
+  "en": "The summary is almost ready",
+  "fr": "Le résumé est presque prêt"
+ },
+ "Die Zusammenfassung ist leer und wurde nicht gespeichert.": {
+  "en": "The summary is empty and was not saved.",
+  "fr": "Le résumé est vide et n'a pas été enregistré."
+ },
+ "Die Zusammenfassung ist leer.": {
+  "en": "The summary is empty.",
+  "fr": "Le résumé est vide."
+ },
+ "Die Zusammenfassung ist leer. Bitte versuchen Sie es erneut.": {
+  "en": "The summary is empty. Please try again.",
+  "fr": "Le résumé est vide. Veuillez réessayer."
+ },
+ "Die Zusammenfassung ist noch nicht eingerichtet.": {
+  "en": "The summary is not set up yet.",
+  "fr": "Le résumé n'est pas encore configuré."
+ },
+ "Die Zusammenfassung konnte nicht abgebrochen werden": {
+  "en": "The summary could not be cancelled",
+  "fr": "Le résumé n'a pas pu être annulé"
+ },
+ "Die Zusammenfassung konnte nicht erstellt werden.": {
+  "en": "The summary could not be created.",
+  "fr": "Le résumé n'a pas pu être créé."
+ },
+ "Die Zusammenfassung konnte nicht kopiert werden": {
+  "en": "The summary could not be copied",
+  "fr": "Le résumé n'a pas pu être copié"
+ },
+ "Die Zusammenfassung konnte nicht neu erstellt werden": {
+  "en": "The summary could not be created again",
+  "fr": "Le résumé n'a pas pu être recréé"
+ },
+ "Die Zusammenfassung verwendet die Vorlage „{0}“.": {
+  "en": "The summary uses the template “{0}”.",
+  "fr": "Le résumé utilise le modèle « {0} »."
+ },
+ "Die Zusammenfassung wurde abgebrochen, aber die gespeicherte Zusammenfassung konnte nicht neu geladen werden. Bitte öffnen Sie die Besprechung erneut.": {
+  "en": "The summary was cancelled, but the saved summary could not be reloaded. Please open the meeting again.",
+  "fr": "Le résumé a été annulé, mais le résumé enregistré n'a pas pu être rechargé. Veuillez rouvrir la réunion."
+ },
+ "Die ersten": {
+  "en": "The first",
+  "fr": "Les premiers"
+ },
+ "Die gespeicherten Audiogeräte konnten nicht geladen werden": {
+  "en": "The saved audio devices could not be loaded",
+  "fr": "Les périphériques audio enregistrés n'ont pas pu être chargés"
+ },
+ "Die gespeicherten Texte konnten nicht geladen werden.": {
+  "en": "The saved texts could not be loaded.",
+  "fr": "Les textes enregistrés n'ont pas pu être chargés."
+ },
+ "Die letzten fünf Texte. Sie werden nicht gespeichert und sind nach dem Beenden der App gelöscht.": {
+  "en": "The last five texts. They are not saved and are gone when the app closes.",
+  "fr": "Les cinq derniers textes. Ils ne sont pas enregistrés et disparaissent à la fermeture de l'application."
+ },
+ "Dies ist eine Testbenachrichtigung.": {
+  "en": "This is a test notification.",
+  "fr": "Ceci est une notification de test."
+ },
+ "Dies ist eine zweite Fassung. Das Original-Transkript bleibt unverändert. Änderungen hier mit „Bearbeiten“.": {
+  "en": "This is a second version. The original transcript stays unchanged. Make changes here with “Edit”.",
+  "fr": "Ceci est une deuxième version. La transcription originale reste inchangée. Modifiez-la ici avec « Modifier »."
+ },
+ "Diese Besprechung hat keinen Aufnahme-Ordner. Die Einstellung wird deshalb nur auf diesem Gerät gespeichert.": {
+  "en": "This meeting has no recording folder, so the setting is only saved on this device.",
+  "fr": "Cette réunion n'a pas de dossier d'enregistrement. Le paramètre est donc enregistré uniquement sur cet appareil."
+ },
+ "Diese Funktionen werden noch getestet. Es kann zu Fehlern kommen. Wir freuen uns über Ihre Rückmeldung.": {
+  "en": "These features are still being tested. Errors may occur. We welcome your feedback.",
+  "fr": "Ces fonctions sont encore en test. Des erreurs peuvent survenir. Vos retours sont les bienvenus."
+ },
+ "Diese Taste wird nicht unterstützt. Bitte eine andere wählen.": {
+  "en": "This key is not supported. Please choose another one.",
+  "fr": "Cette touche n'est pas prise en charge. Veuillez en choisir une autre."
+ },
+ "Diese Tastenkombination ist nicht möglich.": {
+  "en": "This keyboard shortcut is not possible.",
+  "fr": "Ce raccourci clavier n'est pas possible."
+ },
+ "Diese Tastenkombination wird nicht unterstützt.": {
+  "en": "This keyboard shortcut is not supported.",
+  "fr": "Ce raccourci clavier n'est pas pris en charge."
+ },
+ "Dieser Text kann nicht gespeichert werden.": {
+  "en": "This text cannot be saved.",
+  "fr": "Ce texte ne peut pas être enregistré."
+ },
+ "Dieses Dateiformat wird nicht unterstützt.": {
+  "en": "This file format is not supported.",
+  "fr": "Ce format de fichier n'est pas pris en charge."
+ },
+ "Diktat in die Zwischenablage kopiert.": {
+  "en": "Dictation copied to the clipboard.",
+  "fr": "Dictée copiée dans le presse-papiers."
+ },
+ "Diktat und Transkription funktionieren auch ohne Internet": {
+  "en": "Dictation and transcription also work offline",
+  "fr": "La dictée et la transcription fonctionnent aussi hors ligne"
+ },
+ "Diktate und Besprechungen werden direkt auf diesem Gerät in Text umgewandelt.": {
+  "en": "Dictations and meetings are turned into text directly on this device.",
+  "fr": "Les dictées et les réunions sont transformées en texte directement sur cet appareil."
+ },
+ "Diktieren": {
+  "en": "Dictate",
+  "fr": "Dicter"
+ },
+ "Diktieren, Besprechungen aufnehmen und Audiodateien in Text umwandeln.": {
+  "en": "Dictate, record meetings and turn audio files into text.",
+  "fr": "Dicter, enregistrer des réunions et transformer des fichiers audio en texte."
+ },
+ "Diktiersprache": {
+  "en": "Dictation language",
+  "fr": "Langue de dictée"
+ },
+ "Diktiersprache konnte nicht eingestellt werden": {
+  "en": "Dictation language could not be set",
+  "fr": "La langue de dictée n'a pas pu être définie"
+ },
+ "Diktiersprache: Automatisch": {
+  "en": "Dictation language: automatic",
+  "fr": "Langue de dictée : automatique"
+ },
+ "Diktiersprache: {0}": {
+  "en": "Dictation language: {0}",
+  "fr": "Langue de dictée : {0}"
+ },
+ "Diktino benötigt Zugriff auf Mikrofon und Systemton, um aufzunehmen.": {
+  "en": "Diktino needs access to the microphone and system audio to record.",
+  "fr": "Diktino a besoin d'accéder au microphone et au son système pour enregistrer."
+ },
+ "Diktino benötigt Zugriff auf ein Mikrofon. Es wurde kein Mikrofon gefunden.": {
+  "en": "Diktino needs access to a microphone. No microphone was found.",
+  "fr": "Diktino a besoin d'accéder à un microphone. Aucun microphone n'a été trouvé."
+ },
+ "Diktino öffnen": {
+  "en": "Open Diktino",
+  "fr": "Ouvrir Diktino"
+ },
+ "Diktino – Fehler": {
+  "en": "Diktino – error",
+  "fr": "Diktino – erreur"
+ },
+ "Download konnte nicht abgebrochen werden": {
+  "en": "Download could not be cancelled",
+  "fr": "Le téléchargement n'a pas pu être annulé"
+ },
+ "Download von {0} abgebrochen": {
+  "en": "Download of {0} cancelled",
+  "fr": "Téléchargement de {0} annulé"
+ },
+ "Download-Fehler": {
+  "en": "Download error",
+  "fr": "Erreur de téléchargement"
+ },
+ "Drücken Sie": {
+  "en": "Press",
+  "fr": "Appuyez sur"
+ },
+ "Drücken Sie jetzt die gewünschten Tasten … (Esc bricht ab)": {
+  "en": "Now press the keys you want … (Esc cancels)",
+  "fr": "Appuyez maintenant sur les touches souhaitées … (Échap pour annuler)"
+ },
+ "Dänisch": {
+  "en": "Danish",
+  "fr": "Danois"
+ },
+ "Echtzeit": {
+  "en": "Real time",
+  "fr": "Temps réel"
+ },
+ "Echtzeit • Kleinere Datei": {
+  "en": "Real time • Smaller file",
+  "fr": "Temps réel • Fichier plus petit"
+ },
+ "Echtzeit • Sehr schnell und sehr genau": {
+  "en": "Real time • Very fast and very accurate",
+  "fr": "Temps réel • Très rapide et très précis"
+ },
+ "Echtzeit, auf Geschwindigkeit optimiert": {
+  "en": "Real time, optimised for speed",
+  "fr": "Temps réel, optimisé pour la vitesse"
+ },
+ "Eigene Adresse (optional)": {
+  "en": "Custom address (optional)",
+  "fr": "Adresse personnalisée (facultatif)"
+ },
+ "Eigene Anmerkungen": {
+  "en": "Your notes",
+  "fr": "Vos notes"
+ },
+ "Eigene Kombination": {
+  "en": "Custom combination",
+  "fr": "Combinaison personnalisée"
+ },
+ "Eigener API-Schlüssel": {
+  "en": "Your own API key",
+  "fr": "Votre propre clé API"
+ },
+ "Eigener Server (OpenAI-kompatibel)": {
+  "en": "Own server (OpenAI-compatible)",
+  "fr": "Serveur personnel (compatible OpenAI)"
+ },
+ "Ein Name darf höchstens 60 Zeichen haben.": {
+  "en": "A name may have at most 60 characters.",
+  "fr": "Un nom peut contenir 60 caractères maximum."
+ },
+ "Ein Schlüssel für viele Modelle, auch einige kostenlose.": {
+  "en": "One key for many models, including some free ones.",
+  "fr": "Une seule clé pour de nombreux modèles, dont certains gratuits."
+ },
+ "Eine Besprechung aufnehmen und automatisch mitschreiben lassen.": {
+  "en": "Record a meeting and get an automatic transcript.",
+  "fr": "Enregistrer une réunion et obtenir une transcription automatique."
+ },
+ "Eine Besprechung wurde": {
+  "en": "One meeting was",
+  "fr": "Une réunion a été"
+ },
+ "Eine vorhandene Aufnahme (z. B. MP3, WAV, M4A) in Text umwandeln.": {
+  "en": "Turn an existing recording (e.g. MP3, WAV, M4A) into text.",
+  "fr": "Transformer un enregistrement existant (par ex. MP3, WAV, M4A) en texte."
+ },
+ "Einfach Text schreiben": {
+  "en": "Just write text",
+  "fr": "Écrire simplement du texte"
+ },
+ "Einfg": {
+  "en": "Insert",
+  "fr": "Inser"
+ },
+ "Eingabe": {
+  "en": "Enter",
+  "fr": "Entrée"
+ },
+ "Einmal drücken zum Starten, nochmal zum Beenden": {
+  "en": "Press once to start, again to stop",
+  "fr": "Appuyer une fois pour démarrer, une deuxième fois pour arrêter"
+ },
+ "Einrichtung": {
+  "en": "Setup",
+  "fr": "Configuration"
+ },
+ "Einrichtung abschließen": {
+  "en": "Finish setup",
+  "fr": "Terminer la configuration"
+ },
+ "Einrichtung fehlgeschlagen: {0}": {
+  "en": "Setup failed: {0}",
+  "fr": "Échec de la configuration : {0}"
+ },
+ "Einrichtung starten": {
+  "en": "Start setup",
+  "fr": "Démarrer la configuration"
+ },
+ "Einstellung gespeichert": {
+  "en": "Setting saved",
+  "fr": "Paramètre enregistré"
+ },
+ "Einstellungen": {
+  "en": "Settings",
+  "fr": "Paramètres"
+ },
+ "Einstellungen für Besprechungsaufnahmen.": {
+  "en": "Settings for meeting recordings.",
+  "fr": "Paramètres des enregistrements de réunion."
+ },
+ "Einstellungen für Bildschirmaufnahme öffnen": {
+  "en": "Open screen recording settings",
+  "fr": "Ouvrir les paramètres d'enregistrement de l'écran"
+ },
+ "Einstellungen für Zusammenfassungen gespeichert": {
+  "en": "Summary settings saved",
+  "fr": "Paramètres des résumés enregistrés"
+ },
+ "Einstellungen für Zusammenfassungen konnten nicht gespeichert werden": {
+  "en": "Summary settings could not be saved",
+  "fr": "Les paramètres des résumés n'ont pas pu être enregistrés"
+ },
+ "Einstellungen konnten nicht gespeichert werden: {0}": {
+  "en": "Settings could not be saved: {0}",
+  "fr": "Les paramètres n'ont pas pu être enregistrés : {0}"
+ },
+ "Einstellungen werden geladen …": {
+  "en": "Loading settings …",
+  "fr": "Chargement des paramètres …"
+ },
+ "Einstellungen öffnen": {
+  "en": "Open settings",
+  "fr": "Ouvrir les paramètres"
+ },
+ "Einwilligung erforderlich": {
+  "en": "Consent required",
+  "fr": "Consentement requis"
+ },
+ "Empfohlen": {
+  "en": "Recommended",
+  "fr": "Recommandé"
+ },
+ "Ende": {
+  "en": "End",
+  "fr": "Fin"
+ },
+ "Enter = senden, Umschalt+Enter = neue Zeile.": {
+  "en": "Enter = send, Shift+Enter = new line.",
+  "fr": "Entrée = envoyer, Maj+Entrée = nouvelle ligne."
+ },
+ "Enter = senden. Namen gelten nur für diese Besprechung. Anmerkungen werden bei Zusammenfassung und Protokoll berücksichtigt; das Gesagte bleibt unverändert.": {
+  "en": "Enter = send. Names only apply to this meeting. Notes are used for summary and minutes; what was said stays unchanged.",
+  "fr": "Entrée = envoyer. Les noms valent uniquement pour cette réunion. Les notes sont prises en compte pour le résumé et le compte rendu ; ce qui a été dit reste inchangé."
+ },
+ "Entf": {
+  "en": "Delete",
+  "fr": "Suppr"
+ },
+ "Entsperren zum Bearbeiten": {
+  "en": "Unlock to edit",
+  "fr": "Déverrouiller pour modifier"
+ },
+ "Erforderlich, um Ihre Stimme aufzunehmen": {
+  "en": "Required to record your voice",
+  "fr": "Nécessaire pour enregistrer votre voix"
+ },
+ "Erlauben": {
+  "en": "Allow",
+  "fr": "Autoriser"
+ },
+ "Erlauben Sie Diktino die Bildschirmaufnahme": {
+  "en": "Allow Diktino to record the screen",
+  "fr": "Autorisez Diktino à enregistrer l'écran"
+ },
+ "Erledigt": {
+  "en": "Done",
+  "fr": "Fait"
+ },
+ "Erneut prüfen": {
+  "en": "Check again",
+  "fr": "Vérifier à nouveau"
+ },
+ "Erneut versuchen": {
+  "en": "Try again",
+  "fr": "Réessayer"
+ },
+ "Erneuter Versuch fehlgeschlagen": {
+  "en": "Retry failed",
+  "fr": "Nouvelle tentative échouée"
+ },
+ "Erst nach der Einrichtung können Sie eine Aufnahme starten.": {
+  "en": "You can start a recording once the setup is finished.",
+  "fr": "Vous pourrez lancer un enregistrement une fois la configuration terminée."
+ },
+ "Erstellt von Ihrer KI. Bitte prüfen Sie den Text vor der Weitergabe.": {
+  "en": "Created by your AI. Please check the text before passing it on.",
+  "fr": "Créé par votre IA. Veuillez vérifier le texte avant de le transmettre."
+ },
+ "Erweiterte Einstellungen": {
+  "en": "Advanced settings",
+  "fr": "Paramètres avancés"
+ },
+ "Es ist kein Spracherkennungsmodell geladen. Bitte laden Sie unter Einstellungen ein Modell herunter.": {
+  "en": "No speech recognition model is loaded. Please download a model under Settings.",
+  "fr": "Aucun modèle de reconnaissance vocale n'est chargé. Veuillez télécharger un modèle dans Paramètres."
+ },
+ "Es ist kein Text vorhanden.": {
+  "en": "There is no text.",
+  "fr": "Il n'y a pas de texte."
+ },
+ "Es ist kein Transkript vorhanden": {
+  "en": "There is no transcript",
+  "fr": "Il n'y a pas de transcription"
+ },
+ "Es ist kein Transkript vorhanden.": {
+  "en": "There is no transcript.",
+  "fr": "Il n'y a pas de transcription."
+ },
+ "Es ist kein Transkript zum Kopieren vorhanden": {
+  "en": "There is no transcript to copy",
+  "fr": "Il n'y a pas de transcription à copier"
+ },
+ "Es ist keine KI eingerichtet. Diktat und Transkription funktionieren trotzdem. Unter Einstellungen → KI können Sie einen Anbieter wählen.": {
+  "en": "No AI is set up. Dictation and transcription still work. You can choose a provider under Settings → AI.",
+  "fr": "Aucune IA n'est configurée. La dictée et la transcription fonctionnent quand même. Vous pouvez choisir un fournisseur dans Paramètres → IA."
+ },
+ "Es ist keine Zusammenfassung vorhanden": {
+  "en": "There is no summary",
+  "fr": "Il n'y a pas de résumé"
+ },
+ "Es ist keine Zusammenfassung zum Kopieren vorhanden": {
+  "en": "There is no summary to copy",
+  "fr": "Il n'y a pas de résumé à copier"
+ },
+ "Es werden keine Nutzungsdaten (Telemetrie) gesendet.": {
+  "en": "No usage data (telemetry) is sent.",
+  "fr": "Aucune donnée d'utilisation (télémétrie) n'est envoyée."
+ },
+ "Es wird auf das Ergebnis gewartet.": {
+  "en": "Waiting for the result.",
+  "fr": "En attente du résultat."
+ },
+ "Es wird immer": {
+  "en": "Always writes in",
+  "fr": "Écrit toujours en"
+ },
+ "Es wird kein Audio gespeichert. Die Transkription funktioniert trotzdem.": {
+  "en": "No audio is saved. Transcription still works.",
+  "fr": "Aucun audio n'est enregistré. La transcription fonctionne quand même."
+ },
+ "Es wurde kein Mikrofon gefunden": {
+  "en": "No microphone was found",
+  "fr": "Aucun microphone n'a été trouvé"
+ },
+ "Es wurde kein Mikrofon gefunden.": {
+  "en": "No microphone was found.",
+  "fr": "Aucun microphone n'a été trouvé."
+ },
+ "Es wurde keine Sprache erkannt.": {
+  "en": "No speech was detected.",
+  "fr": "Aucune parole n'a été détectée."
+ },
+ "Esc": {
+  "en": "Esc",
+  "fr": "Échap"
+ },
+ "Europäischer Anbieter (Frankreich). Kostenloser Testtarif verfügbar.": {
+  "en": "European provider (France). Free trial tier available.",
+  "fr": "Fournisseur européen (France). Offre d'essai gratuite disponible."
+ },
+ "Fehler bei der Zusammenfassung": {
+  "en": "Summary error",
+  "fr": "Erreur de résumé"
+ },
+ "Fehlgeschlagen": {
+  "en": "Failed",
+  "fr": "Échec"
+ },
+ "Feld leeren": {
+  "en": "Clear field",
+  "fr": "Vider le champ"
+ },
+ "Fertig": {
+  "en": "Done",
+  "fr": "Terminé"
+ },
+ "Fortschritt: {0}%": {
+  "en": "Progress: {0}%",
+  "fr": "Progression : {0} %"
+ },
+ "Französisch": {
+  "en": "French",
+  "fr": "Français"
+ },
+ "Freie Software für den persönlichen Gebrauch.": {
+  "en": "Free software for personal use.",
+  "fr": "Logiciel libre pour un usage personnel."
+ },
+ "Frühere Meetily-Installation gefunden": {
+  "en": "Previous Meetily installation found",
+  "fr": "Ancienne installation de Meetily trouvée"
+ },
+ "Für Aufnahmen wird der Zugriff auf das Mikrofon benötigt. Bitte erlauben Sie den Zugriff in den Systemeinstellungen und starten Sie die App neu.": {
+  "en": "Recording needs access to the microphone. Please allow access in the system settings and restart the app.",
+  "fr": "L'enregistrement nécessite l'accès au microphone. Veuillez l'autoriser dans les paramètres système et redémarrer l'application."
+ },
+ "Für Online-Besprechungen: Ton der anderen Teilnehmenden": {
+  "en": "For online meetings: sound of the other participants",
+  "fr": "Pour les réunions en ligne : le son des autres participants"
+ },
+ "Für die Spracherkennung wird einmalig ein Modell aus dem Internet heruntergeladen.": {
+  "en": "A model for speech recognition is downloaded from the internet once.",
+  "fr": "Un modèle de reconnaissance vocale est téléchargé une seule fois depuis Internet."
+ },
+ "Für diese Besprechung gibt es kein Transkript": {
+  "en": "There is no transcript for this meeting",
+  "fr": "Il n'y a pas de transcription pour cette réunion"
+ },
+ "Für diese Besprechung ist noch kein Transkript vorhanden.": {
+  "en": "There is no transcript for this meeting yet.",
+  "fr": "Il n'y a pas encore de transcription pour cette réunion."
+ },
+ "Für eine feste Sprache wird einmalig ein Modell geladen (ca. {0} MB).": {
+  "en": "For a fixed language, a model is downloaded once (about {0} MB).",
+  "fr": "Pour une langue fixe, un modèle est téléchargé une seule fois (environ {0} Mo)."
+ },
+ "Gedrückt halten": {
+  "en": "Hold down",
+  "fr": "Maintenir appuyé"
+ },
+ "Genauigkeit:": {
+  "en": "Accuracy:",
+  "fr": "Précision :"
+ },
+ "Gesamttext wird erstellt …": {
+  "en": "Creating the full text …",
+  "fr": "Création du texte complet …"
+ },
+ "Gespeichert – leer lassen, um ihn zu behalten": {
+  "en": "Saved – leave empty to keep it",
+  "fr": "Enregistrée – laisser vide pour la conserver"
+ },
+ "Gespeicherte Sprache der Zusammenfassung konnte nicht geladen werden": {
+  "en": "Saved summary language could not be loaded",
+  "fr": "La langue de résumé enregistrée n'a pas pu être chargée"
+ },
+ "Geändert, aber nicht gespeichert": {
+  "en": "Changed but not saved",
+  "fr": "Modifié mais pas enregistré"
+ },
+ "Gilt für Diktat und Besprechung. Eine feste Sprache ist genauer als die automatische Erkennung.": {
+  "en": "Applies to dictation and meetings. A fixed language is more accurate than automatic detection.",
+  "fr": "S'applique à la dictée et aux réunions. Une langue fixe est plus précise que la détection automatique."
+ },
+ "Gilt für Diktieren und Besprechungen. Klicken Sie auf „Mikrofone testen“ und sprechen Sie: Das richtige Mikrofon ist das, dessen Balken sich bewegt.": {
+  "en": "Applies to dictation and meetings. Click “Test microphones” and speak: the right microphone is the one whose bar moves.",
+  "fr": "S'applique à la dictée et aux réunions. Cliquez sur « Tester les microphones » et parlez : le bon microphone est celui dont la barre bouge."
+ },
+ "Grammatik und Dialekt in Hochdeutsch, nur wenn die Bedeutung eindeutig ist.": {
+  "en": "Fixes grammar and turns dialect into standard language, only when the meaning is clear.",
+  "fr": "Corrige la grammaire et transforme le dialecte en langue standard, seulement si le sens est clair."
+ },
+ "Große Überschrift": {
+  "en": "Large heading",
+  "fr": "Grand titre"
+ },
+ "Größe:": {
+  "en": "Size:",
+  "fr": "Taille :"
+ },
+ "Gute Genauigkeit": {
+  "en": "Good accuracy",
+  "fr": "Bonne précision"
+ },
+ "Haben Sie Daten aus einer früheren Meetily-Installation?": {
+  "en": "Do you have data from a previous Meetily installation?",
+  "fr": "Avez-vous des données d'une ancienne installation de Meetily ?"
+ },
+ "Halten Sie": {
+  "en": "Hold",
+  "fr": "Maintenez"
+ },
+ "Hebräisch": {
+  "en": "Hebrew",
+  "fr": "Hébreu"
+ },
+ "Herunterladen": {
+  "en": "Download",
+  "fr": "Télécharger"
+ },
+ "Hier erscheint Ihr diktierter Text …": {
+  "en": "Your dictated text appears here …",
+  "fr": "Votre texte dicté apparaît ici …"
+ },
+ "Hier speichert Diktino Ihre Daten.": {
+  "en": "This is where Diktino stores your data.",
+  "fr": "C'est ici que Diktino enregistre vos données."
+ },
+ "Hinweis beim Aufnahmestart": {
+  "en": "Notice when recording starts",
+  "fr": "Remarque au démarrage de l'enregistrement"
+ },
+ "Hinweis beim Start und Ende einer Aufnahme anzeigen": {
+  "en": "Show a notice when a recording starts and ends",
+  "fr": "Afficher une notification au début et à la fin d'un enregistrement"
+ },
+ "Hinweis schließen": {
+  "en": "Close notice",
+  "fr": "Fermer la remarque"
+ },
+ "Hinweis zur Aufnahme": {
+  "en": "Recording notice",
+  "fr": "Remarque sur l'enregistrement"
+ },
+ "Hinweis zur Auswahl des Systemtons": {
+  "en": "About choosing the system audio",
+  "fr": "À propos du choix du son système"
+ },
+ "Hinweis zur Mikrofonauswahl": {
+  "en": "About choosing a microphone",
+  "fr": "À propos du choix du microphone"
+ },
+ "Hinweis:": {
+  "en": "Note:",
+  "fr": "Remarque :"
+ },
+ "Hinweise für die KI": {
+  "en": "Hints for the AI",
+  "fr": "Indications pour l'IA"
+ },
+ "Hochdeutsch": {
+  "en": "Polished",
+  "fr": "Soigné"
+ },
+ "Hohe Qualität": {
+  "en": "High quality",
+  "fr": "Haute qualité"
+ },
+ "In die Zwischenablage kopiert.": {
+  "en": "Copied to the clipboard.",
+  "fr": "Copié dans le presse-papiers."
+ },
+ "Informieren Sie alle Teilnehmenden über die Aufnahme.": {
+  "en": "Tell all participants about the recording.",
+  "fr": "Informez tous les participants de l'enregistrement."
+ },
+ "Installieren Sie ein virtuelles Audiogerät (z. B. BlackHole 2ch)": {
+  "en": "Install a virtual audio device (e.g. BlackHole 2ch)",
+  "fr": "Installez un périphérique audio virtuel (par ex. BlackHole 2ch)"
+ },
+ "Integrierte KI (offline, ohne Zugangsschlüssel)": {
+  "en": "Built-in AI (offline, no access key)",
+  "fr": "IA intégrée (hors ligne, sans clé d'accès)"
+ },
+ "Integrierte KI-Modelle konnten nicht geladen werden": {
+  "en": "Built-in AI models could not be loaded",
+  "fr": "Les modèles d'IA intégrés n'ont pas pu être chargés"
+ },
+ "Ist das Mikrofon angeschlossen und eingeschaltet?": {
+  "en": "Is the microphone connected and switched on?",
+  "fr": "Le microphone est-il branché et allumé ?"
+ },
+ "Ja, übernehmen": {
+  "en": "Yes, import",
+  "fr": "Oui, importer"
+ },
+ "Jeder Dienst mit OpenAI-kompatibler Schnittstelle (…/v1/chat/completions), z. B. vLLM, LocalAI, Azure, Together.": {
+  "en": "Any service with an OpenAI-compatible API (…/v1/chat/completions), e.g. vLLM, LocalAI, Azure, Together.",
+  "fr": "Tout service avec une API compatible OpenAI (…/v1/chat/completions), par ex. vLLM, LocalAI, Azure, Together."
+ },
+ "KI": {
+  "en": "AI",
+  "fr": "IA"
+ },
+ "KI-Anbieter": {
+  "en": "AI provider",
+  "fr": "Fournisseur d'IA"
+ },
+ "KI-Einstellungen gespeichert.": {
+  "en": "AI settings saved.",
+  "fr": "Paramètres IA enregistrés."
+ },
+ "KI-Funktionen (Verbessern, Zusammenfassung, Protokoll) nutzen nur die KI, die Sie unter Einstellungen → KI wählen. Ohne KI wird nichts gesendet.": {
+  "en": "AI features (improve, summary, minutes) only use the AI you choose under Settings → AI. Without an AI, nothing is sent.",
+  "fr": "Les fonctions IA (améliorer, résumé, compte rendu) utilisent uniquement l'IA choisie dans Paramètres → IA. Sans IA, rien n'est envoyé."
+ },
+ "KI-Texte zur Besprechung": {
+  "en": "AI texts for the meeting",
+  "fr": "Textes IA pour la réunion"
+ },
+ "KI-Zusammenfassung": {
+  "en": "AI summary",
+  "fr": "Résumé IA"
+ },
+ "KI-Zusammenfassung erstellen": {
+  "en": "Create AI summary",
+  "fr": "Créer un résumé IA"
+ },
+ "KI-Zusammenfassung neu erstellen": {
+  "en": "Create AI summary again",
+  "fr": "Recréer le résumé IA"
+ },
+ "Kein Audio": {
+  "en": "No audio",
+  "fr": "Pas d'audio"
+ },
+ "Kein Gerät für den Systemton gefunden": {
+  "en": "No device found for system audio",
+  "fr": "Aucun périphérique trouvé pour le son système"
+ },
+ "Kein Mikrofon gefunden": {
+  "en": "No microphone found",
+  "fr": "Aucun microphone trouvé"
+ },
+ "Kein Ordner vorhanden": {
+  "en": "No folder",
+  "fr": "Pas de dossier"
+ },
+ "Kein Transkript vorhanden": {
+  "en": "No transcript available",
+  "fr": "Aucune transcription disponible"
+ },
+ "Kein integriertes KI-Modell gewählt. Bitte wählen Sie eines in den Einstellungen.": {
+  "en": "No built-in AI model selected. Please choose one in the settings.",
+  "fr": "Aucun modèle d'IA intégré sélectionné. Veuillez en choisir un dans les paramètres."
+ },
+ "Keine Abschnitte für die Vorschau": {
+  "en": "No sections for the preview",
+  "fr": "Aucune section pour l'aperçu"
+ },
+ "Keine Aufnahme aktiv.": {
+  "en": "No recording active.",
+  "fr": "Aucun enregistrement en cours."
+ },
+ "Keine Besprechung ausgewählt": {
+  "en": "No meeting selected",
+  "fr": "Aucune réunion sélectionnée"
+ },
+ "Keine KI": {
+  "en": "No AI",
+  "fr": "Pas d'IA"
+ },
+ "Keine Modelle gefunden.": {
+  "en": "No models found.",
+  "fr": "Aucun modèle trouvé."
+ },
+ "Keine Modelle gefunden. Laden Sie ein empfohlenes Modell herunter oder klicken Sie auf „Modelle laden“.": {
+  "en": "No models found. Download a recommended model or click “Load models”.",
+  "fr": "Aucun modèle trouvé. Téléchargez un modèle recommandé ou cliquez sur « Charger les modèles »."
+ },
+ "Keine Modelle zu „": {
+  "en": "No models for “",
+  "fr": "Aucun modèle pour « "
+ },
+ "Keine Ollama-Modelle gefunden. Bitte laden Sie in den Modell-Einstellungen gemma3:1b herunter.": {
+  "en": "No Ollama models found. Please download gemma3:1b in the model settings.",
+  "fr": "Aucun modèle Ollama trouvé. Veuillez télécharger gemma3:1b dans les paramètres du modèle."
+ },
+ "Keine Treffer": {
+  "en": "No results",
+  "fr": "Aucun résultat"
+ },
+ "Klicken Sie auf Fortsetzen, um weiter aufzunehmen.": {
+  "en": "Click Resume to continue recording.",
+  "fr": "Cliquez sur Reprendre pour continuer l'enregistrement."
+ },
+ "Klicken Sie auf eine Sprache, um sie als Standard festzulegen. Höchstens 5 Sprachen zur schnellen Auswahl.": {
+  "en": "Click a language to set it as default. At most 5 languages for quick selection.",
+  "fr": "Cliquez sur une langue pour la définir par défaut. 5 langues maximum pour la sélection rapide."
+ },
+ "Klicken Sie in das Feld und diktieren Sie mit": {
+  "en": "Click into the field and dictate with",
+  "fr": "Cliquez dans le champ et dictez avec"
+ },
+ "Klicken, um als Standard festzulegen": {
+  "en": "Click to set as default",
+  "fr": "Cliquer pour définir par défaut"
+ },
+ "Klicken, um den Standard aufzuheben": {
+  "en": "Click to remove the default",
+  "fr": "Cliquer pour retirer le choix par défaut"
+ },
+ "Klicken, um diesem Sprecher einen Namen zu geben": {
+  "en": "Click to give this speaker a name",
+  "fr": "Cliquez pour donner un nom à cet intervenant"
+ },
+ "Konfiguration wird geladen …": {
+  "en": "Loading configuration …",
+  "fr": "Chargement de la configuration …"
+ },
+ "Kopieren": {
+  "en": "Copy",
+  "fr": "Copier"
+ },
+ "Kopieren ist nicht möglich.": {
+  "en": "Copying is not possible.",
+  "fr": "La copie n'est pas possible."
+ },
+ "Kopieren nicht möglich.": {
+  "en": "Copying not possible.",
+  "fr": "Copie impossible."
+ },
+ "Kopiert": {
+  "en": "Copied",
+  "fr": "Copié"
+ },
+ "Kostenloser Schlüssel bei Google AI Studio (mit Tageslimit). Achtung: Im kostenlosen Tarif darf Google die Texte zur Verbesserung seiner Dienste nutzen.": {
+  "en": "Free key from Google AI Studio (with a daily limit). Note: on the free tier, Google may use the texts to improve its services.",
+  "fr": "Clé gratuite sur Google AI Studio (avec limite quotidienne). Attention : avec l'offre gratuite, Google peut utiliser les textes pour améliorer ses services."
+ },
+ "Kostenloser Tarif": {
+  "en": "Free tier",
+  "fr": "Offre gratuite"
+ },
+ "Kostenpflichtig, Abrechnung nach Nutzung.": {
+  "en": "Paid, billed by usage.",
+  "fr": "Payant, facturé à l'usage."
+ },
+ "Lange Besprechung": {
+  "en": "Long meeting",
+  "fr": "Longue réunion"
+ },
+ "Langsamer": {
+  "en": "Slower",
+  "fr": "Plus lent"
+ },
+ "Lassen Sie aus dem Transkript eine Zusammenfassung mit den wichtigsten Punkten, Aufgaben und Beschlüssen erstellen.": {
+  "en": "Create a summary of the transcript with the key points, tasks and decisions.",
+  "fr": "Créez à partir de la transcription un résumé avec les points clés, les tâches et les décisions."
+ },
+ "Lautsprecher": {
+  "en": "speakers",
+  "fr": "des haut-parleurs"
+ },
+ "Leer lassen oder eine eigene Adresse eingeben (z. B. http://x.yy.zz:11434)": {
+  "en": "Leave empty or enter your own address (e.g. http://x.yy.zz:11434)",
+  "fr": "Laisser vide ou saisir votre propre adresse (par ex. http://x.yy.zz:11434)"
+ },
+ "Leer lassen, wenn nicht nötig": {
+  "en": "Leave empty if not needed",
+  "fr": "Laisser vide si inutile"
+ },
+ "Leertaste": {
+  "en": "Space",
+  "fr": "Espace"
+ },
+ "Legen Sie eine Sprache als Standard für neue Besprechungen fest. Die anderen Sprachen bleiben zur schnellen Auswahl bei der Zusammenfassung. „Auto“ verwendet die Hauptsprache des Transkripts.": {
+  "en": "Set a language as default for new meetings. The other languages stay available for quick selection when summarising. “Auto” uses the main language of the transcript.",
+  "fr": "Définissez une langue par défaut pour les nouvelles réunions. Les autres langues restent disponibles pour une sélection rapide lors du résumé. « Auto » utilise la langue principale de la transcription."
+ },
+ "Letzte Diktate": {
+  "en": "Recent dictations",
+  "fr": "Dictées récentes"
+ },
+ "Liste aktualisieren": {
+  "en": "Refresh list",
+  "fr": "Actualiser la liste"
+ },
+ "Liste geleert.": {
+  "en": "List cleared.",
+  "fr": "Liste vidée."
+ },
+ "Liste leeren": {
+  "en": "Clear list",
+  "fr": "Vider la liste"
+ },
+ "Liste mit Aufzählungspunkten": {
+  "en": "List with bullet points",
+  "fr": "Liste avec des puces"
+ },
+ "Lokal, kostenlos": {
+  "en": "Local, free",
+  "fr": "Local, gratuit"
+ },
+ "Läuft komplett auf Ihrem Computer, kostenlos, nichts verlässt das Gerät. Ollama installieren und ein Modell laden, z. B. „ollama pull llama3.2“.": {
+  "en": "Runs entirely on your computer, free, nothing leaves the device. Install Ollama and get a model, e.g. “ollama pull llama3.2”.",
+  "fr": "Fonctionne entièrement sur votre ordinateur, gratuit, rien ne quitte l'appareil. Installez Ollama et téléchargez un modèle, par ex. « ollama pull llama3.2 »."
+ },
+ "Läuft komplett auf Ihrem Computer. In LM Studio ein Modell laden und den lokalen Server starten.": {
+  "en": "Runs entirely on your computer. Load a model in LM Studio and start the local server.",
+  "fr": "Fonctionne entièrement sur votre ordinateur. Chargez un modèle dans LM Studio et démarrez le serveur local."
+ },
+ "Löschen": {
+  "en": "Delete",
+  "fr": "Supprimer"
+ },
+ "Löschen bestätigen": {
+  "en": "Confirm deletion",
+  "fr": "Confirmer la suppression"
+ },
+ "Löschen fehlgeschlagen": {
+  "en": "Deletion failed",
+  "fr": "Échec de la suppression"
+ },
+ "Maximale Tokens": {
+  "en": "Maximum tokens",
+  "fr": "Tokens maximum"
+ },
+ "Mikrofon": {
+  "en": "Microphone",
+  "fr": "Microphone"
+ },
+ "Mikrofon gespeichert": {
+  "en": "Microphone saved",
+  "fr": "Microphone enregistré"
+ },
+ "Mikrofon nicht verfügbar": {
+  "en": "Microphone not available",
+  "fr": "Microphone non disponible"
+ },
+ "Mikrofon prüfen": {
+  "en": "Check microphone",
+  "fr": "Vérifier le microphone"
+ },
+ "Mikrofon wählen": {
+  "en": "Choose microphone",
+  "fr": "Choisir le microphone"
+ },
+ "Mikrofon-Einstellungen öffnen": {
+  "en": "Open microphone settings",
+  "fr": "Ouvrir les paramètres du microphone"
+ },
+ "Mikrofon:": {
+  "en": "Microphone:",
+  "fr": "Microphone :"
+ },
+ "Mikrofon: {0}, Systemton: {1}": {
+  "en": "Microphone: {0}, system audio: {1}",
+  "fr": "Microphone : {0}, son système : {1}"
+ },
+ "Mikrofone testen": {
+  "en": "Test microphones",
+  "fr": "Tester les microphones"
+ },
+ "Mit Ihrer KI (Einstellungen → KI)": {
+  "en": "With your AI (Settings → AI)",
+  "fr": "Avec votre IA (Paramètres → IA)"
+ },
+ "Mit KI verbessern": {
+  "en": "Improve with AI",
+  "fr": "Améliorer avec l'IA"
+ },
+ "Mit Ollama oder LM Studio bleibt alles auf Ihrem Computer.": {
+  "en": "With Ollama or LM Studio, everything stays on your computer.",
+  "fr": "Avec Ollama ou LM Studio, tout reste sur votre ordinateur."
+ },
+ "Mittlere Geschwindigkeit": {
+  "en": "Medium speed",
+  "fr": "Vitesse moyenne"
+ },
+ "Mittlere Überschrift": {
+  "en": "Medium heading",
+  "fr": "Titre moyen"
+ },
+ "Modell": {
+  "en": "Model",
+  "fr": "Modèle"
+ },
+ "Modell aus der Liste wählen ({0})": {
+  "en": "Choose a model from the list ({0})",
+  "fr": "Choisir un modèle dans la liste ({0})"
+ },
+ "Modell für Zusammenfassungen": {
+  "en": "Model for summaries",
+  "fr": "Modèle pour les résumés"
+ },
+ "Modell für Zusammenfassungen ({0})": {
+  "en": "Model for summaries ({0})",
+  "fr": "Modèle pour les résumés ({0})"
+ },
+ "Modell konnte nicht gelöscht werden": {
+  "en": "Model could not be deleted",
+  "fr": "Le modèle n'a pas pu être supprimé"
+ },
+ "Modell konnte nicht heruntergeladen werden": {
+  "en": "Model could not be downloaded",
+  "fr": "Le modèle n'a pas pu être téléchargé"
+ },
+ "Modell löschen und Speicherplatz freigeben": {
+  "en": "Delete model and free disk space",
+  "fr": "Supprimer le modèle et libérer de l'espace disque"
+ },
+ "Modell wählen": {
+  "en": "Choose model",
+  "fr": "Choisir le modèle"
+ },
+ "Modell wählen …": {
+  "en": "Choose model …",
+  "fr": "Choisir le modèle …"
+ },
+ "Modell {0} gelöscht": {
+  "en": "Model {0} deleted",
+  "fr": "Modèle {0} supprimé"
+ },
+ "Modell-Einstellungen": {
+  "en": "Model settings",
+  "fr": "Paramètres du modèle"
+ },
+ "Modell-Einstellungen gespeichert": {
+  "en": "Model settings saved",
+  "fr": "Paramètres du modèle enregistrés"
+ },
+ "Modell-Einstellungen konnten nicht gespeichert werden": {
+  "en": "Model settings could not be saved",
+  "fr": "Les paramètres du modèle n'ont pas pu être enregistrés"
+ },
+ "Modelle für die Spracherkennung konnten nicht geladen werden": {
+  "en": "Speech recognition models could not be loaded",
+  "fr": "Les modèles de reconnaissance vocale n'ont pas pu être chargés"
+ },
+ "Modelle konnten nicht geladen werden": {
+  "en": "Models could not be loaded",
+  "fr": "Les modèles n'ont pas pu être chargés"
+ },
+ "Modelle laden": {
+  "en": "Load models",
+  "fr": "Charger les modèles"
+ },
+ "Modelle suchen …": {
+  "en": "Search models …",
+  "fr": "Rechercher des modèles …"
+ },
+ "Modelle werden geladen …": {
+  "en": "Loading models …",
+  "fr": "Chargement des modèles …"
+ },
+ "Modellname *": {
+  "en": "Model name *",
+  "fr": "Nom du modèle *"
+ },
+ "Möchten Sie Ihre bisherigen Besprechungen, Transkripte und Zusammenfassungen übernehmen?": {
+  "en": "Would you like to import your previous meetings, transcripts and summaries?",
+  "fr": "Voulez-vous importer vos réunions, transcriptions et résumés précédents ?"
+ },
+ "Möchten Sie diese Besprechung wirklich löschen? Das kann nicht rückgängig gemacht werden.": {
+  "en": "Do you really want to delete this meeting? This cannot be undone.",
+  "fr": "Voulez-vous vraiment supprimer cette réunion ? Cette action est irréversible."
+ },
+ "Nachricht an die KI: {0} ändern oder ergänzen": {
+  "en": "Message to the AI: change or add to {0}",
+  "fr": "Message à l'IA : modifier ou compléter {0}"
+ },
+ "Name des Modells, das für Anfragen verwendet wird": {
+  "en": "Name of the model used for requests",
+  "fr": "Nom du modèle utilisé pour les requêtes"
+ },
+ "Namen mit Komma trennen. Sprecher bekommen nur Namen aus dieser Liste.": {
+  "en": "Separate names with commas. Speakers only get names from this list.",
+  "fr": "Séparez les noms par des virgules. Les intervenants reçoivent uniquement des noms de cette liste."
+ },
+ "Nein, selbst auswählen": {
+  "en": "No, choose myself",
+  "fr": "Non, choisir moi-même"
+ },
+ "Netzwerkfehler. Bitte prüfen Sie die Internetverbindung.": {
+  "en": "Network error. Please check the internet connection.",
+  "fr": "Erreur réseau. Veuillez vérifier la connexion Internet."
+ },
+ "Neu beginnen (nichts übernehmen)": {
+  "en": "Start fresh (import nothing)",
+  "fr": "Recommencer (ne rien importer)"
+ },
+ "Neu erstellen": {
+  "en": "Create again",
+  "fr": "Recréer"
+ },
+ "Neu herunterladen": {
+  "en": "Download again",
+  "fr": "Télécharger à nouveau"
+ },
+ "Neu transkribieren": {
+  "en": "Transcribe again",
+  "fr": "Transcrire à nouveau"
+ },
+ "Neue Besprechung": {
+  "en": "New meeting",
+  "fr": "Nouvelle réunion"
+ },
+ "Neue Tastenkombination": {
+  "en": "New keyboard shortcut",
+  "fr": "Nouveau raccourci clavier"
+ },
+ "Neue Tastenkombination gespeichert.": {
+  "en": "New keyboard shortcut saved.",
+  "fr": "Nouveau raccourci clavier enregistré."
+ },
+ "Neue Transkription abgebrochen": {
+  "en": "New transcription cancelled",
+  "fr": "Nouvelle transcription annulée"
+ },
+ "Neue Transkription fehlgeschlagen": {
+  "en": "New transcription failed",
+  "fr": "Échec de la nouvelle transcription"
+ },
+ "Neue Transkription fertig: {0} Abschnitte erstellt.": {
+  "en": "New transcription done: {0} segments created.",
+  "fr": "Nouvelle transcription terminée : {0} segments créés."
+ },
+ "Neuer Abschnitt": {
+  "en": "New section",
+  "fr": "Nouvelle section"
+ },
+ "Neuer Name für {0}": {
+  "en": "New name for {0}",
+  "fr": "Nouveau nom pour {0}"
+ },
+ "Nicht mehr anzeigen": {
+  "en": "Don't show again",
+  "fr": "Ne plus afficher"
+ },
+ "Nicht verfügbar": {
+  "en": "Not available",
+  "fr": "Non disponible"
+ },
+ "Niederländisch": {
+  "en": "Dutch",
+  "fr": "Néerlandais"
+ },
+ "Noch keine Diktate.": {
+  "en": "No dictations yet.",
+  "fr": "Pas encore de dictée."
+ },
+ "Noch keine KI-Zusammenfassung": {
+  "en": "No AI summary yet",
+  "fr": "Pas encore de résumé IA"
+ },
+ "Noch keine Zusammenfassung und kein Protokoll. Wählen Sie oben, was erstellt werden soll.": {
+  "en": "No summary and no minutes yet. Choose above what to create.",
+  "fr": "Pas encore de résumé ni de compte rendu. Choisissez ci-dessus ce qu'il faut créer."
+ },
+ "Nur Satzzeichen und „äh“ entfernen. Jedes Wort bleibt, auch Dialekt.": {
+  "en": "Only adds punctuation and removes “uh”. Every word stays, dialect too.",
+  "fr": "Ajoute seulement la ponctuation et retire les « euh ». Chaque mot reste, même le dialecte."
+ },
+ "Nur Spracherkennung": {
+  "en": "Speech recognition only",
+  "fr": "Reconnaissance vocale seule"
+ },
+ "Nur das Mikrofon wird aufgenommen.": {
+  "en": "Only the microphone is recorded.",
+  "fr": "Seul le microphone est enregistré."
+ },
+ "Nur für Online-Besprechungen (Teams, Zoom): Dann wird auch erkannt, was die anderen Teilnehmenden sagen. Bei Besprechungen im Raum ausgeschaltet lassen.": {
+  "en": "Only for online meetings (Teams, Zoom): then what the other participants say is recognised too. Leave it off for meetings in a room.",
+  "fr": "Uniquement pour les réunions en ligne (Teams, Zoom) : ce que disent les autres participants est alors aussi reconnu. Laissez désactivé pour les réunions en salle."
+ },
+ "Nur in Zwischenablage kopieren": {
+  "en": "Only copy to clipboard",
+  "fr": "Copier seulement dans le presse-papiers"
+ },
+ "Oder aus der Liste wählen:": {
+  "en": "Or choose from the list:",
+  "fr": "Ou choisissez dans la liste :"
+ },
+ "Ohne Berechtigungen sind keine Aufnahmen möglich. Sie können sie später in den Systemeinstellungen erteilen.": {
+  "en": "Without permissions, no recordings are possible. You can grant them later in the system settings.",
+  "fr": "Sans autorisations, aucun enregistrement n'est possible. Vous pourrez les accorder plus tard dans les paramètres système."
+ },
+ "Ollama herunterladen": {
+  "en": "Download Ollama",
+  "fr": "Télécharger Ollama"
+ },
+ "Ollama ist nicht installiert": {
+  "en": "Ollama is not installed",
+  "fr": "Ollama n'est pas installé"
+ },
+ "Ollama ist nicht installiert oder läuft nicht. Bitte installieren Sie Ollama, um lokale Modelle zu nutzen.": {
+  "en": "Ollama is not installed or not running. Please install Ollama to use local models.",
+  "fr": "Ollama n'est pas installé ou ne fonctionne pas. Veuillez installer Ollama pour utiliser des modèles locaux."
+ },
+ "Ollama-Modelle konnten nicht geladen werden": {
+  "en": "Ollama models could not be loaded",
+  "fr": "Les modèles Ollama n'ont pas pu être chargés"
+ },
+ "OpenRouter-Modelle konnten nicht geladen werden": {
+  "en": "OpenRouter models could not be loaded",
+  "fr": "Les modèles OpenRouter n'ont pas pu être chargés"
+ },
+ "Ordner": {
+  "en": "Folder",
+  "fr": "Dossier"
+ },
+ "Ordner der Besprechung öffnen": {
+  "en": "Open meeting folder",
+  "fr": "Ouvrir le dossier de la réunion"
+ },
+ "Ordner öffnen": {
+  "en": "Open folder",
+  "fr": "Ouvrir le dossier"
+ },
+ "Parakeet V3 (empfohlen)": {
+  "en": "Parakeet V3 (recommended)",
+  "fr": "Parakeet V3 (recommandé)"
+ },
+ "Parakeet erkennt die Sprache automatisch.": {
+  "en": "Parakeet detects the language automatically.",
+  "fr": "Parakeet détecte la langue automatiquement."
+ },
+ "Parakeet erkennt die Sprache bei jedem Satz selbst. Bei kurzen Sätzen kann es sich irren (z. B. Englisch statt Deutsch). Dann bitte eine feste Sprache wählen.": {
+  "en": "Parakeet detects the language for every sentence. With short sentences it can be wrong (e.g. English instead of French). Then please choose a fixed language.",
+  "fr": "Parakeet détecte la langue à chaque phrase. Avec des phrases courtes, il peut se tromper (par ex. anglais au lieu de français). Choisissez alors une langue fixe."
+ },
+ "Parakeet erkennt die Sprache selbst.": {
+  "en": "Parakeet detects the language itself.",
+  "fr": "Parakeet détecte la langue lui-même."
+ },
+ "Pause": {
+  "en": "Pause",
+  "fr": "Pause"
+ },
+ "Pausiert": {
+  "en": "Paused",
+  "fr": "En pause"
+ },
+ "Pfeil hoch": {
+  "en": "Up",
+  "fr": "Haut"
+ },
+ "Pfeil links": {
+  "en": "Left",
+  "fr": "Gauche"
+ },
+ "Pfeil rechts": {
+  "en": "Right",
+  "fr": "Droite"
+ },
+ "Pfeil runter": {
+  "en": "Down",
+  "fr": "Bas"
+ },
+ "Pos1": {
+  "en": "Home",
+  "fr": "Début"
+ },
+ "Privates Diktat und Besprechungs-Transkription mit Ihrer eigenen KI": {
+  "en": "Private dictation and meeting transcription with your own AI",
+  "fr": "Dictée et transcription de réunions privées avec votre propre IA"
+ },
+ "Probieren Sie die Verfahren aus, um das passende für Ihren Computer zu finden.": {
+  "en": "Try the methods to find the one that works best on your computer.",
+  "fr": "Essayez les méthodes pour trouver celle qui convient le mieux à votre ordinateur."
+ },
+ "Protokoll": {
+  "en": "Minutes",
+  "fr": "Compte rendu"
+ },
+ "Richten Sie die Audio-Weiterleitung im Programm „Audio-MIDI-Setup“ ein": {
+  "en": "Set up audio routing in the “Audio MIDI Setup” app",
+  "fr": "Configurez le routage audio dans l'application « Configuration audio et MIDI »"
+ },
+ "Rollen": {
+  "en": "Scroll Lock",
+  "fr": "Arrêt défil"
+ },
+ "Rumänisch": {
+  "en": "Romanian",
+  "fr": "Roumain"
+ },
+ "Rückgängig": {
+  "en": "Undo",
+  "fr": "Annuler la modification"
+ },
+ "Schließen": {
+  "en": "Close",
+  "fr": "Fermer"
+ },
+ "Schlüssel erstellen": {
+  "en": "Create a key",
+  "fr": "Créer une clé"
+ },
+ "Schlüssel hier einfügen": {
+  "en": "Paste the key here",
+  "fr": "Collez la clé ici"
+ },
+ "Schlüssel löschen": {
+  "en": "Delete key",
+  "fr": "Supprimer la clé"
+ },
+ "Schnell": {
+  "en": "Fast",
+  "fr": "Rapide"
+ },
+ "Schritt": {
+  "en": "Step",
+  "fr": "Étape"
+ },
+ "Sehr genau und zügig": {
+  "en": "Very accurate and quick",
+  "fr": "Très précis et rapide"
+ },
+ "Sehr günstig, Abrechnung nach Nutzung. Server in China.": {
+  "en": "Very cheap, billed by usage. Servers in China.",
+  "fr": "Très bon marché, facturé à l'usage. Serveurs en Chine."
+ },
+ "Sehr schnell • Höhere Genauigkeit": {
+  "en": "Very fast • Higher accuracy",
+  "fr": "Très rapide • Précision plus élevée"
+ },
+ "Sehr schnell, kleinere Datei, gute Genauigkeit": {
+  "en": "Very fast, smaller file, good accuracy",
+  "fr": "Très rapide, fichier plus petit, bonne précision"
+ },
+ "Sehr schnell, kostenloser Tarif mit Limits.": {
+  "en": "Very fast, free tier with limits.",
+  "fr": "Très rapide, offre gratuite avec limites."
+ },
+ "Seite ": {
+  "en": "Page ",
+  "fr": "Page "
+ },
+ "Senden": {
+  "en": "Send",
+  "fr": "Envoyer"
+ },
+ "Server-Adresse *": {
+  "en": "Server address *",
+  "fr": "Adresse du serveur *"
+ },
+ "Serverfehler. Der Download ist gerade nicht möglich.": {
+  "en": "Server error. The download is not possible right now.",
+  "fr": "Erreur du serveur. Le téléchargement n'est pas possible pour le moment."
+ },
+ "Sicher im Schlüsselbund des Systems gespeichert": {
+  "en": "Stored securely in the system keychain",
+  "fr": "Enregistrée en sécurité dans le trousseau du système"
+ },
+ "Sie geben den Ton über": {
+  "en": "You are playing sound through",
+  "fr": "Vous écoutez le son via"
+ },
+ "Sie können jederzeit eine neue Zusammenfassung erstellen.": {
+  "en": "You can create a new summary at any time.",
+  "fr": "Vous pouvez créer un nouveau résumé à tout moment."
+ },
+ "Sie läuft noch weiter. Es wird auf das Ergebnis gewartet.": {
+  "en": "It is still running. Waiting for the result.",
+  "fr": "Il est toujours en cours. En attente du résultat."
+ },
+ "So aktivieren Sie den Systemton unter macOS:": {
+  "en": "How to enable system audio on macOS:",
+  "fr": "Pour activer le son système sur macOS :"
+ },
+ "Sobald ein Transkript vorhanden ist, können Sie hier eine Zusammenfassung oder ein Protokoll erstellen.": {
+  "en": "As soon as there is a transcript, you can create a summary or minutes here.",
+  "fr": "Dès qu'une transcription existe, vous pouvez créer ici un résumé ou un compte rendu."
+ },
+ "Speicherfehler. Bitte prüfen Sie den freien Speicherplatz.": {
+  "en": "Storage error. Please check the free disk space.",
+  "fr": "Erreur de stockage. Veuillez vérifier l'espace disque disponible."
+ },
+ "Speichern": {
+  "en": "Save",
+  "fr": "Enregistrer"
+ },
+ "Speichern nicht möglich": {
+  "en": "Saving not possible",
+  "fr": "Enregistrement impossible"
+ },
+ "Speichern unter": {
+  "en": "Save as",
+  "fr": "Enregistrer sous"
+ },
+ "Speicherort": {
+  "en": "Storage location",
+  "fr": "Emplacement"
+ },
+ "Speicherorte": {
+  "en": "Storage locations",
+  "fr": "Emplacements de stockage"
+ },
+ "Sperren, um Änderungen zu verhindern": {
+  "en": "Lock to prevent changes",
+  "fr": "Verrouiller pour empêcher les modifications"
+ },
+ "Sprache": {
+  "en": "Language",
+  "fr": "Langue"
+ },
+ "Sprache auf diesem Gerät gespeichert": {
+  "en": "Language saved on this device",
+  "fr": "Langue enregistrée sur cet appareil"
+ },
+ "Sprache der Oberfläche": {
+  "en": "Interface language",
+  "fr": "Langue de l'interface"
+ },
+ "Sprache der Zusammenfassung": {
+  "en": "Summary language",
+  "fr": "Langue du résumé"
+ },
+ "Sprache der Zusammenfassung konnte nicht gespeichert werden": {
+  "en": "Summary language could not be saved",
+  "fr": "La langue du résumé n'a pas pu être enregistrée"
+ },
+ "Sprache der Zusammenfassung wählen": {
+  "en": "Choose summary language",
+  "fr": "Choisir la langue du résumé"
+ },
+ "Sprache der Zusammenfassung: {0}{1}": {
+  "en": "Summary language: {0}{1}",
+  "fr": "Langue du résumé : {0}{1}"
+ },
+ "Sprache suchen …": {
+  "en": "Search language …",
+  "fr": "Rechercher une langue …"
+ },
+ "Sprache wählen": {
+  "en": "Choose language",
+  "fr": "Choisir la langue"
+ },
+ "Spracherkennung": {
+  "en": "Speech recognition",
+  "fr": "Reconnaissance vocale"
+ },
+ "Spracherkennung (Parakeet)": {
+  "en": "Speech recognition (Parakeet)",
+  "fr": "Reconnaissance vocale (Parakeet)"
+ },
+ "Spracherkennung herunterladen (ca. 670 MB)": {
+  "en": "Download speech recognition (about 670 MB)",
+  "fr": "Télécharger la reconnaissance vocale (environ 670 Mo)"
+ },
+ "Spracherkennung wird eingerichtet": {
+  "en": "Setting up speech recognition",
+  "fr": "Configuration de la reconnaissance vocale"
+ },
+ "Spracherkennung wird geprüft …": {
+  "en": "Checking speech recognition …",
+  "fr": "Vérification de la reconnaissance vocale …"
+ },
+ "Spracherkennungsmodell erforderlich": {
+  "en": "Speech recognition model required",
+  "fr": "Modèle de reconnaissance vocale requis"
+ },
+ "Sprachmodell wird geladen:": {
+  "en": "Loading language model:",
+  "fr": "Chargement du modèle de langue :"
+ },
+ "Sprachmodell wird heruntergeladen": {
+  "en": "Downloading language model",
+  "fr": "Téléchargement du modèle de langue"
+ },
+ "Sprechen Sie – der Text erscheint hier.": {
+  "en": "Speak – the text appears here.",
+  "fr": "Parlez – le texte apparaît ici."
+ },
+ "Sprecher benennen oder eigene Anmerkung": {
+  "en": "Name speakers or add your own note",
+  "fr": "Nommer les intervenants ou ajouter une note"
+ },
+ "Sprecher werden erkannt …": {
+  "en": "Detecting speakers …",
+  "fr": "Identification des intervenants …"
+ },
+ "Sprecher {0}": {
+  "en": "Speaker {0}",
+  "fr": "Intervenant {0}"
+ },
+ "Später": {
+  "en": "Later",
+  "fr": "Plus tard"
+ },
+ "Später erledigen": {
+  "en": "Do it later",
+  "fr": "Plus tard"
+ },
+ "Stand:": {
+  "en": "As of:",
+  "fr": "État au :"
+ },
+ "Standard": {
+  "en": "Default",
+  "fr": "Par défaut"
+ },
+ "Standard ({0})": {
+  "en": "Default ({0})",
+  "fr": "Par défaut ({0})"
+ },
+ "Standard-Mikrofon": {
+  "en": "Default microphone",
+  "fr": "Microphone par défaut"
+ },
+ "Standard-Sprache der Zusammenfassung nicht übernommen": {
+  "en": "Default summary language not applied",
+  "fr": "Langue de résumé par défaut non appliquée"
+ },
+ "Standard-Systemton": {
+  "en": "Default system audio",
+  "fr": "Son système par défaut"
+ },
+ "Standard: {0}. Erneut klicken, um ihn aufzuheben. Höchstens 5 Sprachen zur schnellen Auswahl.": {
+  "en": "Default: {0}. Click again to remove it. At most 5 languages for quick selection.",
+  "fr": "Par défaut : {0}. Cliquez à nouveau pour la retirer. 5 langues maximum pour la sélection rapide."
+ },
+ "Standardordner": {
+  "en": "Default folder",
+  "fr": "Dossier par défaut"
+ },
+ "Starten Sie eine Aufnahme, um den Text live zu sehen.": {
+  "en": "Start a recording to see the text live.",
+  "fr": "Démarrez un enregistrement pour voir le texte en direct."
+ },
+ "Starten Sie nach der Installation diese App neu und klicken Sie auf „Modelle laden“.": {
+  "en": "After installing, restart this app and click “Load models”.",
+  "fr": "Après l'installation, redémarrez cette application et cliquez sur « Charger les modèles »."
+ },
+ "Startseite": {
+  "en": "Home",
+  "fr": "Accueil"
+ },
+ "Status:": {
+  "en": "Status:",
+  "fr": "État :"
+ },
+ "Strg": {
+  "en": "Ctrl",
+  "fr": "Ctrl"
+ },
+ "Strg+Alt+D": {
+  "en": "Ctrl+Alt+D",
+  "fr": "Ctrl+Alt+D"
+ },
+ "Strg+Alt+Leertaste": {
+  "en": "Ctrl+Alt+Space",
+  "fr": "Ctrl+Alt+Espace"
+ },
+ "Strg+Umschalt+D": {
+  "en": "Ctrl+Shift+D",
+  "fr": "Ctrl+Maj+D"
+ },
+ "Strg+Umschalt+Leertaste (Standard)": {
+  "en": "Ctrl+Shift+Space (default)",
+  "fr": "Ctrl+Maj+Espace (par défaut)"
+ },
+ "Suche …": {
+  "en": "Search …",
+  "fr": "Rechercher …"
+ },
+ "Systemstandard": {
+  "en": "System default",
+  "fr": "Par défaut du système"
+ },
+ "Systemstandard{0}": {
+  "en": "System default{0}",
+  "fr": "Par défaut du système{0}"
+ },
+ "Systemton": {
+  "en": "System audio",
+  "fr": "Son système"
+ },
+ "Systemton nicht verfügbar": {
+  "en": "System audio not available",
+  "fr": "Son système non disponible"
+ },
+ "Systemton wählen": {
+  "en": "Choose system audio",
+  "fr": "Choisir le son système"
+ },
+ "Systemton:": {
+  "en": "System audio:",
+  "fr": "Son système :"
+ },
+ "Tastatureingabe nicht möglich: {0}": {
+  "en": "Keyboard input not possible: {0}",
+  "fr": "Saisie clavier impossible : {0}"
+ },
+ "Tastenkombination": {
+  "en": "Keyboard shortcut",
+  "fr": "Raccourci clavier"
+ },
+ "Teil {0} von {1} wird zusammengefasst …": {
+  "en": "Summarising part {0} of {1} …",
+  "fr": "Résumé de la partie {0} sur {1} …"
+ },
+ "Teilnehmende": {
+  "en": "Participants",
+  "fr": "Participants"
+ },
+ "Teilnehmende gespeichert. Namen werden nur noch aus dieser Liste vergeben.": {
+  "en": "Participants saved. Names are now only taken from this list.",
+  "fr": "Participants enregistrés. Les noms sont désormais pris uniquement dans cette liste."
+ },
+ "Teilnehmende, z. B. Frau Weber, Herr Kai": {
+  "en": "Participants, e.g. Mrs Weber, Mr Kai",
+  "fr": "Participants, par ex. Mme Weber, M. Kai"
+ },
+ "Temperatur (0,0–2,0)": {
+  "en": "Temperature (0.0–2.0)",
+  "fr": "Température (0,0–2,0)"
+ },
+ "Tempo:": {
+  "en": "Speed:",
+  "fr": "Vitesse :"
+ },
+ "Test beenden": {
+  "en": "Stop test",
+  "fr": "Arrêter le test"
+ },
+ "Testfeld für das Diktat": {
+  "en": "Dictation test field",
+  "fr": "Champ de test pour la dictée"
+ },
+ "Testfunktionen": {
+  "en": "Test features",
+  "fr": "Fonctions de test"
+ },
+ "Text": {
+  "en": "Text",
+  "fr": "Texte"
+ },
+ "Text auswählen": {
+  "en": "Choose text",
+  "fr": "Choisir le texte"
+ },
+ "Text bearbeiten (Markdown: # Überschrift, - Aufzählung, **fett**)": {
+  "en": "Edit text (Markdown: # heading, - bullet, **bold**)",
+  "fr": "Modifier le texte (Markdown : # titre, - puce, **gras**)"
+ },
+ "Text kopieren": {
+  "en": "Copy text",
+  "fr": "Copier le texte"
+ },
+ "Text sprechen und direkt als Text erhalten, z. B. für Berichte, Notizen oder E-Mails.": {
+  "en": "Speak and get text right away, e.g. for reports, notes or e-mails.",
+  "fr": "Parlez et obtenez directement du texte, par ex. pour des rapports, des notes ou des e-mails."
+ },
+ "Text wird erstellt …": {
+  "en": "Creating text …",
+  "fr": "Création du texte …"
+ },
+ "Textdatei": {
+  "en": "Text file",
+  "fr": "Fichier texte"
+ },
+ "Textdatei gespeichert.": {
+  "en": "Text file saved.",
+  "fr": "Fichier texte enregistré."
+ },
+ "Thailändisch": {
+  "en": "Thai",
+  "fr": "Thaï"
+ },
+ "Titel": {
+  "en": "Title",
+  "fr": "Titre"
+ },
+ "Titel bearbeiten": {
+  "en": "Edit title",
+  "fr": "Modifier le titre"
+ },
+ "Titel der Besprechung": {
+  "en": "Meeting title",
+  "fr": "Titre de la réunion"
+ },
+ "Titel eingeben": {
+  "en": "Enter a title",
+  "fr": "Saisir un titre"
+ },
+ "Titel gespeichert.": {
+  "en": "Title saved.",
+  "fr": "Titre enregistré."
+ },
+ "Top P (0,0–1,0)": {
+  "en": "Top P (0.0–1.0)",
+  "fr": "Top P (0,0–1,0)"
+ },
+ "Transkribieren": {
+  "en": "Transcribe",
+  "fr": "Transcrire"
+ },
+ "Transkript": {
+  "en": "Transcript",
+  "fr": "Transcription"
+ },
+ "Transkript als Word-Datei (.docx) speichern": {
+  "en": "Save transcript as Word file (.docx)",
+  "fr": "Enregistrer la transcription en fichier Word (.docx)"
+ },
+ "Transkript in die Zwischenablage kopiert": {
+  "en": "Transcript copied to the clipboard",
+  "fr": "Transcription copiée dans le presse-papiers"
+ },
+ "Transkript in zwei Sprachen erkannt": {
+  "en": "Transcript detected in two languages",
+  "fr": "Transcription détectée en deux langues"
+ },
+ "Transkript ist fertig.": {
+  "en": "Transcript is ready.",
+  "fr": "La transcription est prête."
+ },
+ "Transkript kopieren": {
+  "en": "Copy transcript",
+  "fr": "Copier la transcription"
+ },
+ "Transkript mit KI verbessern": {
+  "en": "Improve transcript with AI",
+  "fr": "Améliorer la transcription avec l'IA"
+ },
+ "Transkript neu verbessern": {
+  "en": "Improve transcript again",
+  "fr": "Améliorer à nouveau la transcription"
+ },
+ "Transkript und Audio wurden wiederhergestellt.": {
+  "en": "Transcript and audio were restored.",
+  "fr": "La transcription et l'audio ont été restaurés."
+ },
+ "Transkript verbessern nicht möglich": {
+  "en": "Improving the transcript is not possible",
+  "fr": "Impossible d'améliorer la transcription"
+ },
+ "Transkript verbessert ({0}). Das Original bleibt unverändert.": {
+  "en": "Transcript improved ({0}). The original stays unchanged.",
+  "fr": "Transcription améliorée ({0}). L'original reste inchangé."
+ },
+ "Transkript verbessert, mit Ausnahmen": {
+  "en": "Transcript improved, with exceptions",
+  "fr": "Transcription améliorée, avec des exceptions"
+ },
+ "Transkript wird geladen …": {
+  "en": "Loading transcript …",
+  "fr": "Chargement de la transcription …"
+ },
+ "Transkript wird gespeichert …": {
+  "en": "Saving transcript …",
+  "fr": "Enregistrement de la transcription …"
+ },
+ "Transkript wird verarbeitet": {
+  "en": "Processing transcript",
+  "fr": "Traitement de la transcription"
+ },
+ "Transkript wird verarbeitet …": {
+  "en": "Processing transcript …",
+  "fr": "Traitement de la transcription …"
+ },
+ "Transkript wird verbessert ({0}) … Teil {1} von {2}": {
+  "en": "Improving transcript ({0}) … part {1} of {2}",
+  "fr": "Amélioration de la transcription ({0}) … partie {1} sur {2}"
+ },
+ "Transkript-Bereich {0} Prozent": {
+  "en": "Transcript area {0} percent",
+  "fr": "Zone de transcription {0} pour cent"
+ },
+ "Transkripte werden nach {0} Tagen automatisch gelöscht.": {
+  "en": "Transcripts are deleted automatically after {0} days.",
+  "fr": "Les transcriptions sont supprimées automatiquement après {0} jours."
+ },
+ "Transkripte werden nicht automatisch gelöscht.": {
+  "en": "Transcripts are not deleted automatically.",
+  "fr": "Les transcriptions ne sont pas supprimées automatiquement."
+ },
+ "Transkription fehlgeschlagen": {
+  "en": "Transcription failed",
+  "fr": "Échec de la transcription"
+ },
+ "Transkription fertig": {
+  "en": "Transcription done",
+  "fr": "Transcription terminée"
+ },
+ "Transkription fertig: {0} Textabschnitte.": {
+  "en": "Transcription done: {0} text segments.",
+  "fr": "Transcription terminée : {0} segments de texte."
+ },
+ "Transkription wird abgeschlossen …": {
+  "en": "Finishing transcription …",
+  "fr": "Finalisation de la transcription …"
+ },
+ "Treffer:": {
+  "en": "Matches:",
+  "fr": "Résultats :"
+ },
+ "Türkisch": {
+  "en": "Turkish",
+  "fr": "Turc"
+ },
+ "Umschalt": {
+  "en": "Shift",
+  "fr": "Maj"
+ },
+ "Umschalt plus Buchstabe wird zum Schreiben gebraucht. Bitte zusätzlich Strg oder Alt verwenden.": {
+  "en": "Shift plus a letter is needed for typing. Please also use Ctrl or Alt.",
+  "fr": "Maj plus une lettre sert à écrire. Veuillez aussi utiliser Ctrl ou Alt."
+ },
+ "Umschalten": {
+  "en": "Toggle",
+  "fr": "Bascule"
+ },
+ "Unbekannter Fehler": {
+  "en": "Unknown error",
+  "fr": "Erreur inconnue"
+ },
+ "Unbekannter KI-Anbieter.": {
+  "en": "Unknown AI provider.",
+  "fr": "Fournisseur d'IA inconnu."
+ },
+ "Ungültige Ollama-Adresse. Sie muss mit http:// oder https:// beginnen.": {
+  "en": "Invalid Ollama address. It must start with http:// or https://.",
+  "fr": "Adresse Ollama invalide. Elle doit commencer par http:// ou https://."
+ },
+ "Unterbrochene Besprechungen": {
+  "en": "Interrupted meetings",
+  "fr": "Réunions interrompues"
+ },
+ "Unterbrochene Besprechungen wiederherstellen": {
+  "en": "Restore interrupted meetings",
+  "fr": "Restaurer les réunions interrompues"
+ },
+ "Unterstützte Formate: {0}": {
+  "en": "Supported formats: {0}",
+  "fr": "Formats pris en charge : {0}"
+ },
+ "Verbesserter Text": {
+  "en": "Improved text",
+  "fr": "Texte amélioré"
+ },
+ "Verbessertes Transkript": {
+  "en": "Improved transcript",
+  "fr": "Transcription améliorée"
+ },
+ "Verbessertes Transkript wurde erstellt, aber nicht gespeichert": {
+  "en": "Improved transcript was created but not saved",
+  "fr": "La transcription améliorée a été créée mais pas enregistrée"
+ },
+ "Verbindung erfolgreich ({0} s).": {
+  "en": "Connection successful ({0} s).",
+  "fr": "Connexion réussie ({0} s)."
+ },
+ "Verbindung erfolgreich.": {
+  "en": "Connection successful.",
+  "fr": "Connexion réussie."
+ },
+ "Verbindung testen": {
+  "en": "Test connection",
+  "fr": "Tester la connexion"
+ },
+ "Verbindung wird geprüft …": {
+  "en": "Checking connection …",
+  "fr": "Vérification de la connexion …"
+ },
+ "Verfahren für den Systemton": {
+  "en": "System audio method",
+  "fr": "Méthode pour le son système"
+ },
+ "Verfügbare Ollama-Modelle": {
+  "en": "Available Ollama models",
+  "fr": "Modèles Ollama disponibles"
+ },
+ "Version": {
+  "en": "Version",
+  "fr": "Version"
+ },
+ "Version {0}": {
+  "en": "Version {0}",
+  "fr": "Version {0}"
+ },
+ "Verwendet die Hauptsprache des Transkripts": {
+  "en": "Uses the main language of the transcript",
+  "fr": "Utilise la langue principale de la transcription"
+ },
+ "Volle Genauigkeit": {
+  "en": "Full accuracy",
+  "fr": "Précision maximale"
+ },
+ "Vom Mikrofon „{0}“ kommt kein Ton. Bitte wählen Sie unter Diktieren → Mikrofon das richtige Mikrofon und prüfen Sie, ob es stummgeschaltet ist.": {
+  "en": "No sound comes from the microphone “{0}”. Please choose the right microphone under Dictate → Microphone and check whether it is muted.",
+  "fr": "Aucun son ne provient du microphone « {0} ». Veuillez choisir le bon microphone dans Dicter → Microphone et vérifier s'il est coupé."
+ },
+ "Vorherige Fassung wiederhergestellt.": {
+  "en": "Previous version restored.",
+  "fr": "Version précédente restaurée."
+ },
+ "Vorlage": {
+  "en": "Template",
+  "fr": "Modèle"
+ },
+ "Vorlage gewählt": {
+  "en": "Template selected",
+  "fr": "Modèle de document choisi"
+ },
+ "Vorlage wählen": {
+  "en": "Choose template",
+  "fr": "Choisir un modèle de document"
+ },
+ "Vorschau wird geladen …": {
+  "en": "Loading preview …",
+  "fr": "Chargement de l'aperçu …"
+ },
+ "Warte auf Sprache …": {
+  "en": "Waiting for speech …",
+  "fr": "En attente de parole …"
+ },
+ "Wartet …": {
+  "en": "Waiting …",
+  "fr": "En attente …"
+ },
+ "Was möchten Sie tun?": {
+  "en": "What would you like to do?",
+  "fr": "Que voulez-vous faire ?"
+ },
+ "Weiter": {
+  "en": "Next",
+  "fr": "Suivant"
+ },
+ "Weitere Einstellungen": {
+  "en": "More settings",
+  "fr": "Plus de paramètres"
+ },
+ "Weitere Modelle": {
+  "en": "More models",
+  "fr": "Autres modèles"
+ },
+ "Weitere Sprachen": {
+  "en": "More languages",
+  "fr": "Autres langues"
+ },
+ "Weitere werden geladen …": {
+  "en": "Loading more …",
+  "fr": "Chargement de la suite …"
+ },
+ "Whisper (Alternative)": {
+  "en": "Whisper (alternative)",
+  "fr": "Whisper (alternative)"
+ },
+ "Wie soll die KI verbessern?": {
+  "en": "How should the AI improve it?",
+  "fr": "Comment l'IA doit-elle améliorer ?"
+ },
+ "Wiederherstellen": {
+  "en": "Restore",
+  "fr": "Restaurer"
+ },
+ "Willkommen bei Diktino": {
+  "en": "Welcome to Diktino",
+  "fr": "Bienvenue dans Diktino"
+ },
+ "Windows": {
+  "en": "Windows",
+  "fr": "Windows"
+ },
+ "Wird abgebrochen …": {
+  "en": "Cancelling …",
+  "fr": "Annulation …"
+ },
+ "Wird abgeschlossen …": {
+  "en": "Finishing …",
+  "fr": "Finalisation …"
+ },
+ "Wird beendet …": {
+  "en": "Stopping …",
+  "fr": "Arrêt …"
+ },
+ "Wird das Mikrofon gerade von einer anderen App verwendet?": {
+  "en": "Is the microphone being used by another app?",
+  "fr": "Le microphone est-il utilisé par une autre application ?"
+ },
+ "Wird erkannt …": {
+  "en": "Recognising …",
+  "fr": "Reconnaissance …"
+ },
+ "Wird erkannt…": {
+  "en": "Recognising…",
+  "fr": "Reconnaissance…"
+ },
+ "Wird erstellt …": {
+  "en": "Creating …",
+  "fr": "Création …"
+ },
+ "Wird fortgesetzt …": {
+  "en": "Resuming …",
+  "fr": "Reprise …"
+ },
+ "Wird geladen …": {
+  "en": "Loading …",
+  "fr": "Chargement …"
+ },
+ "Wird gelöscht …": {
+  "en": "Deleting …",
+  "fr": "Suppression …"
+ },
+ "Wird geprüft …": {
+  "en": "Checking …",
+  "fr": "Vérification …"
+ },
+ "Wird gespeichert": {
+  "en": "Saving",
+  "fr": "Enregistrement"
+ },
+ "Wird gespeichert …": {
+  "en": "Saving …",
+  "fr": "Enregistrement …"
+ },
+ "Wird heruntergeladen …": {
+  "en": "Downloading …",
+  "fr": "Téléchargement …"
+ },
+ "Wird neu transkribiert …": {
+  "en": "Transcribing again …",
+  "fr": "Nouvelle transcription …"
+ },
+ "Wird pausiert …": {
+  "en": "Pausing …",
+  "fr": "Mise en pause …"
+ },
+ "Wird verbessert…": {
+  "en": "Improving…",
+  "fr": "Amélioration…"
+ },
+ "Wird wiederhergestellt …": {
+  "en": "Restoring …",
+  "fr": "Restauration …"
+ },
+ "Wird übernommen …": {
+  "en": "Importing …",
+  "fr": "Import en cours …"
+ },
+ "Word-Datei gespeichert.": {
+  "en": "Word file saved.",
+  "fr": "Fichier Word enregistré."
+ },
+ "Word-Dokument": {
+  "en": "Word document",
+  "fr": "Document Word"
+ },
+ "Wählen Sie Mikrofon und Systemton (Ton von Online-Besprechungen) für neue Aufnahmen.": {
+  "en": "Choose the microphone and system audio (sound of online meetings) for new recordings.",
+  "fr": "Choisissez le microphone et le son système (son des réunions en ligne) pour les nouveaux enregistrements."
+ },
+ "Wählen Sie das Mikrofon für die Aufnahme. „Standard“ verwendet das in Ihrem System eingestellte Mikrofon.": {
+  "en": "Choose the microphone for recording. “Default” uses the microphone set in your system.",
+  "fr": "Choisissez le microphone pour l'enregistrement. « Par défaut » utilise le microphone défini dans votre système."
+ },
+ "Wählen Sie den früheren Meetily-Ordner, den Backend-Ordner oder die Datenbank-Datei:": {
+  "en": "Choose the previous Meetily folder, the backend folder or the database file:",
+  "fr": "Choisissez l'ancien dossier Meetily, le dossier backend ou le fichier de base de données :"
+ },
+ "Wählen Sie die Sprache der Zusammenfassung selbst, falls die automatische Wahl nicht passt.": {
+  "en": "Choose the summary language yourself if the automatic choice does not fit.",
+  "fr": "Choisissez vous-même la langue du résumé si le choix automatique ne convient pas."
+ },
+ "Wählen Sie ein Modell für die Spracherkennung": {
+  "en": "Choose a speech recognition model",
+  "fr": "Choisissez un modèle de reconnaissance vocale"
+ },
+ "Wählen Sie eine Audiodatei aus. Sie wird auf diesem Gerät in Text umgewandelt.": {
+  "en": "Choose an audio file. It is turned into text on this device.",
+  "fr": "Choisissez un fichier audio. Il est transformé en texte sur cet appareil."
+ },
+ "Wählen Sie eine Besprechung für die Vorschau": {
+  "en": "Choose a meeting for the preview",
+  "fr": "Choisissez une réunion pour l'aperçu"
+ },
+ "Wählen Sie eine Sprache für bessere Ergebnisse oder lassen Sie sie automatisch erkennen.": {
+  "en": "Choose a language for better results or let it be detected automatically.",
+  "fr": "Choisissez une langue pour de meilleurs résultats ou laissez-la détecter automatiquement."
+ },
+ "Wählen Sie, welcher Ton des Computers aufgenommen wird. „Standard“ verwendet die in Ihrem System eingestellte Ausgabe.": {
+  "en": "Choose which computer sound is recorded. “Default” uses the output set in your system.",
+  "fr": "Choisissez quel son de l'ordinateur est enregistré. « Par défaut » utilise la sortie définie dans votre système."
+ },
+ "Während einer Aufnahme können die Geräte nicht geändert werden.": {
+  "en": "The devices cannot be changed during a recording.",
+  "fr": "Les périphériques ne peuvent pas être modifiés pendant un enregistrement."
+ },
+ "Während einer Besprechungsaufnahme ist Diktieren nicht möglich.": {
+  "en": "Dictation is not possible while a meeting is being recorded.",
+  "fr": "La dictée n'est pas possible pendant l'enregistrement d'une réunion."
+ },
+ "Wörtlich": {
+  "en": "Literal",
+  "fr": "Mot à mot"
+ },
+ "Wörtlich (empfohlen)": {
+  "en": "Literal (recommended)",
+  "fr": "Mot à mot (recommandé)"
+ },
+ "Wörtlich: nur Satzzeichen und Füllwörter, Dialekt bleibt. Hochdeutsch: in gutes Hochdeutsch übertragen, Sinn bleibt gleich.": {
+  "en": "Literal: only punctuation and filler words, dialect stays. Polished: turned into good standard language, meaning stays the same.",
+  "fr": "Mot à mot : seulement la ponctuation et les mots de remplissage, le dialecte reste. Soigné : transformé en bonne langue standard, le sens reste le même."
+ },
+ "Zu kurz. Halten Sie die Tastenkombination gedrückt, während Sie sprechen.": {
+  "en": "Too short. Hold the keyboard shortcut while you speak.",
+  "fr": "Trop court. Maintenez le raccourci clavier pendant que vous parlez."
+ },
+ "Zugangsschlüssel (API-Key)": {
+  "en": "Access key (API key)",
+  "fr": "Clé d'accès (clé API)"
+ },
+ "Zugangsschlüssel (optional)": {
+  "en": "Access key (optional)",
+  "fr": "Clé d'accès (facultative)"
+ },
+ "Zugangsschlüssel eingeben": {
+  "en": "Enter access key",
+  "fr": "Saisir la clé d'accès"
+ },
+ "Zugriff auf das Mikrofon erforderlich": {
+  "en": "Microphone access required",
+  "fr": "Accès au microphone requis"
+ },
+ "Zugriff auf den Systemton erforderlich": {
+  "en": "System audio access required",
+  "fr": "Accès au son système requis"
+ },
+ "Zugriff erlaubt": {
+  "en": "Access allowed",
+  "fr": "Accès autorisé"
+ },
+ "Zugriff verweigert. Bitte in den Systemeinstellungen erlauben.": {
+  "en": "Access denied. Please allow it in the system settings.",
+  "fr": "Accès refusé. Veuillez l'autoriser dans les paramètres système."
+ },
+ "Zuletzt verwendet": {
+  "en": "Recently used",
+  "fr": "Utilisées récemment"
+ },
+ "Zurück": {
+  "en": "Back",
+  "fr": "Retour"
+ },
+ "Zurück zur Startseite": {
+  "en": "Back to the start page",
+  "fr": "Retour à l'accueil"
+ },
+ "Zusammenfassung": {
+  "en": "Summary",
+  "fr": "Résumé"
+ },
+ "Zusammenfassung abbrechen": {
+  "en": "Cancel summary",
+  "fr": "Annuler le résumé"
+ },
+ "Zusammenfassung abgebrochen": {
+  "en": "Summary cancelled",
+  "fr": "Résumé annulé"
+ },
+ "Zusammenfassung als Word-Datei (.docx) speichern": {
+  "en": "Save summary as Word file (.docx)",
+  "fr": "Enregistrer le résumé en fichier Word (.docx)"
+ },
+ "Zusammenfassung erstellen": {
+  "en": "Create summary",
+  "fr": "Créer un résumé"
+ },
+ "Zusammenfassung erstellt.": {
+  "en": "Summary created.",
+  "fr": "Résumé créé."
+ },
+ "Zusammenfassung fertig": {
+  "en": "Summary ready",
+  "fr": "Résumé prêt"
+ },
+ "Zusammenfassung in die Zwischenablage kopiert": {
+  "en": "Summary copied to the clipboard",
+  "fr": "Résumé copié dans le presse-papiers"
+ },
+ "Zusammenfassung kopieren": {
+  "en": "Copy summary",
+  "fr": "Copier le résumé"
+ },
+ "Zusammenfassung mit Einschränkungen erstellt": {
+  "en": "Summary created with limitations",
+  "fr": "Résumé créé avec des limites"
+ },
+ "Zusammenfassung mit diesen Hinweisen erstellen": {
+  "en": "Create summary with these hints",
+  "fr": "Créer le résumé avec ces indications"
+ },
+ "Zusammenfassung und Protokoll": {
+  "en": "Summary and minutes",
+  "fr": "Résumé et compte rendu"
+ },
+ "Zusammenfassung wird erstellt": {
+  "en": "Creating summary",
+  "fr": "Création du résumé"
+ },
+ "Zusammenfassung wird erstellt …": {
+  "en": "Creating summary …",
+  "fr": "Création du résumé …"
+ },
+ "Zusammenfassung wird neu erstellt …": {
+  "en": "Creating the summary again …",
+  "fr": "Nouvelle création du résumé …"
+ },
+ "Zusammenfassungen und Protokolle mit Ihrer eigenen KI": {
+  "en": "Summaries and minutes with your own AI",
+  "fr": "Résumés et comptes rendus avec votre propre IA"
+ },
+ "Zusammenfassungen werden mit der KI erstellt, die Sie unter Einstellungen → KI gewählt haben.": {
+  "en": "Summaries are created with the AI you chose under Settings → AI.",
+  "fr": "Les résumés sont créés avec l'IA choisie dans Paramètres → IA."
+ },
+ "Zusatztasten (Strg, Alt, Umschalt) müssen vor der Haupttaste stehen.": {
+  "en": "Modifier keys (Ctrl, Alt, Shift) must come before the main key.",
+  "fr": "Les touches de modification (Ctrl, Alt, Maj) doivent précéder la touche principale."
+ },
+ "Zusätzlich eine Erinnerung anzeigen, die Teilnehmenden über die Aufnahme zu informieren": {
+  "en": "Also show a reminder to tell participants about the recording",
+  "fr": "Afficher aussi un rappel pour informer les participants de l'enregistrement"
+ },
+ "Zweite, mit KI verbesserte Fassung des Transkripts erstellen. Das Original bleibt unverändert.": {
+  "en": "Create a second, AI-improved version of the transcript. The original stays unchanged.",
+  "fr": "Créer une deuxième version de la transcription améliorée par l'IA. L'original reste inchangé."
+ },
+ "Zwischenablage nicht verfügbar: {0}": {
+  "en": "Clipboard not available: {0}",
+  "fr": "Presse-papiers indisponible : {0}"
+ },
+ "Zwischenablage: {0}": {
+  "en": "Clipboard: {0}",
+  "fr": "Presse-papiers : {0}"
+ },
+ "gedrückt und sprechen Sie. Wenn Sie loslassen, wird der Text dort eingefügt, wo der Cursor steht – in jedem Programm.": {
+  "en": "and speak. When you let go, the text is inserted where the cursor is – in any program.",
+  "fr": "et parlez. Quand vous relâchez, le texte est inséré là où se trouve le curseur – dans n'importe quel programme."
+ },
+ "gemma3:1b herunterladen (empfohlen, ca. 800 MB)": {
+  "en": "Download gemma3:1b (recommended, approx. 800 MB)",
+  "fr": "Télécharger gemma3:1b (recommandé, env. 800 Mo)"
+ },
+ "gemma3:1b wird heruntergeladen": {
+  "en": "Downloading gemma3:1b",
+  "fr": "Téléchargement de gemma3:1b"
+ },
+ "gemma3:1b wird heruntergeladen …": {
+  "en": "Downloading gemma3:1b …",
+  "fr": "Téléchargement de gemma3:1b …"
+ },
+ "geschrieben (lokales Whisper-Modell, etwas langsamer).": {
+  "en": "(local Whisper model, a bit slower).",
+  "fr": "(modèle Whisper local, un peu plus lent)."
+ },
+ "kabelgebundene Kopfhörer": {
+  "en": "wired headphones",
+  "fr": "un casque filaire"
+ },
+ "keine": {
+  "en": "none",
+  "fr": "aucune"
+ },
+ "mit einer Größe von": {
+  "en": "with a size of",
+  "fr": "d'une taille de"
+ },
+ "nimmt Ihre Stimme und die Geräusche im Raum auf": {
+  "en": "records your voice and the sounds in the room",
+  "fr": "enregistre votre voix et les sons de la pièce"
+ },
+ "nimmt den Ton des Computers auf (z. B. Videokonferenzen)": {
+  "en": "records the computer's sound (e.g. video calls)",
+  "fr": "enregistre le son de l'ordinateur (par ex. visioconférences)"
+ },
+ "oder": {
+  "en": "or",
+  "fr": "ou"
+ },
+ "optional": {
+  "en": "optional",
+  "fr": "facultative"
+ },
+ "unterbrochen. Wählen Sie eine Besprechung aus, um sie anzusehen und wiederherzustellen.": {
+  "en": "interrupted. Choose a meeting to view and restore it.",
+  "fr": "interrompue(s). Choisissez une réunion pour la consulter et la restaurer."
+ },
+ "von": {
+  "en": "of",
+  "fr": "sur"
+ },
+ "wieder. Über Bluetooth können Aufnahmen verzerrt oder zu schnell klingen. Nutzen Sie zum Anhören besser": {
+  "en": ". Over Bluetooth, recordings may sound distorted or too fast. For listening, better use",
+  "fr": ". Via Bluetooth, les enregistrements peuvent sembler déformés ou trop rapides. Pour écouter, utilisez plutôt"
+ },
+ "z. B. Thema, Ziel oder Beteiligte der Besprechung": {
+  "en": "e.g. topic, goal or people of the meeting",
+  "fr": "par ex. le sujet, l'objectif ou les participants de la réunion"
+ },
+ "z. B. gpt-4, llama-3-70b": {
+  "en": "e.g. gpt-4, llama-3-70b",
+  "fr": "par ex. gpt-4, llama-3-70b"
+ },
+ "z. B. {0}": {
+  "en": "e.g. {0}",
+  "fr": "par ex. {0}"
+ },
+ "z. B. „Die Leitung hat Frau Müller.“ oder „Bitte kürzer, höchstens 5 Punkte.“": {
+  "en": "e.g. “Mrs Miller chairs the meeting.” or “Please shorter, at most 5 points.”",
+  "fr": "par ex. « Mme Martin préside la réunion. » ou « Plus court, 5 points maximum. »"
+ },
+ "z. B. „Sprecher 1 ist Frau Müller“ oder eine eigene Anmerkung": {
+  "en": "e.g. “Speaker 1 is Mrs Miller” or your own note",
+  "fr": "par ex. « Intervenant 1 est Mme Martin » ou votre propre note"
+ },
+ "{0} (Mikrofon: {1})": {
+  "en": "{0} (microphone: {1})",
+  "fr": "{0} (microphone : {1})"
+ },
+ "{0} + … – bitte jetzt zusätzlich eine Taste drücken (z. B. Leertaste, D oder F9).": {
+  "en": "{0} + … – now also press a key (e.g. Space, D or F9).",
+  "fr": "{0} + … – appuyez maintenant aussi sur une touche (par ex. Espace, D ou F9)."
+ },
+ "{0} Abschnitte werden noch verarbeitet …": {
+  "en": "{0} sections still being processed …",
+  "fr": "{0} sections encore en cours de traitement …"
+ },
+ "{0} Besprechungen wurden": {
+  "en": "{0} meetings were",
+  "fr": "{0} réunions ont été"
+ },
+ "{0} Textabschnitte erkannt.": {
+  "en": "{0} text segments recognized.",
+  "fr": "{0} segments de texte reconnus."
+ },
+ "{0} Textabschnitte gespeichert.": {
+  "en": "{0} text segments saved.",
+  "fr": "{0} segments de texte enregistrés."
+ },
+ "{0} als Standard festlegen": {
+  "en": "Set {0} as default",
+  "fr": "Définir {0} par défaut"
+ },
+ "{0} gelöscht": {
+  "en": "{0} deleted",
+  "fr": "{0} supprimé"
+ },
+ "{0} konnte nicht gelöscht werden": {
+  "en": "{0} could not be deleted",
+  "fr": "{0} n'a pas pu être supprimé"
+ },
+ "{0} konnte nicht heruntergeladen werden": {
+  "en": "{0} could not be downloaded",
+  "fr": "{0} n'a pas pu être téléchargé"
+ },
+ "{0} mit Ihrer KI erstellen": {
+  "en": "Create {0} with your AI",
+  "fr": "Créer {0} avec votre IA"
+ },
+ "{0} neu erstellen?": {
+  "en": "Create {0} again?",
+  "fr": "Recréer {0} ?"
+ },
+ "{0} nicht mehr als Standard": {
+  "en": "{0} is no longer the default",
+  "fr": "{0} n'est plus la langue par défaut"
+ },
+ "{0} nicht möglich": {
+  "en": "{0} not possible",
+  "fr": "{0} impossible"
+ },
+ "{0} von {1} Teilen wurden unverändert übernommen, weil die KI-Antwort unvollständig war.": {
+  "en": "{0} of {1} parts were kept unchanged because the AI answer was incomplete.",
+  "fr": "{0} parties sur {1} ont été gardées telles quelles car la réponse de l'IA était incomplète."
+ },
+ "{0} wird abgebrochen …": {
+  "en": "Cancelling {0} …",
+  "fr": "Annulation de {0} …"
+ },
+ "{0} wird bereits heruntergeladen": {
+  "en": "{0} is already downloading",
+  "fr": "{0} est déjà en cours de téléchargement"
+ },
+ "{0} wird erstellt …": {
+  "en": "Creating {0} …",
+  "fr": "Création : {0} …"
+ },
+ "{0} wird heruntergeladen": {
+  "en": "Downloading {0}",
+  "fr": "Téléchargement de {0}"
+ },
+ "{0} wird heruntergeladen …": {
+  "en": "Downloading {0} …",
+  "fr": "Téléchargement de {0} …"
+ },
+ "{0} wird jetzt verwendet": {
+  "en": "{0} is now used",
+  "fr": "{0} est maintenant utilisé"
+ },
+ "{0} wurde erstellt, aber nicht gespeichert": {
+  "en": "{0} was created but not saved",
+  "fr": "{0} a été créé mais pas enregistré"
+ },
+ "{0} wurde geändert.": {
+  "en": "{0} was changed.",
+  "fr": "{0} a été modifié."
+ },
+ "{0} {1} ist bereit": {
+  "en": "{0} {1} is ready",
+  "fr": "{0} {1} est prêt"
+ },
+ "{0}. Die gespeicherte Zusammenfassung konnte nicht neu geladen werden. Bitte öffnen Sie die Besprechung erneut.": {
+  "en": "{0}. The saved summary could not be reloaded. Please open the meeting again.",
+  "fr": "{0}. Le résumé enregistré n'a pas pu être rechargé. Veuillez rouvrir la réunion."
+ },
+ "{0}. Die vorherige Zusammenfassung wurde wiederhergestellt.": {
+  "en": "{0}. The previous summary was restored.",
+  "fr": "{0}. Le résumé précédent a été restauré."
+ },
+ "Ändern": {
+  "en": "Change",
+  "fr": "Modifier"
+ },
+ "Änderung nicht möglich": {
+  "en": "Change not possible",
+  "fr": "Modification impossible"
+ },
+ "Änderung senden": {
+  "en": "Send change",
+  "fr": "Envoyer la modification"
+ },
+ "Änderungen gespeichert": {
+  "en": "Changes saved",
+  "fr": "Modifications enregistrées"
+ },
+ "Änderungen gespeichert.": {
+  "en": "Changes saved.",
+  "fr": "Modifications enregistrées."
+ },
+ "Änderungen konnten nicht gespeichert werden": {
+  "en": "Changes could not be saved",
+  "fr": "Les modifications n'ont pas pu être enregistrées"
+ },
+ "Änderungen speichern": {
+  "en": "Save changes",
+  "fr": "Enregistrer les modifications"
+ },
+ "Öffnen": {
+  "en": "Open",
+  "fr": "Ouvrir"
+ },
+ "Über": {
+  "en": "About",
+  "fr": "À propos"
+ },
+ "Über Diktino": {
+  "en": "About Diktino",
+  "fr": "À propos de Diktino"
+ },
+ "Überarbeiteter Text": {
+  "en": "Revised text",
+  "fr": "Texte révisé"
+ },
+ "Übernahme fehlgeschlagen: {0}": {
+  "en": "Import failed: {0}",
+  "fr": "Échec de l'import : {0}"
+ },
+ "Überschrift 1": {
+  "en": "Heading 1",
+  "fr": "Titre 1"
+ },
+ "Überschrift 2": {
+  "en": "Heading 2",
+  "fr": "Titre 2"
+ },
+ "“ gefunden. Bitte versuchen Sie einen anderen Suchbegriff.": {
+  "en": "” found. Please try another search term.",
+  "fr": " » . Veuillez essayer un autre terme de recherche."
+ },
+ "„/“ eingeben für Befehle …": {
+  "en": "Type “/” for commands …",
+  "fr": "Tapez « / » pour les commandes …"
+ },
+ "„{0}“ heißt jetzt „{1}“": {
+  "en": "“{0}” is now called “{1}”",
+  "fr": "« {0} » s'appelle maintenant « {1} »"
+ },
+ "„{0}“ heißt jetzt „{1}“.": {
+  "en": "“{0}” is now called “{1}”.",
+  "fr": "« {0} » s'appelle maintenant « {1} »."
+ },
+ "• Das Mikrofon verwendet immer das Standardverfahren": {
+  "en": "• The microphone always uses the default method",
+  "fr": "• Le microphone utilise toujours la méthode par défaut"
+ },
+ "• Diese Auswahl betrifft nur die Aufnahme des Systemtons": {
+  "en": "• This choice only affects recording the system audio",
+  "fr": "• Ce choix concerne uniquement l'enregistrement du son système"
+ },
+ "• Änderungen gelten für neue Aufnahmen": {
+  "en": "• Changes apply to new recordings",
+  "fr": "• Les modifications s'appliquent aux nouveaux enregistrements"
+ },
+ "… und": {
+  "en": "… and",
+  "fr": "… et"
+ },
+ "⏳ Spracherkennungsmodell wird geladen …": {
+  "en": "⏳ Loading speech recognition model …",
+  "fr": "⏳ Chargement du modèle de reconnaissance vocale …"
+ },
+ "⏸ Aufnahme pausieren": {
+  "en": "⏸ Pause recording",
+  "fr": "⏸ Mettre en pause"
+ },
+ "⏸ Wird pausiert …": {
+  "en": "⏸ Pausing …",
+  "fr": "⏸ Mise en pause …"
+ },
+ "⏹ Aufnahme beenden": {
+  "en": "⏹ Stop recording",
+  "fr": "⏹ Arrêter l'enregistrement"
+ },
+ "⏹ Wird beendet …": {
+  "en": "⏹ Stopping …",
+  "fr": "⏹ Arrêt …"
+ },
+ "▶ Aufnahme fortsetzen": {
+  "en": "▶ Resume recording",
+  "fr": "▶ Reprendre l'enregistrement"
+ },
+ "▶ Wird fortgesetzt …": {
+  "en": "▶ Resuming …",
+  "fr": "▶ Reprise …"
+ },
+ "🔄 Aufnahme wird gestartet …": {
+  "en": "🔄 Starting recording …",
+  "fr": "🔄 Démarrage de l'enregistrement …"
+ },
+ "🔴 Aufnahme gestartet": {
+  "en": "🔴 Recording started",
+  "fr": "🔴 Enregistrement démarré"
+ }
+}

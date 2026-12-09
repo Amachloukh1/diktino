@@ -1,0 +1,27 @@
+{
+  "name": "Allgemeine Besprechung",
+  "description": "Allgemeine Vorlage für Besprechungen: Zusammenfassung, Ergebnisse, Aufgaben und wichtige Punkte.",
+  "sections": [
+    {
+      "title": "Zusammenfassung",
+      "instruction": "Die gesamte Besprechung in einem kurzen Absatz sachlich zusammenfassen",
+      "format": "paragraph"
+    },
+    {
+      "title": "Ergebnisse und Beschlüsse",
+      "instruction": "Die wichtigsten Ergebnisse und Beschlüsse als Liste aufführen. Nur Inhalte aus dem Transkript verwenden, nichts ergänzen oder erfinden",
+      "format": "list"
+    },
+    {
+      "title": "Aufgaben",
+      "instruction": "Alle vereinbarten Aufgaben mit verantwortlicher Person und Frist aufführen. Fehlt eine Angabe, „nicht genannt“ eintragen",
+      "format": "list",
+      "item_format": "| **Verantwortlich** | Aufgabe | Frist |\n| --- | --- | --- |"
+    },
+    {
+      "title": "Wichtige Gesprächspunkte",
+      "instruction": "Die wesentlichen Themen, Argumente und Hinweise aus der Besprechung knapp zusammenfassen",
+      "format": "paragraph"
+    }
+  ]
+}

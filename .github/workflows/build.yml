@@ -1,0 +1,313 @@
+name: Build Diktino
+
+# Builds Diktino for Windows (NSIS installer), Ubuntu (.deb + AppImage) and
+# macOS Apple Silicon (.dmg, unsigned).
+#   - Pull requests / pushes to main: build only (artifacts kept 7 days).
+#   - Tag "v*" or manual run: build and publish a GitHub release (draft for manual runs).
+# The Windows build is only released when the Whisper speed gate passes.
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    tags: ["v*"]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+env:
+  RUST_BACKTRACE: 1
+  CARGO_TERM_COLOR: always
+
+jobs:
+  windows:
+    name: Windows x64
+    runs-on: windows-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.9
+          run_install: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+
+      - name: Install Rust 1.99.1
+        # Rust 1.100 moved build-script OUT_DIR one level deeper; tauri-build 2.6.x
+        # and ort-sys 2.0.0-rc.10 assume the old depth.
+        uses: dtolnay/rust-toolchain@1.99.1
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: ". -> target"
+          key: diktino-windows
+
+      - name: Portable native build (no host-specific CPU code)
+        shell: pwsh
+        run: |
+          $hook = (Join-Path $env:GITHUB_WORKSPACE ".github/force-portable-ggml.cmake").Replace('\', '/')
+          "CMAKE_PROJECT_INCLUDE=$hook" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          "RUSTFLAGS=-C target-cpu=x86-64-v2" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: pnpm install --frozen-lockfile
+
+      - name: Build llama-helper sidecar
+        shell: pwsh
+        run: |
+          $env:CMAKE_DISABLE_FIND_PACKAGE_OpenSSL = "TRUE"
+          cargo build --release -p llama-helper
+          if ($LASTEXITCODE -ne 0) { throw "llama-helper build failed" }
+          $hostTriple = ((rustc -vV) | Select-String '^host:').ToString().Split(':')[1].Trim()
+          New-Item -ItemType Directory -Force -Path frontend/src-tauri/binaries | Out-Null
+          Copy-Item target/release/llama-helper.exe "frontend/src-tauri/binaries/llama-helper-$hostTriple.exe" -Force
+
+      - uses: actions/cache@v4
+        with:
+          path: frontend/src-tauri/binaries/ffmpeg-*
+          key: ${{ runner.os }}-ffmpeg-${{ hashFiles('frontend/src-tauri/build/ffmpeg.rs') }}
+
+      - uses: actions/cache@v4
+        with:
+          path: frontend/src-tauri/binaries/onnxruntime
+          key: ${{ runner.os }}-onnxruntime-x86_64-pc-windows-msvc-${{ hashFiles('frontend/src-tauri/build/onnxruntime.rs') }}
+
+      - name: MSVC developer environment (for clang-cl)
+        uses: ilammy/msvc-dev-cmd@v1
+
+      - name: Build app and installer
+        working-directory: frontend
+        shell: pwsh
+        env:
+          # whisper.cpp compiled by MSVC is 10-20x slower on CPU than with clang-cl.
+          CMAKE_GENERATOR: Ninja
+          CMAKE_C_COMPILER: clang-cl
+          CMAKE_CXX_COMPILER: clang-cl
+          CXXFLAGS: -D_ALLOW_COMPILER_AND_STL_VERSION_MISMATCH
+        run: |
+          # Add the portable-GGML check (needs the absolute repository path) to the Windows config.
+          $cfg = Get-Content ../.github/diktino/windows.conf.json -Raw | ConvertFrom-Json
+          $cfg | Add-Member -NotePropertyName build -NotePropertyValue ([ordered]@{
+            beforeBundleCommand = [ordered]@{ script = "node .github/verify-portable-ggml.cjs target/release"; cwd = $env:GITHUB_WORKSPACE.Replace('\', '/') }
+          })
+          $out = Join-Path $env:RUNNER_TEMP "diktino-windows.conf.json"
+          [IO.File]::WriteAllText($out, ($cfg | ConvertTo-Json -Depth 10), (New-Object System.Text.UTF8Encoding($false)))
+          Get-Content $out
+          pnpm tauri build --config $out --bundles nsis
+          if ($LASTEXITCODE -ne 0) { throw "tauri build failed" }
+
+      - name: Whisper speed gate (same compiler settings as the app)
+        # 3.5 s of speech must be transcribed by the dictation model (small-q5_1)
+        # in at most 5 s on the 2-core runner, otherwise no release.
+        shell: pwsh
+        env:
+          CMAKE_GENERATOR: Ninja
+          CMAKE_C_COMPILER: clang-cl
+          CMAKE_CXX_COMPILER: clang-cl
+          CXXFLAGS: -D_ALLOW_COMPILER_AND_STL_VERSION_MISMATCH
+          BENCH_VARIANTS: "6"
+          BENCH_LIMIT_SECS: "60"
+          BENCH_MAX_SECS: "5"
+        run: |
+          Push-Location tools/whisper-bench
+          cargo build --release
+          if ($LASTEXITCODE -ne 0) { throw "whisper-bench build failed" }
+          Pop-Location
+          New-Item -ItemType Directory -Force -Path bench | Out-Null
+          Invoke-WebRequest "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin" -OutFile bench/ggml-small-q5_1.bin
+          Invoke-WebRequest "https://github.com/ggerganov/whisper.cpp/raw/master/samples/jfk.wav" -OutFile bench/jfk.wav
+          tools/whisper-bench/target/release/whisper-bench.exe bench/ggml-small-q5_1.bin bench/jfk.wav en
+          if ($LASTEXITCODE -ne 0) { throw "Whisper dictation is too slow - no release" }
+
+      - name: Collect installer
+        shell: pwsh
+        run: |
+          $v = (Get-Content frontend/src-tauri/tauri.conf.json -Raw | ConvertFrom-Json).version
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          $nsis = @(Get-ChildItem target/release/bundle/nsis -Filter *.exe)
+          if ($nsis.Count -ne 1) { throw "Expected one NSIS installer, got $($nsis.Count)" }
+          Copy-Item $nsis[0].FullName "dist/Diktino-$v-windows-x64-setup.exe"
+          Get-ChildItem dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diktino-windows
+          path: dist/*
+          retention-days: 7
+          if-no-files-found: error
+
+  linux:
+    name: Ubuntu x64
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf \
+            libasound2-dev libpulse-dev libssl-dev libx11-dev libxtst-dev libxrandr-dev libxdo-dev \
+            libsecret-1-dev libdbus-1-dev cmake clang file fuse libfuse2
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.9
+          run_install: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+
+      - uses: dtolnay/rust-toolchain@1.99.1
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: ". -> target"
+          key: diktino-linux
+
+      - name: Portable native build (no host-specific CPU code)
+        run: |
+          echo "CMAKE_PROJECT_INCLUDE=$GITHUB_WORKSPACE/.github/force-portable-ggml.cmake" >> "$GITHUB_ENV"
+          echo "RUSTFLAGS=-C target-cpu=x86-64-v2" >> "$GITHUB_ENV"
+
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: pnpm install --frozen-lockfile
+
+      - name: Build llama-helper sidecar
+        run: |
+          CMAKE_DISABLE_FIND_PACKAGE_OpenSSL=TRUE cargo build --release -p llama-helper
+          mkdir -p frontend/src-tauri/binaries
+          cp target/release/llama-helper frontend/src-tauri/binaries/llama-helper-x86_64-unknown-linux-gnu
+
+      - uses: actions/cache@v4
+        with:
+          path: frontend/src-tauri/binaries/ffmpeg-*
+          key: ${{ runner.os }}-ffmpeg-${{ hashFiles('frontend/src-tauri/build/ffmpeg.rs') }}
+
+      - name: Build .deb and AppImage
+        working-directory: frontend
+        env:
+          NO_STRIP: "true"
+        run: pnpm tauri build --bundles deb,appimage
+
+      - name: Collect packages
+        run: |
+          v=$(node -p "require('./frontend/src-tauri/tauri.conf.json').version")
+          mkdir -p dist
+          cp target/release/bundle/deb/*.deb "dist/Diktino-$v-ubuntu-amd64.deb"
+          cp target/release/bundle/appimage/*.AppImage "dist/Diktino-$v-linux-x86_64.AppImage"
+          ls -la dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diktino-linux
+          path: dist/*
+          retention-days: 7
+          if-no-files-found: error
+
+  macos:
+    name: macOS Apple Silicon
+    runs-on: macos-14
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.9
+          run_install: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+
+      - uses: dtolnay/rust-toolchain@1.99.1
+        with:
+          targets: aarch64-apple-darwin
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: ". -> target"
+          key: diktino-macos
+
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: pnpm install --frozen-lockfile
+
+      - name: Build llama-helper sidecar (Metal)
+        run: |
+          CMAKE_DISABLE_FIND_PACKAGE_OpenSSL=TRUE cargo build --release -p llama-helper --features metal
+          mkdir -p frontend/src-tauri/binaries
+          cp target/release/llama-helper frontend/src-tauri/binaries/llama-helper-aarch64-apple-darwin
+
+      - uses: actions/cache@v4
+        with:
+          path: frontend/src-tauri/binaries/ffmpeg-*
+          key: ${{ runner.os }}-ffmpeg-${{ hashFiles('frontend/src-tauri/build/ffmpeg.rs') }}
+
+      - name: Build .dmg (unsigned, ad-hoc signature)
+        working-directory: frontend
+        run: pnpm tauri build --bundles app,dmg
+
+      - name: Collect disk image
+        run: |
+          v=$(node -p "require('./frontend/src-tauri/tauri.conf.json').version")
+          mkdir -p dist
+          cp target/release/bundle/dmg/*.dmg "dist/Diktino-$v-macos-arm64.dmg"
+          ls -la dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diktino-macos
+          path: dist/*
+          retention-days: 7
+          if-no-files-found: error
+
+  release:
+    name: Publish release
+    needs: [windows, linux, macos]
+    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+
+      - name: Checksums
+        working-directory: dist
+        run: sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
+
+      - name: Create or update release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(node -p "require('./frontend/src-tauri/tauri.conf.json').version")
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then tag="${GITHUB_REF_NAME}"; extra=""; else tag="v$v"; extra="--draft"; fi
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" dist/* --clobber
+          else
+            gh release create "$tag" dist/* $extra --target "${GITHUB_SHA}" --title "Diktino $v" \
+              --notes "Windows: Diktino-$v-windows-x64-setup.exe · Ubuntu: .deb or .AppImage · macOS (Apple Silicon): .dmg. See README for installation."
+          fi

@@ -1,0 +1,37 @@
+{
+  "name": "Projektbesprechung",
+  "description": "Protokoll für Projektbesprechungen: Stand, Entscheidungen, Risiken, Aufgaben und nächste Schritte.",
+  "sections": [
+    {
+      "title": "Teilnehmende",
+      "instruction": "Die im Transkript genannten Teilnehmenden auflisten (Name oder Funktion). Sind keine genannt, „nicht genannt“ eintragen",
+      "format": "list"
+    },
+    {
+      "title": "Projektstand",
+      "instruction": "Den aktuellen Stand des Projekts zusammenfassen: was erledigt ist und was läuft",
+      "format": "paragraph"
+    },
+    {
+      "title": "Entscheidungen",
+      "instruction": "Die getroffenen Entscheidungen auflisten. Nur Inhalte aus dem Transkript verwenden, nichts ergänzen oder erfinden",
+      "format": "list"
+    },
+    {
+      "title": "Risiken und offene Fragen",
+      "instruction": "Genannte Risiken, Hindernisse und offene Fragen auflisten, jeweils mit zuständiger Person, falls genannt",
+      "format": "list"
+    },
+    {
+      "title": "Aufgaben",
+      "instruction": "Alle vereinbarten Aufgaben mit verantwortlicher Person und Frist aufführen. Fehlt eine Angabe, „nicht genannt“ eintragen",
+      "format": "list",
+      "item_format": "| **Verantwortlich** | Aufgabe | Frist |\n| --- | --- | --- |"
+    },
+    {
+      "title": "Nächste Schritte",
+      "instruction": "Die nächsten Schritte und den nächsten Besprechungstermin angeben, falls genannt",
+      "format": "list"
+    }
+  ]
+}

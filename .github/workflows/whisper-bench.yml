@@ -1,0 +1,97 @@
+name: "Diktino - Whisper speed check (Windows CPU)"
+
+# Measures Whisper dictation speed on a Windows CPU with the app's native
+# build settings (GGML_NATIVE=OFF, x86-64-v2) and with two alternatives, to
+# find why CPU-only Whisper is extremely slow. Runs when the bench changes.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/whisper-bench/**"
+      - ".github/workflows/diktat-whisper-bench.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  bench:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        build: [app, clangcl]
+    name: bench (${{ matrix.build }})
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@1.99.1
+
+      - name: App native build settings
+        if: matrix.build != 'native'
+        shell: pwsh
+        run: |
+          $hook = (Join-Path $env:GITHUB_WORKSPACE ".github/force-portable-ggml.cmake").Replace('\', '/')
+          "CMAKE_PROJECT_INCLUDE=$hook" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          "RUSTFLAGS=-C target-cpu=x86-64-v2" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
+      - name: MSVC developer environment (for clang-cl + Ninja)
+        if: matrix.build == 'clangcl'
+        uses: ilammy/msvc-dev-cmd@v1
+
+      - name: Use clang-cl + Ninja for whisper.cpp
+        if: matrix.build == 'clangcl'
+        shell: pwsh
+        run: |
+          ninja --version
+          clang-cl --version
+          "CMAKE_GENERATOR=Ninja" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          "CMAKE_C_COMPILER=clang-cl" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          "CMAKE_CXX_COMPILER=clang-cl" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          # The runner's MSVC STL expects a newer clang; the mismatch is harmless for ggml.
+          "CXXFLAGS=-D_ALLOW_COMPILER_AND_STL_VERSION_MISMATCH" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
+      - name: Build bench
+        working-directory: tools/whisper-bench
+        shell: pwsh
+        run: |
+          if ("${{ matrix.build }}" -eq "openmp") { cargo build --release --features openmp } else { cargo build --release }
+          if ($LASTEXITCODE -ne 0) { throw "build failed" }
+
+      - name: Download models and sample audio
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path bench | Out-Null
+          $base = "https://huggingface.co/ggerganov/whisper.cpp/resolve/main"
+          foreach ($m in @("tiny-q5_1", "small-q5_1", "large-v3-turbo-q5_0")) {
+            Invoke-WebRequest "$base/ggml-$m.bin" -OutFile "bench/ggml-$m.bin"
+          }
+          Invoke-WebRequest "https://github.com/ggerganov/whisper.cpp/raw/master/samples/jfk.wav" -OutFile bench/jfk.wav
+          Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors | Format-List
+
+      - name: tiny-q5_1 with progress
+        timeout-minutes: 10
+        env:
+          BENCH_LIMIT_SECS: "240"
+          BENCH_PROGRESS: "1"
+          BENCH_VARIANTS: "2,6"
+        run: tools/whisper-bench/target/release/whisper-bench.exe bench/ggml-tiny-q5_1.bin bench/jfk.wav en
+
+      - name: small-q5_1
+        if: always()
+        timeout-minutes: 12
+        env:
+          BENCH_LIMIT_SECS: "240"
+          BENCH_PROGRESS: "1"
+          BENCH_VARIANTS: "2,6"
+        run: tools/whisper-bench/target/release/whisper-bench.exe bench/ggml-small-q5_1.bin bench/jfk.wav en
+
+      - name: large-v3-turbo-q5_0
+        if: always()
+        timeout-minutes: 12
+        env:
+          BENCH_LIMIT_SECS: "300"
+          BENCH_VARIANTS: "6"
+        run: tools/whisper-bench/target/release/whisper-bench.exe bench/ggml-large-v3-turbo-q5_0.bin bench/jfk.wav en

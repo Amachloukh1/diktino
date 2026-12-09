@@ -1,0 +1,5 @@
+{
+  "modelDownloadBaseUrl": "",
+  "deleteAudioAfterTranscription": true,
+  "transcriptRetentionDays": 0
+}

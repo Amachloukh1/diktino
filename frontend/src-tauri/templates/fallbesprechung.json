@@ -1,0 +1,32 @@
+{
+  "name": "Fallbesprechung",
+  "description": "Pseudonymisierte Dokumentation einer Fallbesprechung: Anlass, Sachstand, Einschätzungen und vereinbarte Maßnahmen.",
+  "sections": [
+    {
+      "title": "Anlass",
+      "instruction": "Den Anlass der Fallbesprechung kurz beschreiben. Keine vollständigen Namen, Adressen oder Geburtsdaten verwenden; betroffene Personen nur mit Initialen oder Rollen bezeichnen (z. B. „Klient K.“, „Mutter“)",
+      "format": "paragraph"
+    },
+    {
+      "title": "Sachstand",
+      "instruction": "Den aktuellen Sachstand sachlich und pseudonymisiert zusammenfassen. Beobachtungen von Bewertungen trennen. Nur Inhalte aus dem Transkript verwenden, nichts ergänzen oder erfinden",
+      "format": "paragraph"
+    },
+    {
+      "title": "Einschätzungen",
+      "instruction": "Die Einschätzungen der Beteiligten auflisten und jeweils die Rolle oder Fachrichtung angeben (z. B. „Bezugsbetreuung“, „Sozialdienst“). Unterschiedliche Sichtweisen kenntlich machen",
+      "format": "list"
+    },
+    {
+      "title": "Vereinbarte Maßnahmen",
+      "instruction": "Alle vereinbarten Maßnahmen mit verantwortlicher Stelle und Frist aufführen. Fehlt eine Angabe, „nicht genannt“ eintragen",
+      "format": "list",
+      "item_format": "| Maßnahme | **Verantwortlich** | Frist |\n| --- | --- | --- |"
+    },
+    {
+      "title": "Datenschutzhinweis",
+      "instruction": "Immer diesen Hinweis ausgeben: „Dieses Protokoll ist pseudonymisiert. Keine vollständigen Namen eintragen. Vor Weitergabe auf personenbezogene Angaben prüfen.“ Wurden im Transkript vollständige Namen genannt, zusätzlich darauf hinweisen, dass sie im Protokoll ersetzt wurden",
+      "format": "paragraph"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Teamsitzung / Dienstbesprechung",
+  "description": "Protokoll für Teamsitzungen und Dienstbesprechungen mit Tagesordnung, Beschlüssen, Aufgaben und nächstem Termin.",
+  "sections": [
+    {
+      "title": "Teilnehmende",
+      "instruction": "Die im Transkript genannten Teilnehmenden auflisten (Name oder Funktion). Sind keine genannt, „nicht genannt“ eintragen",
+      "format": "list"
+    },
+    {
+      "title": "Tagesordnung",
+      "instruction": "Die besprochenen Tagesordnungspunkte in der Reihenfolge der Besprechung auflisten",
+      "format": "list"
+    },
+    {
+      "title": "Ergebnisse und Beschlüsse",
+      "instruction": "Für jeden Tagesordnungspunkt die Ergebnisse und gefassten Beschlüsse knapp festhalten. Nur Inhalte aus dem Transkript verwenden, nichts ergänzen oder erfinden",
+      "format": "list"
+    },
+    {
+      "title": "Aufgaben",
+      "instruction": "Alle vereinbarten Aufgaben mit verantwortlicher Person und Frist aufführen. Fehlt eine Angabe, „nicht genannt“ eintragen",
+      "format": "list",
+      "item_format": "| **Verantwortlich** | Aufgabe | Frist |\n| --- | --- | --- |"
+    },
+    {
+      "title": "Nächster Termin",
+      "instruction": "Datum, Uhrzeit und Ort der nächsten Sitzung angeben, falls genannt; sonst „nicht genannt“",
+      "format": "string"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "bundle": {
+    "resources": {
+      "templates": "templates",
+      "binaries/onnxruntime": ".",
+      "binaries/speaker": "speaker"
+    }
+  }
+}

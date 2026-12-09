@@ -1,0 +1,37 @@
+{
+  "name": "Elterngespräch / Angehörigengespräch",
+  "description": "Gesprächsnotiz für Gespräche mit Eltern oder Angehörigen: Anlass, Sichtweisen, Vereinbarungen und nächste Schritte.",
+  "sections": [
+    {
+      "title": "Gesprächsteilnehmende",
+      "instruction": "Die Teilnehmenden mit ihrer Rolle auflisten (z. B. „Mutter“, „Bezugserzieherin“). Kinder, Klientinnen und Klienten nur mit Vornamen-Initial oder Rolle bezeichnen",
+      "format": "list"
+    },
+    {
+      "title": "Anlass des Gesprächs",
+      "instruction": "Den Anlass oder das Ziel des Gesprächs kurz beschreiben",
+      "format": "paragraph"
+    },
+    {
+      "title": "Sicht der Einrichtung",
+      "instruction": "Die Beobachtungen und Einschätzungen der Mitarbeitenden sachlich zusammenfassen. Nur Inhalte aus dem Transkript verwenden, nichts ergänzen oder erfinden",
+      "format": "paragraph"
+    },
+    {
+      "title": "Sicht der Eltern bzw. Angehörigen",
+      "instruction": "Die Sichtweise, Anliegen und Wünsche der Eltern oder Angehörigen sachlich und ohne Wertung wiedergeben",
+      "format": "paragraph"
+    },
+    {
+      "title": "Vereinbarungen",
+      "instruction": "Alle getroffenen Vereinbarungen mit zuständiger Person und Frist aufführen. Fehlt eine Angabe, „nicht genannt“ eintragen",
+      "format": "list",
+      "item_format": "| Vereinbarung | **Zuständig** | Frist |\n| --- | --- | --- |"
+    },
+    {
+      "title": "Nächster Termin",
+      "instruction": "Folgetermin oder nächsten Kontakt angeben, falls genannt; sonst „nicht genannt“",
+      "format": "string"
+    }
+  ]
+}

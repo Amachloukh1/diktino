@@ -1,0 +1,17 @@
+# Diktino: standalone Whisper speed check for Windows CI.
+# Same whisper-rs version and native build settings as the app, so a slow or
+# stuck dictation can be measured on a Windows CPU without a full app build.
+[package]
+name = "whisper-bench"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dependencies]
+whisper-rs = { version = "=0.13.2", features = ["raw-api"] }
+whisper-rs-sys = "=0.11.1"
+
+[features]
+openmp = ["whisper-rs/openmp"]

@@ -2,14 +2,12 @@ name: Build Diktino
 
 # Builds Diktino for Windows (NSIS installer), Ubuntu (.deb + AppImage) and
 # macOS Apple Silicon (.dmg, unsigned).
-#   - Pull requests / pushes to main: build only (artifacts kept 7 days).
-#   - Tag "v*" or manual run: build and publish a GitHub release (draft for manual runs).
+#   Each job publishes its installer to the pre-release "v<version>" (release
+#   assets do not count against the Actions artifact storage quota).
 # The Windows build is only released when the Whisper speed gate passes.
 
 on:
   workflow_dispatch:
-  pull_request:
-    branches: [main]
   push:
     branches: [main]
     tags: ["v*"]
@@ -142,12 +140,18 @@ jobs:
           Copy-Item $nsis[0].FullName "dist/Diktino-$v-windows-x64-setup.exe"
           Get-ChildItem dist
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: diktino-windows
-          path: dist/*
-          retention-days: 7
-          if-no-files-found: error
+      - name: Publish to the release (release assets do not use artifact storage)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(node -p "require('./frontend/src-tauri/tauri.conf.json').version")
+          tag="v$v"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --prerelease --target "$GITHUB_SHA" --title "Diktino $v" \
+              --notes "Windows: setup.exe · Ubuntu: .deb or .AppImage · macOS (Apple Silicon): .dmg. Installation: see README." || true
+          gh release upload "$tag" dist/* --repo "$GITHUB_REPOSITORY" --clobber
+          echo "Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"
 
   linux:
     name: Ubuntu x64
@@ -215,12 +219,18 @@ jobs:
           cp target/release/bundle/appimage/*.AppImage "dist/Diktino-$v-linux-x86_64.AppImage"
           ls -la dist
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: diktino-linux
-          path: dist/*
-          retention-days: 7
-          if-no-files-found: error
+      - name: Publish to the release (release assets do not use artifact storage)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(node -p "require('./frontend/src-tauri/tauri.conf.json').version")
+          tag="v$v"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --prerelease --target "$GITHUB_SHA" --title "Diktino $v" \
+              --notes "Windows: setup.exe · Ubuntu: .deb or .AppImage · macOS (Apple Silicon): .dmg. Installation: see README." || true
+          gh release upload "$tag" dist/* --repo "$GITHUB_REPOSITORY" --clobber
+          echo "Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"
 
   macos:
     name: macOS Apple Silicon
@@ -275,39 +285,15 @@ jobs:
           cp target/release/bundle/dmg/*.dmg "dist/Diktino-$v-macos-arm64.dmg"
           ls -la dist
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: diktino-macos
-          path: dist/*
-          retention-days: 7
-          if-no-files-found: error
-
-  release:
-    name: Publish release
-    needs: [windows, linux, macos]
-    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/download-artifact@v4
-        with:
-          path: dist
-          merge-multiple: true
-
-      - name: Checksums
-        working-directory: dist
-        run: sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
-
-      - name: Create or update release
+      - name: Publish to the release (release assets do not use artifact storage)
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           v=$(node -p "require('./frontend/src-tauri/tauri.conf.json').version")
-          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then tag="${GITHUB_REF_NAME}"; extra=""; else tag="v$v"; extra="--draft"; fi
-          if gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" dist/* --clobber
-          else
-            gh release create "$tag" dist/* $extra --target "${GITHUB_SHA}" --title "Diktino $v" \
-              --notes "Windows: Diktino-$v-windows-x64-setup.exe · Ubuntu: .deb or .AppImage · macOS (Apple Silicon): .dmg. See README for installation."
-          fi
+          tag="v$v"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --prerelease --target "$GITHUB_SHA" --title "Diktino $v" \
+              --notes "Windows: setup.exe · Ubuntu: .deb or .AppImage · macOS (Apple Silicon): .dmg. Installation: see README." || true
+          gh release upload "$tag" dist/* --repo "$GITHUB_REPOSITORY" --clobber
+          echo "Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"
